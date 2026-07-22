@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ car.year }} {{ car.make }} {{ car.model }}{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 id="car-title">{{ car.year }} {{ car.make }} {{ car.model }}</h1>
+    <p id="car-price">Price: ${{ car.price }}</p>
+    <p id="car-mileage">Mileage: {{ car.mileage }} miles</p>
+    <p id="car-condition">Condition: {{ car.condition }}</p>
+    <p id="car-description">{{ car.description }}</p>
+    <a href="/" id="back-to-listings">Back to listings</a>
+</div>
+{% endblock %}

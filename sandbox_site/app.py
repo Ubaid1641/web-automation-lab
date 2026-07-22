@@ -1,6 +1,6 @@
 import json
 import random
-from flask import Flask, render_template
+from flask import Flask, render_template, request
 
 app = Flask(__name__)
 
@@ -13,6 +13,7 @@ with open('chaos.json', 'r') as f:
 
 # Set random seed for reproducibility
 random.seed(chaos_config['random_seed'])
+CARS_PER_PAGE = 5
 
 def check_chaos():
     """Check chaos config and return relevant flags."""
@@ -36,7 +37,24 @@ def index():
     chaos_result = check_chaos()
     if chaos_result == '500_error':
         return "Internal Server Error", 500
-    return render_template('index.html', cars=cars, **chaos_result)
+    
+    search_query = request.args.get('search', '').strip().lower()
+    
+    # Filter cars based on search query
+    filtered_cars = cars
+    if search_query:
+        filtered_cars = [
+            car for car in cars
+            if search_query in car['make'].lower() or search_query in car['model'].lower()
+        ]
+    
+    page = request.args.get('page', 1, type=int)
+    total_pages = (len(filtered_cars) + CARS_PER_PAGE - 1) // CARS_PER_PAGE
+    start = (page - 1) * CARS_PER_PAGE
+    end = start + CARS_PER_PAGE
+    paginated_cars = filtered_cars[start:end]
+    
+    return render_template('listing.html', cars=paginated_cars, page=page, total_pages=total_pages, search_query=search_query, **chaos_result)
 
 @app.route('/car/<int:id>')
 def car_detail(id):

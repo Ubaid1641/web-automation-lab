@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+
+{% block title %}Used Cars Listing{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1>Used Cars for Sale</h1>
+
+    <form id="search-form" method="get" action="/" style="margin: 1.5rem 0;">
+        <input type="text" id="search-input" name="search" placeholder="Search by make or model..." value="{{ search_query }}" style="padding: 0.5rem; width: 300px;">
+        <button type="submit" id="search-button" style="padding: 0.5rem 1rem; margin-left: 0.5rem;">Search</button>
+    </form>
+
+    <ul id="car-list">
+        {% for car in cars %}
+        <li class="car-card">
+            <a href="/car/{{ car.id }}" class="car-link" data-car-id="{{ car.id }}">
+                {{ car.year }} {{ car.make }} {{ car.model }} - ${{ car.price }}
+            </a>
+        </li>
+        {% endfor %}
+    </ul>
+
+    <div id="pagination" style="margin-top: 2rem;">
+        {% if page > 1 %}
+        <a href="?page={{ page - 1 }}{% if search_query %}&search={{ search_query }}{% endif %}" id="prev-page">Previous</a>
+        {% endif %}
+        <span id="current-page">Page {{ page }} of {{ total_pages }}</span>
+        {% if page < total_pages %}
+        <a href="?page={{ page + 1 }}{% if search_query %}&search={{ search_query }}{% endif %}" id="next-page">Next</a>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
