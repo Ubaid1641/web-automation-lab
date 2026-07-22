@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Node (just in case)
+node_modules/
+
+# Playwright / Bot runs
+runs/
+playwright-report/
+test-results/
+
+# OS
+.DS_Store
+Thumbs.db
