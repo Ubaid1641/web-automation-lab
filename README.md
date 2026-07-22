@@ -6,7 +6,7 @@ A sandbox site for testing resilient web automation with Playwright, featuring c
 
 1. **Clone the Repository**
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/Ubaid1641/web-automation-lab
    cd web-automation-lab
    ```
 
