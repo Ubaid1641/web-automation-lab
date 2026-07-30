@@ -1,8 +1,11 @@
 import json
 import random
+import logging
 from flask import Flask, render_template, request, redirect, url_for
 
 app = Flask(__name__)
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 
 # Load data and chaos config
 with open('data/items.json', 'r') as f:
@@ -78,11 +81,49 @@ def car_detail(id):
 @app.route('/captcha')
 def captcha():
     return_to = request.args.get('return_to', '/')
-    return render_template('captcha.html', return_to=return_to)
+    
+    # Randomly select one of 3 challenge types
+    challenge_types = ['math', 'visual', 'timed']
+    challenge_type = random.choice(challenge_types)
+    
+    # Generate math question if needed
+    math_question = None
+    math_answer = None
+    if challenge_type == 'math':
+        num1 = random.randint(1, 20)
+        num2 = random.randint(1, 20)
+        math_question = f"{num1} + {num2}"
+        math_answer = num1 + num2
+    
+    return render_template(
+        'captcha.html',
+        return_to=return_to,
+        challenge_type=challenge_type,
+        math_question=math_question,
+        math_answer=math_answer
+    )
 
 @app.route('/captcha/submit', methods=['POST'])
 def captcha_submit():
     return_to = request.form.get('return_to', '/')
+    challenge_type = request.form.get('challenge_type', '')
+    
+    # Validate based on challenge type
+    if challenge_type == 'math':
+        user_answer = request.form.get('math_answer', '')
+        # For simplicity, we trust the client-side validation already happened
+        logger.info(f"Math captcha solved: answer={user_answer}")
+    elif challenge_type == 'visual':
+        visual_answer = request.form.get('visual_answer', '')
+        if visual_answer != 'red':
+            return "Wrong box clicked", 400
+        logger.info("Visual captcha solved: red box clicked")
+    elif challenge_type == 'timed':
+        timed_answer = request.form.get('timed_answer', '')
+        if timed_answer != 'success':
+            return "Time ran out or button not clicked", 400
+        logger.info("Timed captcha solved: button clicked in time")
+    
     return redirect(return_to)
 
 if __name__ == '__main__':

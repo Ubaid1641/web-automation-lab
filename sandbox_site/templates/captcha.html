@@ -1,14 +1,134 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Captcha</title>
+    <title>Captcha Challenge</title>
+    <style>
+        .challenge-container { max-width: 400px; margin: 50px auto; text-align: center; }
+        .challenge-box { border: 2px solid #ccc; padding: 20px; border-radius: 8px; margin: 20px 0; }
+        .red-box { width: 100px; height: 100px; background-color: red; display: inline-block; cursor: pointer; margin: 10px; }
+        .blue-box { width: 100px; height: 100px; background-color: blue; display: inline-block; margin: 10px; }
+        .green-box { width: 100px; height: 100px; background-color: green; display: inline-block; margin: 10px; }
+        #countdown { font-size: 48px; font-weight: bold; color: #d9534f; }
+        #math-question { font-size: 24px; margin: 20px 0; }
+        #math-answer { padding: 10px; font-size: 18px; width: 150px; }
+        .hidden { display: none; }
+        #submit-btn { padding: 10px 30px; font-size: 16px; cursor: pointer; }
+        .error-msg { color: red; margin-top: 10px; }
+        .success-msg { color: green; margin-top: 10px; }
+    </style>
 </head>
 <body>
-    <h1>Verify you are human</h1>
-    <form method="POST" action="/captcha/submit">
-        <input type="hidden" name="return_to" value="{{ return_to }}">
-        <input type='checkbox' id='captcha-check'>
-        <button type='submit' id='captcha-submit'>Continue</button>
-    </form>
+    <div class="challenge-container">
+        <h1>Verify you are human</h1>
+        <p id="challenge-type-label">Challenge Type: <strong>{{ challenge_type }}</strong></p>
+        
+        <form method="POST" action="/captcha/submit" id="captcha-form">
+            <input type="hidden" name="return_to" value="{{ return_to }}">
+            <input type="hidden" name="challenge_type" value="{{ challenge_type }}">
+            
+            <!-- Math Challenge -->
+            <div id="math-challenge" class="challenge-box hidden">
+                <p id="math-question">{{ math_question }} = ?</p>
+                <input type="number" id="math-answer" name="math_answer" placeholder="Your answer">
+                <p id="math-feedback" class="error-msg"></p>
+            </div>
+            
+            <!-- Visual Challenge -->
+            <div id="visual-challenge" class="challenge-box hidden">
+                <p>Click the <strong>RED</strong> box:</p>
+                <div class="blue-box" data-color="blue"></div>
+                <div class="red-box" id="red-target" data-color="red"></div>
+                <div class="green-box" data-color="green"></div>
+                <input type="hidden" id="visual-answer" name="visual_answer" value="">
+                <p id="visual-feedback" class="error-msg"></p>
+            </div>
+            
+            <!-- Timed Challenge -->
+            <div id="timed-challenge" class="challenge-box hidden">
+                <p>Click the button before time runs out!</p>
+                <div id="countdown">5</div>
+                <button type="button" id="timed-btn">Click Me!</button>
+                <input type="hidden" id="timed-answer" name="timed_answer" value="">
+                <p id="timed-feedback" class="error-msg"></p>
+            </div>
+            
+            <br>
+            <button type="submit" id="submit-btn">Submit</button>
+        </form>
+    </div>
+    
+    <script>
+        const challengeType = "{{ challenge_type }}";
+        
+        // Show the appropriate challenge
+        document.getElementById(challengeType + '-challenge').classList.remove('hidden');
+        
+        // Math challenge validation
+        if (challengeType === 'math') {
+            const correctAnswer = {{ math_answer }};
+            document.getElementById('captcha-form').addEventListener('submit', function(e) {
+                const userAnswer = parseInt(document.getElementById('math-answer').value);
+                const feedback = document.getElementById('math-feedback');
+                if (userAnswer !== correctAnswer) {
+                    e.preventDefault();
+                    feedback.textContent = 'Wrong answer! Try again.';
+                }
+            });
+        }
+        
+        // Visual challenge handling
+        if (challengeType === 'visual') {
+            document.getElementById('red-target').addEventListener('click', function() {
+                document.getElementById('visual-answer').value = 'red';
+                document.getElementById('visual-feedback').textContent = 'Correct! Now submit.';
+                document.getElementById('visual-feedback').className = 'success-msg';
+            });
+            document.querySelectorAll('.blue-box, .green-box').forEach(function(box) {
+                box.addEventListener('click', function() {
+                    document.getElementById('visual-feedback').textContent = 'Wrong box! Click the RED one.';
+                    document.getElementById('visual-feedback').className = 'error-msg';
+                });
+            });
+            document.getElementById('captcha-form').addEventListener('submit', function(e) {
+                if (document.getElementById('visual-answer').value !== 'red') {
+                    e.preventDefault();
+                    document.getElementById('visual-feedback').textContent = 'You must click the red box first!';
+                }
+            });
+        }
+        
+        // Timed challenge handling
+        if (challengeType === 'timed') {
+            let timeLeft = 5;
+            const countdownEl = document.getElementById('countdown');
+            const timedBtn = document.getElementById('timed-btn');
+            const timedFeedback = document.getElementById('timed-feedback');
+            
+            const timer = setInterval(function() {
+                timeLeft--;
+                countdownEl.textContent = timeLeft;
+                if (timeLeft <= 0) {
+                    clearInterval(timer);
+                    timedBtn.disabled = true;
+                    timedFeedback.textContent = 'Time ran out! Refresh to try again.';
+                }
+            }, 1000);
+            
+            timedBtn.addEventListener('click', function() {
+                document.getElementById('timed-answer').value = 'success';
+                timedFeedback.textContent = 'Clicked in time! Now submit.';
+                timedFeedback.className = 'success-msg';
+                clearInterval(timer);
+            });
+            
+            document.getElementById('captcha-form').addEventListener('submit', function(e) {
+                if (document.getElementById('timed-answer').value !== 'success') {
+                    e.preventDefault();
+                    timedFeedback.textContent = 'You must click the button before time runs out!';
+                    timedFeedback.className = 'error-msg';
+                }
+            });
+        }
+    </script>
 </body>
 </html>
