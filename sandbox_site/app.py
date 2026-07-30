@@ -1,6 +1,6 @@
 import json
 import random
-from flask import Flask, render_template, request
+from flask import Flask, render_template, request, redirect, url_for
 
 app = Flask(__name__)
 
@@ -27,6 +27,11 @@ def check_chaos():
         if random.random() < chaos_config['server_500_error']['probability']:
             return '500_error'
     
+    # Check for simulated captcha
+    if chaos_config.get('simulated_captcha', {}).get('enabled', False):
+        if random.random() < chaos_config['simulated_captcha']['probability']:
+            return 'captcha'
+    
     return {
         'show_cookie_banner': show_cookie_banner,
         'show_popup': show_popup
@@ -37,6 +42,8 @@ def index():
     chaos_result = check_chaos()
     if chaos_result == '500_error':
         return "Internal Server Error", 500
+    if chaos_result == 'captcha':
+        return redirect(url_for('captcha', return_to='/'))
     
     search_query = request.args.get('search', '').strip().lower()
     
@@ -61,10 +68,22 @@ def car_detail(id):
     chaos_result = check_chaos()
     if chaos_result == '500_error':
         return "Internal Server Error", 500
+    if chaos_result == 'captcha':
+        return redirect(url_for('captcha', return_to=f'/car/{id}'))
     car = next((c for c in cars if c['id'] == id), None)
     if car is None:
         return "Car not found", 404
     return render_template('detail.html', car=car, **chaos_result)
+
+@app.route('/captcha')
+def captcha():
+    return_to = request.args.get('return_to', '/')
+    return render_template('captcha.html', return_to=return_to)
+
+@app.route('/captcha/submit', methods=['POST'])
+def captcha_submit():
+    return_to = request.form.get('return_to', '/')
+    return redirect(return_to)
 
 if __name__ == '__main__':
     app.run(debug=True)

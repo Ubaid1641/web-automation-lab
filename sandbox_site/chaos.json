@@ -32,5 +32,9 @@
   "captcha": {
     "enabled": false,
     "probability": 0.2
+  },
+  "simulated_captcha": {
+    "enabled": true,
+    "probability": 0.2
   }
 }

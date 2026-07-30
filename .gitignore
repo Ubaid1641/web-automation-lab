@@ -1,22 +1,23 @@
-# Python
+```
+# Compiled and build artifacts
+*.pyc
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
+
+# Dependencies
+.venv/
 venv/
-ENV/
-.venv
 
-# Node (just in case)
-node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Playwright / Bot runs
-runs/
-playwright-report/
-test-results/
+# Environment
+.env
+.env.local
+*.env.*
 
-# OS
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+```
