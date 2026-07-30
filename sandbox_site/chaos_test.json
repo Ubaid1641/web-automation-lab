@@ -1,0 +1,39 @@
+{
+  "random_seed": 42,
+  "random_popup": {
+    "enabled": true,
+    "probability": 0.5
+  },
+  "cookie_banner": {
+    "enabled": true,
+    "probability": 0.5
+  },
+  "server_500_error": {
+    "enabled": true,
+    "probability": 0.5
+  },
+  "simulated_captcha": {
+    "enabled": true,
+    "probability": 0.5
+  },
+  "captcha": {
+    "enabled": false,
+    "probability": 0
+  },
+  "slow_response": {
+    "enabled": false,
+    "probability": 0
+  },
+  "redirect": {
+    "enabled": false,
+    "probability": 0
+  },
+  "dom_changes": {
+    "enabled": false,
+    "probability": 0
+  },
+  "blocked_clicks": {
+    "enabled": false,
+    "probability": 0
+  }
+}
