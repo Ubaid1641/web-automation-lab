@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verify you are human</title>
+</head>
+<body>
+    <h1>Verify you are human</h1>
+    <form method="get" action="/captcha">
+        <input type="hidden" name="return_to" value="{{ return_to }}">
+        <div>
+            <input type="checkbox" id="captcha-check" name="captcha-check">
+            <label for="captcha-check">I am not a robot</label>
+        </div>
+        <button type="submit" id="captcha-submit">Continue</button>
+    </form>
+</body>
+</html>

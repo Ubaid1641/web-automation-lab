@@ -13,24 +13,24 @@
     "probability": 0.3
   },
   "slow_response": {
-    "enabled": false,
+    "enabled": true,
     "probability": 0.2,
     "delay_seconds": 2
   },
   "redirect": {
-    "enabled": false,
+    "enabled": true,
     "probability": 0.2
   },
   "dom_changes": {
-    "enabled": false,
+    "enabled": true,
     "probability": 0.2
   },
   "blocked_clicks": {
-    "enabled": false,
+    "enabled": true,
     "probability": 0.2
   },
-  "captcha": {
-    "enabled": false,
+  "simulated_captcha": {
+    "enabled": true,
     "probability": 0.2
   }
 }

@@ -1,42 +1,16 @@
-import json
-import random
-from flask import Flask, render_template, request
-
-app = Flask(__name__)
-
-# Load data and chaos config
-with open('data/items.json', 'r') as f:
-    cars = json.load(f)
-
-with open('chaos.json', 'r') as f:
-    chaos_config = json.load(f)
-
-# Set random seed for reproducibility
-random.seed(chaos_config['random_seed'])
-CARS_PER_PAGE = 5
-
-def check_chaos():
-    """Check chaos config and return relevant flags."""
-    show_cookie_banner = chaos_config['cookie_banner']['enabled']
-    show_popup = False
-    if chaos_config['random_popup']['enabled']:
-        show_popup = random.random() < chaos_config['random_popup']['probability']
-    
-    # Check for 500 error
-    if chaos_config['server_500_error']['enabled']:
-        if random.random() < chaos_config['server_500_error']['probability']:
-            return '500_error'
-    
-    return {
-        'show_cookie_banner': show_cookie_banner,
-        'show_popup': show_popup
-    }
+def navigate(page, url, expected_selector=None):
+    """Navigation helper that validates response, checks for captcha after navigation, and validates page content."""
+    response = page.goto(url, wait_until="domcontentloaded")
+    _validate_page_response(page, response, expected_selector)
+    return response
 
 @app.route('/')
 def index():
     chaos_result = check_chaos()
     if chaos_result == '500_error':
         return "Internal Server Error", 500
+    if chaos_result == 'captcha':
+        return redirect(url_for('captcha', return_to=request.full_path))
     
     search_query = request.args.get('search', '').strip().lower()
     
@@ -55,16 +29,3 @@ def index():
     paginated_cars = filtered_cars[start:end]
     
     return render_template('listing.html', cars=paginated_cars, page=page, total_pages=total_pages, search_query=search_query, **chaos_result)
-
-@app.route('/car/<int:id>')
-def car_detail(id):
-    chaos_result = check_chaos()
-    if chaos_result == '500_error':
-        return "Internal Server Error", 500
-    car = next((c for c in cars if c['id'] == id), None)
-    if car is None:
-        return "Car not found", 404
-    return render_template('detail.html', car=car, **chaos_result)
-
-if __name__ == '__main__':
-    app.run(debug=True)

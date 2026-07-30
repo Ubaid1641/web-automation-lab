@@ -160,5 +160,26 @@
     <div id="content">
         {% block content %}{% endblock %}
     </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Cookie banner handling
+            const acceptCookiesBtn = document.getElementById('accept-cookies');
+            const cookieBanner = document.getElementById('cookie-banner');
+            if (acceptCookiesBtn && cookieBanner) {
+                acceptCookiesBtn.addEventListener('click', function() {
+                    cookieBanner.style.display = 'none';
+                });
+            }
+
+            // Popup handling
+            const closePopupBtn = document.getElementById('close-popup');
+            const popupOverlay = document.getElementById('newsletter-popup-overlay');
+            if (closePopupBtn && popupOverlay) {
+                closePopupBtn.addEventListener('click', function() {
+                    popupOverlay.style.display = 'none';
+                });
+            }
+        });
+    </script>
 </body>
 </html>
