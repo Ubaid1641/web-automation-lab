@@ -1,7 +1,6 @@
 """Logging and screenshot utilities for the bot."""
 
 import logging
-import os
 from pathlib import Path
 
 # Ensure runs directory exists
@@ -9,6 +8,17 @@ RUNS_DIR = Path(__file__).parent.parent / "runs"
 RUNS_DIR.mkdir(exist_ok=True)
 
 LOG_FILE = RUNS_DIR / "bot.log"
+
+# Global logger instance
+_logger = None
+
+
+def get_logger():
+    """Get the configured logger instance."""
+    global _logger
+    if _logger is None:
+        _logger = setup_logging()
+    return _logger
 
 
 def setup_logging():

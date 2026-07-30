@@ -13,32 +13,18 @@ from bot.selectors import (
     CAR_MILEAGE,
     CAR_CONDITION,
     CAR_DESCRIPTION,
-    ACCEPT_COOKIES,
-    COOKIE_BANNER,
-    CLOSE_POPUP,
-    NEWSLETTER_POPUP_OVERLAY,
 )
 from bot.reporting import setup_logging, take_screenshot
+from bot.handlers.cookie_handler import handle_cookies
+from bot.handlers.popup_handler import dismiss_popups
+from bot.handlers.captcha_handler import handle_captcha
+from bot.handlers.error_handler import retry_on_server_error
 
 # Ensure runs directory exists
 RUNS_DIR = Path(__file__).parent.parent / "runs"
 RUNS_DIR.mkdir(exist_ok=True)
 
 BASE_URL = "http://localhost:5000"
-
-
-def accept_cookies_if_present(page):
-    """Accept cookies if the cookie banner is visible."""
-    if page.is_visible(COOKIE_BANNER):
-        page.click(ACCEPT_COOKIES)
-        page.wait_for_selector(COOKIE_BANNER, state="hidden")
-
-
-def close_popup_if_present(page):
-    """Close newsletter popup if visible."""
-    if page.is_visible(NEWSLETTER_POPUP_OVERLAY):
-        page.click(CLOSE_POPUP)
-        page.wait_for_selector(NEWSLETTER_POPUP_OVERLAY, state="hidden")
 
 
 def extract_car_data(page):
@@ -68,6 +54,12 @@ def has_next_page(page):
     return page.is_visible(NEXT_PAGE)
 
 
+def navigate_to_url(page, url):
+    """Navigate to a URL with error handling."""
+    page.goto(url)
+    page.wait_for_load_state("networkidle")
+
+
 def go_to_next_page(page):
     """Click the next page link."""
     page.click(NEXT_PAGE)
@@ -88,12 +80,17 @@ def run():
 
         # Navigate to the homepage
         logger.info(f"Navigating to {BASE_URL}")
-        page.goto(BASE_URL)
-        page.wait_for_load_state("networkidle")
-
-        # Handle initial popups
-        accept_cookies_if_present(page)
-        close_popup_if_present(page)
+        
+        def _navigate():
+            navigate_to_url(page, BASE_URL)
+        
+        retry_on_server_error(_navigate)
+        
+        # Handle cookies immediately after load
+        handle_cookies(page)
+        
+        # Check for captcha after navigation
+        handle_captcha(page)
 
         # Take screenshot of initial page
         take_screenshot(page, "initial_page")
@@ -102,14 +99,27 @@ def run():
         while True:
             logger.info(f"Processing page {page_num}")
 
+            # Dismiss any popups before interacting
+            dismiss_popups(page)
+
             # Get all car links on this page
             car_links = get_all_car_links(page)
             logger.info(f"Found {len(car_links)} cars on page {page_num}")
 
             # Visit each car detail page
             for link in car_links:
-                page.goto(BASE_URL + link)
-                page.wait_for_load_state("networkidle")
+                def _visit_car():
+                    page.goto(BASE_URL + link)
+                    page.wait_for_load_state("networkidle")
+                
+                retry_on_server_error(_visit_car)
+                
+                # Check for captcha after navigation
+                handle_captcha(page)
+                
+                # Dismiss popups on detail page
+                dismiss_popups(page)
+                
                 page.wait_for_selector(CAR_TITLE)
 
                 car_data = extract_car_data(page)
@@ -119,11 +129,20 @@ def run():
 
             # Check if there's a next page
             if has_next_page(page):
-                go_to_next_page(page)
+                # Dismiss popups before clicking next
+                dismiss_popups(page)
+                
+                def _next_page():
+                    go_to_next_page(page)
+                
+                retry_on_server_error(_next_page)
+                
+                # Check for captcha after navigation
+                handle_captcha(page)
+                
                 page_num += 1
                 # Handle any popups that might appear on new page
-                accept_cookies_if_present(page)
-                close_popup_if_present(page)
+                dismiss_popups(page)
             else:
                 logger.info("No more pages")
                 break

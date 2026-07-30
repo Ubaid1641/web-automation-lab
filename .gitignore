@@ -1,1 +1,11 @@
-Nothing needs to be added to .gitignore since only Python source files (.py) were added without any build artifacts, dependencies, or temporary files.
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+runs/bot.log
+```
