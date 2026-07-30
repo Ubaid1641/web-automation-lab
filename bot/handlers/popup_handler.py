@@ -1,21 +1,42 @@
-import sys
-import os
+"""
+Handler for newsletter and other popups.
+"""
+import logging
+from playwright.sync_api import Page
 
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+logger = logging.getLogger(__name__)
 
-from page_selectors import NEWSLETTER_POPUP, CLOSE_POPUP
-from reporting import logger
-
-
-def dismiss_popups(page):
-    """Check for newsletter popup and close it if visible."""
+def dismiss_popups(page: Page) -> bool:
+    """
+    Checks if a newsletter popup is visible and dismisses it.
+    
+    Args:
+        page: The Playwright page object.
+        
+    Returns:
+        True if a popup was dismissed, False otherwise.
+    """
+    from bot.selectors import Selectors
+    
     try:
-        popup = page.locator(NEWSLETTER_POPUP)
-        if popup.is_visible():
-            logger.info("Newsletter popup detected, closing it")
-            page.locator(CLOSE_POPUP).click()
-            popup.wait_for(state="hidden", timeout=5000)
-            logger.info("Newsletter popup closed successfully")
+        # Check if popup is visible
+        popup = page.query_selector(Selectors.NEWSLETTER_POPUP)
+        
+        if popup and popup.is_visible():
+            logger.info("Newsletter popup detected. Dismissing...")
+            
+            close_btn = page.query_selector(Selectors.CLOSE_POPUP)
+            if close_btn:
+                close_btn.click()
+                logger.info("Popup dismissed.")
+                return True
+            else:
+                logger.warning("Popup found but close button missing.")
+                return False
+        else:
+            logger.debug("No popup found.")
+            return False
+            
     except Exception as e:
-        logger.warning(f"Error while trying to dismiss popups: {e}")
-
+        logger.error(f"Error dismissing popup: {e}")
+        return False

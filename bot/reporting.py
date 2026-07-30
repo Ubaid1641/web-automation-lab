@@ -1,38 +1,88 @@
+"""
+Logging and screenshot utilities for the bot.
+"""
 import logging
 import os
 from datetime import datetime
+from pathlib import Path
 
-# Ensure runs directory exists
-RUNS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "runs")
-os.makedirs(RUNS_DIR, exist_ok=True)
+# Ensure the runs directory exists
+RUNS_DIR = Path("runs")
+RUNS_DIR.mkdir(exist_ok=True)
 
-# Set up logging
-logger = logging.getLogger("web_automation_bot")
-logger.setLevel(logging.DEBUG)
+LOG_FILE = RUNS_DIR / "bot.log"
 
-# Console handler
-console_handler = logging.StreamHandler()
-console_handler.setLevel(logging.INFO)
-console_formatter = logging.Formatter("%(asctime)s - %(levelname)s - %(message)s")
-console_handler.setFormatter(console_formatter)
+def setup_logging():
+    """
+    Configures Python logging to write to both console and a file.
+    Format includes timestamp, level, and message.
+    """
+    # Create a custom logger
+    logger = logging.getLogger()
+    logger.setLevel(logging.INFO)  # Set root logger level
+    
+    # Clear any existing handlers to avoid duplicates
+    if logger.hasHandlers():
+        logger.handlers.clear()
 
-# File handler
-log_file_path = os.path.join(RUNS_DIR, "bot.log")
-file_handler = logging.FileHandler(log_file_path)
-file_handler.setLevel(logging.DEBUG)
-file_formatter = logging.Formatter("%(asctime)s - %(name)s - %(levelname)s - %(message)s")
-file_handler.setFormatter(file_formatter)
+    # Create formatter
+    formatter = logging.Formatter(
+        '%(asctime)s - %(levelname)s - %(message)s',
+        datefmt='%Y-%m-%d %H:%M:%S'
+    )
 
-# Add handlers
-if not logger.handlers:
+    # Console Handler
+    console_handler = logging.StreamHandler()
+    console_handler.setLevel(logging.INFO)
+    console_handler.setFormatter(formatter)
     logger.addHandler(console_handler)
+
+    # File Handler
+    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')
+    file_handler.setLevel(logging.INFO)
+    file_handler.setFormatter(formatter)
     logger.addHandler(file_handler)
 
+    logging.info("Logging initialized successfully.")
 
-def take_screenshot(page, name):
-    """Save a screenshot to the runs directory."""
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    screenshot_path = os.path.join(RUNS_DIR, f"{name}_{timestamp}.png")
-    page.screenshot(path=screenshot_path)
-    logger.info(f"Screenshot saved: {screenshot_path}")
-    return screenshot_path
+
+def log_action(message: str):
+    """
+    Logs an informational message about a bot action.
+    """
+    logging.info(f"ACTION: {message}")
+
+
+def log_error(message: str):
+    """
+    Logs an error message.
+    """
+    logging.error(f"ERROR: {message}")
+
+
+def log_warning(message: str):
+    """
+    Logs a warning message.
+    """
+    logging.warning(f"WARNING: {message}")
+
+
+def take_screenshot(page, name: str):
+    """
+    Takes a screenshot of the current page and saves it in the runs/ directory.
+    
+    Args:
+        page: The Playwright page object.
+        name: A descriptive name for the screenshot (no extension needed).
+    """
+    try:
+        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        filename = f"{name}_{timestamp}.png"
+        filepath = RUNS_DIR / filename
+        
+        page.screenshot(path=str(filepath), full_page=False)
+        logging.info(f"Screenshot saved: {filepath}")
+        return str(filepath)
+    except Exception as e:
+        logging.error(f"Failed to take screenshot '{name}': {e}")
+        return None

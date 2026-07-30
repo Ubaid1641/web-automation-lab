@@ -1,20 +1,48 @@
-import sys
-import os
+"""
+Handler for cookie consent banners.
+"""
+import logging
+from playwright.sync_api import Page, TimeoutError
 
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+logger = logging.getLogger(__name__)
 
-from page_selectors import COOKIE_BANNER, ACCEPT_COOKIES
-from reporting import logger
-
-
-def handle_cookies(page):
-    """Accept cookie banner if visible and wait for it to disappear."""
+def handle_cookies(page: Page) -> bool:
+    """
+    Checks for a cookie banner and accepts cookies if found.
+    
+    Args:
+        page: The Playwright page object.
+        
+    Returns:
+        True if cookie banner was handled, False otherwise.
+    """
+    from bot.selectors import Selectors
+    
     try:
-        banner = page.locator(COOKIE_BANNER)
-        if banner.is_visible():
-            logger.info("Cookie banner detected, accepting cookies")
-            page.locator(ACCEPT_COOKIES).click()
-            banner.wait_for(state="hidden", timeout=5000)
-            logger.info("Cookie banner accepted and dismissed")
+        # Check if cookie banner is visible with a short timeout
+        cookie_banner = page.query_selector(Selectors.COOKIE_BANNER)
+        
+        if cookie_banner and cookie_banner.is_visible():
+            logger.info("Cookie banner detected. Accepting cookies...")
+            
+            accept_btn = page.query_selector(Selectors.ACCEPT_COOKIES)
+            if accept_btn:
+                accept_btn.click()
+                # Wait for banner to disappear
+                try:
+                    page.wait_for_selector(Selectors.COOKIE_BANNER, state="hidden", timeout=5000)
+                    logger.info("Cookies accepted, banner dismissed.")
+                    return True
+                except TimeoutError:
+                    logger.warning("Cookie banner did not disappear, but accept was clicked.")
+                    return True
+            else:
+                logger.warning("Cookie banner found but accept button missing.")
+                return False
+        else:
+            logger.debug("No cookie banner found.")
+            return False
+            
     except Exception as e:
-        logger.warning(f"Error while handling cookie banner: {e}")
+        logger.error(f"Error handling cookies: {e}")
+        return False
