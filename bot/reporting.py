@@ -59,4 +59,6 @@ def take_screenshot(page, name: str):
     """
     screenshot_path = RUNS_DIR / f"{name}.png"
     page.screenshot(path=str(screenshot_path))
-    logging.info(f"Screenshot saved: {screenshot_path}")
+    _logger = get_logger()
+    if _logger:
+        _logger.info(f"Screenshot saved: {screenshot_path}")
