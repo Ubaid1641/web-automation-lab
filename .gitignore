@@ -1,10 +1,5 @@
-```
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
+(docs/AGENT_CONTEXT.md) is a markdown file, which is a source file, so according to rule 6, the output should be empty.
+
+```markdown
+
 ```

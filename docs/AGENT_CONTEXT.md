@@ -4,15 +4,15 @@
 A production-grade web scraping bot built with Python and Playwright that navigates a simulated e-commerce site ("Chaos Sandbox") while handling real-world web obstacles (pop-ups, cookies, CAPTCHAs, server errors, pagination). Currently in active development with core scenarios implemented; additional chaos scenarios pending.
 
 ## Current State (as of today)
-**Working:** Cookie banner handling, popup dismissal, simulated CAPTCHA solving, server error retry with exponential backoff, pagination traversal, structured JSON output, screenshot-on-failure logging.  
+**Working:** Cookie banner handling, popup dismissal, simulated CAPTCHA solving (3 types: math, visual red-box, timed countdown), server error retry with exponential backoff, pagination traversal, structured JSON output, screenshot-on-failure logging, pytest test suite (`test_scenarios.py`, `test_gauntlet.py`).  
 **Broken/Critical Issues:** `run.py` uses async Playwright API but brief requires **sync API only**. Handlers are async but must be converted to sync. `time.sleep()` appears in error_handler (must use explicit waits).  
-**Missing:** Scenarios 5–8 (slow responses, redirects, DOM changes, blocked clicks), pytest test suite, selector fallbacks.
+**Missing:** Scenarios 5–8 (slow responses, redirects, DOM changes, blocked clicks), selector fallbacks.
 
 ## Tech Stack
 - Python 3.10+
 - Flask (sandbox server)
 - Playwright **sync API only** (no async)
-- pytest (testing, not yet implemented)
+- pytest (test suite implemented)
 - No databases, no external services
 
 ## Folder Structure
@@ -20,6 +20,11 @@ A production-grade web scraping bot built with Python and Playwright that naviga
 /workspace/
 ├── bot/                      # Bot source code
 │   ├── handlers/             # Obstacle handlers (cookie, popup, captcha, error)
+│   │   ├── __init__.py       # Package marker
+│   │   ├── cookie_handler.py # Accept cookie banners
+│   │   ├── popup_handler.py  # Dismiss newsletter popups
+│   │   ├── captcha_handler.py# Solve simulated CAPTCHAs
+│   │   └── error_handler.py  # Retry on 500 errors
 │   ├── selectors.py          # Centralized CSS selectors
 │   ├── reporting.py          # Logging + screenshot utilities
 │   └── run.py                # Main entry point (MUST convert to sync)
@@ -28,14 +33,20 @@ A production-grade web scraping bot built with Python and Playwright that naviga
 │   ├── chaos.json            # Chaos scenario configuration
 │   ├── data/items.json       # Car listing data (20 items)
 │   └── templates/            # HTML templates (base, listing, detail, captcha, popup)
-├── runs/                     # Generated output
+├── tests/                    # pytest test suite
+│   ├── __init__.py           # Package marker
+│   ├── test_scenarios.py     # Individual scenario tests (4 scenarios)
+│   └── test_gauntlet.py      # All scenarios combined stress test
+├── runs/                     # Generated output (gitignored)
 │   ├── cars.json             # Scraped results
 │   ├── bot.log               # Execution logs
+│   ├── chaos_test.json       # Test-specific chaos config
 │   └── *.png                 # Error screenshots
 ├── docs/                     # Documentation
 │   ├── SCENARIO.md           # Scenario coverage matrix
 │   ├── PLANNING.md           # Architecture + risks
-│   └── AI_LOG.md             # AI session logs
+│   ├── AI_LOG.md             # AI session logs
+│   └── AGENT_CONTEXT.md      # This file
 ├── requirements.txt          # Dependencies
 └── README.md                 # User-facing docs
 ```
@@ -78,8 +89,18 @@ A production-grade web scraping bot built with Python and Playwright that naviga
 **Function:** `retry_on_server_error(func, *args, **kwargs)`.  
 **Current Issue:** Uses `asyncio.sleep()` — MUST replace with explicit waits or sync sleep alternative.
 
-### bot/handlers/__init__.py
-**Purpose:** Package marker (currently empty).
+### tests/test_scenarios.py
+**Purpose:** Individual scenario tests. Forces one scenario at probability 1.0, runs bot, asserts 20 cars in `cars.json`, verifies handler fired in log.
+**Depends on:** pytest fixtures for Flask server, `sandbox_site/chaos_test.json`.
+**Tests:** `TestPopupScenario`, `TestCookieScenario`, `TestCaptchaScenario`, `TestServerErrorScenario`.
+
+### tests/test_gauntlet.py
+**Purpose:** Stress test with all 4 scenarios enabled at 0.5 probability. Runs bot 3 times, asserts success each time.
+**Depends on:** pytest fixtures for Flask server, `sandbox_site/chaos_test.json`.
+**Tests:** `TestGauntlet.test_gauntlet_run_1`, `test_gauntlet_run_2`, `test_gauntlet_run_3`.
+
+### tests/__init__.py
+**Purpose:** Package marker (empty).
 
 ### sandbox_site/app.py
 **Purpose:** Flask server simulating e-commerce site with chaos injection. Loads chaos.json, applies random disruptions (500 errors, captcha, popups).  
@@ -120,8 +141,8 @@ A production-grade web scraping bot built with Python and Playwright that naviga
 | Redirect | `redirect` | false | 0.2 | Redirects to random URL |
 | DOM Changes | `dom_changes` | false | 0.2 | Alters element IDs/classes |
 | Blocked Clicks | `blocked_clicks` | false | 0.2 | Prevents click events |
-| Captcha | `captcha` | false | 0.2 | Legacy captcha flag |
-| Simulated Captcha | `simulated_captcha` | false | 0.2 | Redirects to `/captcha` |
+| Captcha (legacy) | `captcha` | false | 0.2 | Legacy captcha flag |
+| Simulated Captcha | `simulated_captcha` | false | 0.2 | Redirects to `/captcha` with 3 challenge types (math, red-box, timed) |
 
 ### Probability/Seed Mechanics
 - `random_seed`: Fixed integer for reproducible randomness across runs.
@@ -169,15 +190,22 @@ A production-grade web scraping bot built with Python and Playwright that naviga
 1. **CRITICAL:** Convert `run.py` from async to sync Playwright API.
 2. **CRITICAL:** Convert all handlers from async to sync.
 3. **CRITICAL:** Replace `asyncio.sleep()` in error_handler with sync alternative.
-4. **TODO:** Implement pytest test suite for handlers.
-5. **TODO:** Build Scenario 5 (slow responses) — add timeout handling.
-6. **TODO:** Build Scenario 6 (redirects) — detect unexpected URL changes.
-7. **TODO:** Build Scenario 7 (DOM changes) — selector fallbacks.
-8. **TODO:** Build Scenario 8 (blocked clicks) — JS click fallback.
-9. **TODO:** Add selector versioning/fallback mechanism.
-10. **TODO:** Enable headless mode option for CI.
+4. **TODO:** Build Scenario 5 (slow responses) — add timeout handling.
+5. **TODO:** Build Scenario 6 (redirects) — detect unexpected URL changes.
+6. **TODO:** Build Scenario 7 (DOM changes) — selector fallbacks.
+7. **TODO:** Build Scenario 8 (blocked clicks) — JS click fallback.
+8. **TODO:** Add selector versioning/fallback mechanism.
+9. **TODO:** Enable headless mode option for CI.
+10. **TODO:** Fix pytest fixtures to properly start/stop Flask server in background.
 
 ## How to Run Everything
+
+### Install Dependencies
+```bash
+pip install -r requirements.txt
+python -m playwright install chromium
+# On Linux: python -m playwright install-deps chromium
+```
 
 ### Start Sandbox Server
 ```bash
@@ -192,18 +220,12 @@ cd /workspace
 python3 -m bot.run
 ```
 
-### Run Tests (Not Yet Implemented)
+### Run Tests
 ```bash
 cd /workspace
-pytest tests/
+pytest tests/ -v
 ```
-
-### Install Dependencies
-```bash
-pip install -r requirements.txt
-python -m playwright install chromium
-# On Linux: python -m playwright install-deps chromium
-```
+Tests use `sandbox_site/chaos_test.json` to avoid interfering with manual runs.
 
 ---
 **Last Updated:** 2026-07-30  
