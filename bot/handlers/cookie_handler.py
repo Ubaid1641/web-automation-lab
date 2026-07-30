@@ -1,23 +1,17 @@
-"""Handler for cookie consent banner."""
-
+from bot.selectors import Selectors
 from bot.reporting import get_logger
 
 logger = get_logger()
 
-
-def handle_cookies(page):
-    """
-    Check if the cookie banner is visible and accept cookies.
-    Should be called immediately after the initial page load.
-    """
+async def handle_cookies(page):
     try:
-        cookie_banner = page.locator("#cookie-banner")
-        if cookie_banner.is_visible():
-            logger.info("Cookie banner detected, accepting cookies...")
-            accept_button = page.locator("#accept-cookies")
-            accept_button.click()
-            # Wait for the banner to disappear
-            cookie_banner.wait_for(state="hidden", timeout=5000)
+        locator = page.locator(Selectors.COOKIE_BANNER)
+        if await locator.is_visible(timeout=2000):
+            logger.info("Cookie banner found. Accepting...")
+            await locator.locator(Selectors.ACCEPT_COOKIES).click()
+            await locator.wait_for(state="hidden", timeout=5000)
             logger.info("Cookies accepted.")
+        else:
+            logger.debug("No cookie banner detected.")
     except Exception as e:
-        logger.debug(f"No cookie banner or error occurred: {e}")
+        logger.warning(f"Cookie handler issue (non-fatal): {e}")

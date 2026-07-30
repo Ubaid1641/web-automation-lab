@@ -1,42 +1,31 @@
-"""Handler for retrying actions on server errors."""
-
-import time
-from playwright.sync_api import Error as PlaywrightError
+import asyncio
 from bot.reporting import get_logger, take_screenshot
 
 logger = get_logger()
 
-
-def retry_on_server_error(func, *args, **kwargs):
-    """
-    Wrap navigation actions with retry logic.
-    If a Playwright Error or timeout occurs, log the error, take a screenshot,
-    wait with exponential backoff (2s, 4s, 8s), and retry up to 3 times.
-    """
+async def retry_on_server_error(func, *args, **kwargs):
     max_retries = 3
-    base_delay = 2  # seconds
+    base_delay = 2
+    
+    page = kwargs.get('page') if 'page' in kwargs else (args[0] if args else None)
     
     for attempt in range(1, max_retries + 1):
         try:
-            return func(*args, **kwargs)
-        except PlaywrightError as e:
-            logger.error(f"Attempt {attempt} failed: {e}")
-            
-            # Take a screenshot for debugging
-            screenshot_name = f"error_attempt_{attempt}"
-            if len(args) > 0 and hasattr(args[0], 'screenshot'):
-                # First arg is likely the page object
-                page = args[0]
-                take_screenshot(page, screenshot_name)
+            return await func(*args, **kwargs)
+        except Exception as e:
+            logger.error(f"Attempt {attempt}/{max_retries} failed: {e}")
             
             if attempt < max_retries:
-                delay = base_delay * (2 ** (attempt - 1))  # Exponential backoff: 2, 4, 8
-                logger.warning(f"Retrying in {delay} seconds...")
-                time.sleep(delay)
+                delay = base_delay * (2 ** (attempt - 1))
+                logger.info(f"Waiting {delay}s before retry...")
+                
+                if page:
+                    try:
+                        await take_screenshot(page, f"error_retry_{attempt}")
+                    except:
+                        pass
+                
+                await asyncio.sleep(delay)
             else:
-                logger.error("Max retries reached. Raising exception.")
+                logger.critical("Max retries reached. Raising exception.")
                 raise
-        except Exception as e:
-            # Re-raise non-retryable exceptions
-            logger.error(f"Non-retryable error: {e}")
-            raise

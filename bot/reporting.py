@@ -1,64 +1,41 @@
-"""Logging and screenshot utilities for the bot."""
-
 import logging
+import os
 from pathlib import Path
+from datetime import datetime
 
-# Ensure runs directory exists
-RUNS_DIR = Path(__file__).parent.parent / "runs"
+RUNS_DIR = Path("runs")
 RUNS_DIR.mkdir(exist_ok=True)
 
-LOG_FILE = RUNS_DIR / "bot.log"
-
-# Global logger instance
-_logger = None
-
-
-def get_logger():
-    """Get the configured logger instance."""
-    global _logger
-    if _logger is None:
-        _logger = setup_logging()
-    return _logger
-
-
 def setup_logging():
-    """Configure logging to output to both console and file."""
-    logger = logging.getLogger("bot")
-    logger.setLevel(logging.INFO)
-
-    # Clear any existing handlers
-    logger.handlers.clear()
-
-    # Create formatter
-    formatter = logging.Formatter(
-        "%(asctime)s - %(levelname)s - %(message)s",
-        datefmt="%Y-%m-%d %H:%M:%S",
-    )
-
-    # Console handler
-    console_handler = logging.StreamHandler()
-    console_handler.setLevel(logging.INFO)
-    console_handler.setFormatter(formatter)
-    logger.addHandler(console_handler)
-
-    # File handler
-    file_handler = logging.FileHandler(LOG_FILE)
-    file_handler.setLevel(logging.INFO)
-    file_handler.setFormatter(formatter)
-    logger.addHandler(file_handler)
-
+    logger = logging.getLogger("BotLogger")
+    logger.setLevel(logging.DEBUG)
+    
+    if not logger.handlers:
+        formatter = logging.Formatter('%(asctime)s - %(levelname)s - %(message)s')
+        
+        fh = logging.FileHandler(RUNS_DIR / "bot.log")
+        fh.setLevel(logging.DEBUG)
+        fh.setFormatter(formatter)
+        logger.addHandler(fh)
+        
+        ch = logging.StreamHandler()
+        ch.setLevel(logging.INFO)
+        ch.setFormatter(formatter)
+        logger.addHandler(ch)
+    
     return logger
 
+def get_logger():
+    return logging.getLogger("BotLogger")
 
-def take_screenshot(page, name: str):
-    """Save a screenshot of the page to the runs directory.
-
-    Args:
-        page: Playwright Page object
-        name: Name for the screenshot (without extension)
-    """
-    screenshot_path = RUNS_DIR / f"{name}.png"
-    page.screenshot(path=str(screenshot_path))
-    _logger = get_logger()
-    if _logger:
-        _logger.info(f"Screenshot saved: {screenshot_path}")
+async def take_screenshot(page, name):
+    logger = get_logger()
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    filename = f"{name}_{timestamp}.png"
+    path = RUNS_DIR / filename
+    
+    try:
+        await page.screenshot(path=str(path), full_page=False)
+        logger.info(f"Screenshot saved: {filename}")
+    except Exception as e:
+        logger.error(f"Failed to save screenshot {filename}: {e}")
