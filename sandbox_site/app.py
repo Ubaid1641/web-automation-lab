@@ -1,17 +1,21 @@
 import json
 import random
 import logging
+from pathlib import Path
 from flask import Flask, render_template, request, redirect, url_for
 
 app = Flask(__name__)
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
+# Get base directory for relative paths
+BASE_DIR = Path(__file__).parent
+
 # Load data and chaos config
-with open('data/items.json', 'r') as f:
+with open(BASE_DIR / 'data' / 'items.json', 'r') as f:
     cars = json.load(f)
 
-with open('chaos.json', 'r') as f:
+with open(BASE_DIR / 'chaos.json', 'r') as f:
     chaos_config = json.load(f)
 
 # Set random seed for reproducibility
