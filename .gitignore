@@ -1,5 +1,15 @@
-(docs/AGENT_CONTEXT.md) is a markdown file, which is a source file, so according to rule 6, the output should be empty.
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-```markdown
+# Logs
+*.log
 
+# Environment
+.env
+.env.local
+*.env.*
 ```
