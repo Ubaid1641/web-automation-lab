@@ -12,31 +12,48 @@ from handlers.captcha_handler import handle_captcha
 from handlers.error_handler import retry_on_server_error
 
 
-def _validate_page_response(page, expected_selector, error_selector):
-    """Validate page loaded correctly."""
+def _validate_page_response(page, expected_selector, error_selector=None):
+    """Validate page loaded correctly by checking for expected and error selectors."""
     if error_selector:
         if page.locator(error_selector).count() > 0:
             logger.warning(f"Error selector {error_selector} found on page")
+    if expected_selector:
+        if page.locator(expected_selector).count() == 0:
+            logger.warning(f"Expected selector {expected_selector} not found on page")
 
 
-def go_back_to_listings(page):
-    """Go back to listings page, handle popups."""
+def go_back_to_listings(page, base_url):
+    """
+    Go back to listings page, handle popups before clicking.
+    
+    Args:
+        page: Playwright page object
+        base_url: Base URL to navigate back to if needed
+    """
+    # Dismiss any popups before clicking
     dismiss_popups(page)
     
     def navigate_back():
-        page.wait_for_selector(BACK_TO_LISTINGS)
+        """Navigate back action wrapped for retry."""
+        page.wait_for_selector(BACK_TO_LISTINGS, timeout=10000)
         page.click(BACK_TO_LISTINGS)
         page.wait_for_load_state("domcontentloaded")
     
-    retry_on_server_error(page, navigate_back)
+    # Wrap navigation in retry logic with target URL for recovery
+    retry_on_server_error(page, navigate_back, target_url=base_url)
     
-    _validate_page_response(page, None, CAR_LIST)
+    # Validate we're back on the listings page
+    _validate_page_response(page, CAR_LIST)
+    
+    # Check for captcha after navigation
     handle_captcha(page)
-    page.wait_for_selector(CAR_LIST)
+    
+    # Wait for car list to be present
+    page.wait_for_selector(CAR_LIST, timeout=10000)
 
 
 def run_bot():
-    """Main bot execution."""
+    """Main bot execution with resilience handlers."""
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=False)
         context = browser.new_context()
@@ -45,12 +62,12 @@ def run_bot():
         # Navigate to the sandbox site
         base_url = "http://localhost:5000"
         
-        # Initial page load with cookie handling
+        # Initial page load wrapped in retry logic
         def initial_navigation():
-            page.goto(base_url)
-            page.wait_for_load_state("networkidle")
+            """Initial navigation to base URL."""
+            page.goto(base_url, wait_until="domcontentloaded")
         
-        retry_on_server_error(page, initial_navigation)
+        retry_on_server_error(page, initial_navigation, target_url=base_url)
         
         # Handle cookies immediately after initial load
         handle_cookies(page)
@@ -58,18 +75,33 @@ def run_bot():
         # Check for captcha after navigation
         handle_captcha(page)
         
+        # Dismiss any popups that may have appeared
+        dismiss_popups(page)
+        
         # Example: Click on car links with popup dismissal before each action
         car_links = page.locator(CAR_LINK)
         if car_links.count() > 0:
+            # Dismiss popups before clicking
             dismiss_popups(page)
-            car_links.first.click()
             
-            # Check for captcha after navigation
+            # Click first car link wrapped in retry logic
+            def click_first_car():
+                """Click first car link action."""
+                car_links.first.click()
+                page.wait_for_load_state("domcontentloaded")
+            
+            retry_on_server_error(page, click_first_car, target_url=base_url)
+            
+            # Check for captcha after navigation to detail page
             handle_captcha(page)
             
+            # Dismiss any popups on detail page
+            dismiss_popups(page)
+            
             # Go back to listings
-            go_back_to_listings(page)
+            go_back_to_listings(page, base_url)
         
+        logger.info("Bot execution completed successfully")
         browser.close()
 
 
