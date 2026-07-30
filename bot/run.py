@@ -74,26 +74,20 @@ def run():
     cars = []
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=False)
+        browser = p.chromium.launch(headless=True)
         context = browser.new_context()
         page = context.new_page()
 
         # Navigate to the homepage
         logger.info(f"Navigating to {BASE_URL}")
         
-        def _navigate():
-            navigate_to_url(page, BASE_URL)
-        
-        retry_on_server_error(_navigate)
+        retry_on_server_error(navigate_to_url, page, BASE_URL)
         
         # Handle cookies immediately after load
         handle_cookies(page)
         
         # Check for captcha after navigation
         handle_captcha(page)
-
-        # Take screenshot of initial page
-        take_screenshot(page, "initial_page")
 
         page_num = 1
         while True:
@@ -108,11 +102,7 @@ def run():
 
             # Visit each car detail page
             for link in car_links:
-                def _visit_car():
-                    page.goto(BASE_URL + link)
-                    page.wait_for_load_state("networkidle")
-                
-                retry_on_server_error(_visit_car)
+                retry_on_server_error(navigate_to_url, page, BASE_URL + link)
                 
                 # Check for captcha after navigation
                 handle_captcha(page)
@@ -132,10 +122,7 @@ def run():
                 # Dismiss popups before clicking next
                 dismiss_popups(page)
                 
-                def _next_page():
-                    go_to_next_page(page)
-                
-                retry_on_server_error(_next_page)
+                retry_on_server_error(go_to_next_page, page)
                 
                 # Check for captcha after navigation
                 handle_captcha(page)
