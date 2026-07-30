@@ -43,7 +43,7 @@ def run_bot():
         page = context.new_page()
         
         # Navigate to the sandbox site
-        base_url = "http://localhost:8000"
+        base_url = "http://localhost:5000"
         
         # Initial page load with cookie handling
         def initial_navigation():
