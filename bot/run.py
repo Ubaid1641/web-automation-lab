@@ -92,28 +92,29 @@ def run_bot():
             while page_count <= max_pages:
                 logger.info(f"--- Processing Page {page_count} ---")
                 
-                # Wait for car list
+                # Wait for car list container
                 try:
                     page.wait_for_selector(CAR_LIST, timeout=10000)
                 except PlaywrightTimeout:
-                    logger.error(f"Car list not found on page {page_count}")
+                    logger.error(f"Car list container not found on page {page_count}")
                     take_screenshot(page, f"page_{page_count}_no_cars")
                     break
                 
                 # Dismiss any popups
                 dismiss_popups(page)
                 
-                # Get all car links
-                car_links = page.locator(CAR_LINK).all()
-                logger.info(f"Found {len(car_links)} cars on this page.")
+                # Get all car cards, then find links inside them
+                car_cards = page.locator(CAR_CARD).all()
+                logger.info(f"Found {len(car_cards)} car cards on this page.")
                 
-                if not car_links:
-                    logger.warning("No car links found. Stopping pagination.")
+                if not car_cards:
+                    logger.warning("No car cards found. Stopping pagination.")
                     break
                 
                 # Visit each car
-                for i, link in enumerate(car_links):
+                for i, card in enumerate(car_cards):
                     try:
+                        link = card.locator("a.car-link").first
                         href = link.get_attribute("href")
                         if not href:
                             continue

@@ -5,8 +5,9 @@ Includes fallback selectors for DOM changes scenario.
 """
 
 # List Page Selectors (matching sandbox_site/templates/listing.html)
-CAR_LIST = ".car-card"  # Each car is in a <li class="car-card">
-CAR_LINK = "a.car-link"  # Link inside car card
+CAR_LIST = "#car-list"  # The UL container holding all cars
+CAR_CARD = "li.car-card"  # Each car item in the list
+CAR_LINK = "li.car-card a.car-link"  # Link inside each car card
 NEXT_PAGE = "a#next-page"  # Next pagination link by ID
 NEXT_PAGE_FALLBACK = "a:has-text('Next')"  # Fallback for DOM changes
 
@@ -27,7 +28,7 @@ ACCEPT_COOKIES_FALLBACK = "button:has-text('Accept')"  # Fallback
 NEWSLETTER_POPUP = "#newsletter-popup"  # Newsletter modal
 CLOSE_POPUP = "#close-popup"  # Close button
 CLOSE_POPUP_FALLBACK = "button:has-text('Close')"  # Fallback
-POPUP_OVERLAY = ".popup-overlay"  # For clicking outside to close
+POPUP_OVERLAY = "#newsletter-popup-overlay"  # Overlay container
 
 # Captcha Selectors (matching captcha.html)
 CAPTCHA_PAGE_INDICATOR = "#challenge-type-label"  # Indicates captcha page
