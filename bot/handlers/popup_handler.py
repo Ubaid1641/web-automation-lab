@@ -24,7 +24,7 @@ def dismiss_popups(page):
         # Check if popup overlay is visible (the outer container)
         overlay = page.locator("#newsletter-popup-overlay")
         
-        if not overlay.is_visible(timeout=2000):
+        if not overlay.is_visible(timeout=1000):
             logger.debug("No popup detected.")
             return False
         

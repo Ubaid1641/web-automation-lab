@@ -83,7 +83,7 @@ def run_bot():
                 dismiss_popups(page)
                 return True
 
-            retry_on_server_error(_initial_load)
+            retry_on_server_error(_initial_load, page)
             
             # === Main Scraping Loop (Pagination) ===
             page_count = 1
@@ -120,13 +120,13 @@ def run_bot():
                             continue
                         
                         full_url = href if href.startswith("http") else f"{base_url}{href}"
-                        logger.info(f"[{i+1}/{len(car_links)}] Visiting: {full_url}")
+                        logger.info(f"[{i+1}/{len(car_cards)}] Visiting: {full_url}")
                         
                         # Navigate with retry logic
                         def goto_car():
                             page.goto(full_url, wait_until="domcontentloaded", timeout=15000)
                         
-                        retry_on_server_error(goto_car)
+                        retry_on_server_error(goto_car, page)
                         
                         # Post-navigation checks
                         handle_captcha(page)
@@ -143,7 +143,7 @@ def run_bot():
                         def go_back():
                             page.goto(current_list_url, wait_until="domcontentloaded", timeout=15000)
                         
-                        retry_on_server_error(go_back)
+                        retry_on_server_error(go_back, page)
                         handle_captcha(page)
                         dismiss_popups(page)
                         
@@ -168,7 +168,7 @@ def run_bot():
                         page.wait_for_load_state("domcontentloaded")
                     
                     try:
-                        retry_on_server_error(click_next)
+                        retry_on_server_error(click_next, page)
                         handle_captcha(page)
                         dismiss_popups(page)
                         current_list_url = page.url

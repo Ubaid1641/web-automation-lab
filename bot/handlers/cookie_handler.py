@@ -23,7 +23,7 @@ def handle_cookies(page):
         # Check if cookie banner is visible
         cookie_banner = page.locator(COOKIE_BANNER)
         
-        if cookie_banner.is_visible(timeout=2000):
+        if cookie_banner.is_visible(timeout=1000):
             logger.info("Cookie banner detected. Accepting...")
             
             # Click accept button
