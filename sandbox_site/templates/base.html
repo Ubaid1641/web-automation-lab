@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Used Cars{% endblock %}</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding-bottom: 80px; /* Space for cookie banner */
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        #car-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .car-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .car-link {
+            text-decoration: none;
+            color: inherit;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .car-link:hover {
+            color: #007bff;
+        }
+
+        #pagination {
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        #pagination a {
+            margin: 0 0.5rem;
+            text-decoration: none;
+            color: #007bff;
+        }
+
+        #pagination a:hover {
+            text-decoration: underline;
+        }
+
+        #cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #ff6b6b;
+            color: white;
+            padding: 1.25rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            z-index: 1000;
+        }
+
+        #cookie-banner button {
+            background: white;
+            color: #ff6b6b;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        #newsletter-popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1001;
+        }
+
+        #newsletter-popup {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            max-width: 400px;
+            width: 90%;
+        }
+
+        #newsletter-popup button {
+            margin-top: 1rem;
+            background: #333;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        #back-to-listings {
+            display: inline-block;
+            margin-top: 1.5rem;
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        #back-to-listings:hover {
+            text-decoration: underline;
+        }
+
+        #car-title {
+            margin-bottom: 1rem;
+        }
+
+        #car-price, #car-mileage, #car-condition {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    {% if show_cookie_banner %}
+    <div id="cookie-banner">
+        <p>Cookie banner text here</p>
+        <button id="accept-cookies">Accept</button>
+    </div>
+    {% endif %}
+    
+    {% if show_popup %}
+    <div id="newsletter-popup-overlay">
+        {% include 'popup.html' %}
+    </div>
+    {% endif %}
+    
+    <div id="content">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>
