@@ -1,27 +1,45 @@
-# Resilient Web Automation Lab - Planning Document
+# Project Planning
 
-## Project Spec
-The Resilient Web Automation Lab includes two core components:
-- **Used Cars Sandbox Site**: A Python/Flask-based web application for used car listings that provides configurable chaos scenarios.
-- **Playwright Bot**: An automation script designed to navigate and interact with the sandbox site, demonstrating resilience to various disruptions.
+## Project Overview
+A resilient web automation lab demonstrating an automation bot that survives real-world disruptions on a chaos-engineered sandbox site.
+
+## Scenario List (8 Core)
+1. Random pop-up/modal
+2. Cookie/consent banner
+3. Simulated captcha gate
+4. Site down/server errors (500/503)
+5. Slow responses/timeouts
+6. Unexpected redirection
+7. DOM change/selector drift
+8. Blocked/intercepted clicks
 
 ## Architecture
-The sandbox site uses a `chaos.json` configuration file to manage disruptions:
-- **Toggle Control**: Each disruption (e.g., pop-ups, slow responses) has an `enabled` boolean flag to turn it on or off.
-- **Random Mode**: A `random` boolean flag enables random disruption selection, with a `seed` value for reproducibility.
-- **Scenario Parameters**: Each disruption supports additional parameters (e.g., pop-up content, delay duration for slow responses).
 
-## Scenario List
-1. **Pop-ups**: Bot waits for pop-up elements and closes them using explicit selectors before proceeding.
-2. **Cookies**: Bot accepts or declines cookie banners using pre-defined selectors and waits for consent state.
-3. **Captcha**: Bot detects captcha presence and waits or uses fallback logic if captcha cannot be solved programmatically.
-4. **500 errors**: Bot implements retry logic with exponential backoff when encountering 500 status codes.
-5. **Slow responses**: Bot configures flexible timeout settings and waits for elements to become interactable.
-6. **Redirects**: Bot handles automatic and manual redirects by waiting for navigation events and target URLs.
-7. **DOM changes**: Bot uses stable selectors, waits for DOM stabilization, and re-queries elements before interaction.
-8. **Blocked clicks**: Bot verifies element interactability, uses JavaScript clicks as fallback, and scrolls elements into view.
+### Sandbox Site
+- Flask server with chaos middleware
+- `chaos.json` controls scenario toggles and probabilities
+- Random seed for reproducibility
+- Templates for listing, detail, popup, captcha, promo, and alternate layout
 
-## Risks
-1. **Playwright Timeouts**: Mitigation: Use configurable timeout values, explicit waits for elements, and retry mechanisms.
-2. **Selector Brittleness**: Mitigation: Prefer stable selectors (data-testid, unique attributes), implement selector fallbacks, and keep selectors maintainable.
-3. **Non-Deterministic Behavior**: Mitigation: Use fixed seeds for random mode, capture screenshots on failures, and implement robust error logging.
+### Automation Bot
+- Playwright-based (Chromium)
+- Modular handlers in `bot/handlers/`
+- Centralized selectors with CSS fallback chains
+- Retry decorator with exponential backoff
+- Structured logging and screenshot capture
+
+## Key Design Decisions
+- Centralized selectors for maintainability
+- One handler per scenario for clean separation
+- Explicit waits instead of fixed sleeps
+- JavaScript evaluation for removing obstructions
+- Reproducible chaos via random seed
+
+## Risks & Mitigations
+| Risk | Mitigation |
+|------|-----------|
+| Bot hangs on slow responses | Explicit timeouts on all waits |
+| Selectors break with DOM drift | CSS fallback chains |
+| 500 errors crash bot | Retry decorator with backoff |
+| Popups block interactions | Global popup watcher |
+| Tests take too long | pytest-timeout on all tests |

@@ -1,16 +1,12 @@
 {% extends 'base.html' %}
-
 {% block title %}Used Cars Listing{% endblock %}
-
 {% block content %}
 <div class="container">
     <h1>Used Cars for Sale</h1>
-
     <form id="search-form" method="get" action="/" style="margin: 1.5rem 0;">
         <input type="text" id="search-input" name="search" placeholder="Search by make or model..." value="{{ search_query }}" style="padding: 0.5rem; width: 300px;">
         <button type="submit" id="search-button" style="padding: 0.5rem 1rem; margin-left: 0.5rem;">Search</button>
     </form>
-
     <ul id="car-list">
         {% for car in cars %}
         <li class="car-card">
@@ -20,8 +16,7 @@
         </li>
         {% endfor %}
     </ul>
-
-    <div id="pagination" style="margin-top: 2rem;">
+    <div id="pagination" style="margin-top: 2rem; text-align: center;">
         {% if page > 1 %}
         <a href="?page={{ page - 1 }}{% if search_query %}&search={{ search_query }}{% endif %}" id="prev-page">Previous</a>
         {% endif %}
@@ -31,4 +26,12 @@
         {% endif %}
     </div>
 </div>
+
+<!-- SCENARIO 8: Sticky Ad that blocks the pagination -->
+{% if blocked_clicks %}
+<div id="sticky-ad" style="position: fixed; bottom: 0; left: 0; right: 0; height: 120px; background: rgba(255, 0, 0, 0.9); z-index: 999; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; font-weight: bold;">
+    <span>BUY NOW! (Blocks Clicks)</span>
+    <button id="close-sticky-ad" style="position: absolute; top: 10px; right: 10px; background: white; color: red; border: none; padding: 5px 10px; cursor: pointer; font-weight: bold;">X</button>
+</div>
+{% endif %}
 {% endblock %}

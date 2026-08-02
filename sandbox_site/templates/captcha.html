@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Security Check</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+        .captcha-box { border: 2px solid #333; padding: 20px; display: inline-block; background: #f9f9f9; }
+        input { padding: 5px; font-size: 16px; width: 60px; text-align: center; }
+        button { padding: 5px 15px; font-size: 16px; cursor: pointer; }
+        .error { color: red; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h2>Security Verification</h2>
+    <p>Please solve the math problem to continue.</p>
+    <div class="captcha-box">
+        <form method="POST" action="/captcha">
+            <input type="hidden" name="num1" value="{{ num1 }}">
+            <input type="hidden" name="num2" value="{{ num2 }}">
+            <input type="hidden" name="next_url" value="{{ next_url }}">
+            <span>{{ num1 }} + {{ num2 }} = </span>
+            <input type="text" name="answer" id="captcha-answer" required>
+            <button type="submit" id="submit-captcha">Verify</button>
+        </form>
+        {% if error %}
+        <p class="error">{{ error }}</p>
+        {% endif %}
+    </div>
+</body>
+</html>

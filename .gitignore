@@ -4,18 +4,29 @@ __pycache__/
 *$py.class
 *.so
 .Python
-env/
 venv/
+.venv/
 ENV/
-.venv
+env/
 
-# Node (just in case)
-node_modules/
+# Playwright
+.playwright/
 
-# Playwright / Bot runs
-runs/
-playwright-report/
-test-results/
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+
+# Run outputs
+runs/*.log
+runs/*.json
+runs/screenshots/
+!runs/.gitkeep
 
 # OS
 .DS_Store
