@@ -1,0 +1,82 @@
+[
+  {
+    "title": "2020 Toyota Camry",
+    "price": "Price: $22500",
+    "mileage": "Mileage: 35000 miles",
+    "condition": "Condition: Excellent",
+    "description": "This well-maintained Camry features a sleek silver exterior, plush black interior, and a smooth ride. It has a clean Carfax report with no accidents and regular service records.",
+    "url": "http://127.0.0.1:5000/car/1"
+  },
+  {
+    "title": "2019 Honda Civic",
+    "price": "Price: $19900",
+    "mileage": "Mileage: 48000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A sporty white Civic with low miles and great fuel efficiency. Perfect for commuting or daily use, with all scheduled maintenance completed on time.",
+    "url": "http://127.0.0.1:5000/car/2"
+  },
+  {
+    "title": "2018 Ford F-150",
+    "price": "Price: $28500",
+    "mileage": "Mileage: 72000 miles",
+    "condition": "Condition: Good",
+    "description": "A powerful red F-150 truck ideal for work or personal use. It has minor cosmetic wear but runs perfectly, with a strong engine and transmission.",
+    "url": "http://127.0.0.1:5000/car/3"
+  },
+  {
+    "title": "2021 Chevrolet Malibu",
+    "price": "Price: $23000",
+    "mileage": "Mileage: 22000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A modern gray Malibu with advanced safety features and a comfortable interior. Like-new condition with very low mileage and still under factory warranty.",
+    "url": "http://127.0.0.1:5000/car/4"
+  },
+  {
+    "title": "2017 Nissan Altima",
+    "price": "Price: $15500",
+    "mileage": "Mileage: 65000 miles",
+    "condition": "Condition: Good",
+    "description": "A reliable blue Altima that's great for family trips. It has some minor scratches on the bumper but is mechanically sound with regular oil changes.",
+    "url": "http://127.0.0.1:5000/car/5"
+  },
+  {
+    "title": "2016 BMW 3 Series",
+    "price": "Price: $24000",
+    "mileage": "Mileage: 58000 miles",
+    "condition": "Condition: Good",
+    "description": "A luxurious black 3 Series with premium leather seats and a powerful engine. It has been well-cared for, with premium fuel used exclusively.",
+    "url": "http://127.0.0.1:5000/car/6"
+  },
+  {
+    "title": "2019 Mercedes-Benz C-Class",
+    "price": "Price: $32000",
+    "mileage": "Mileage: 41000 miles",
+    "condition": "Condition: Excellent",
+    "description": "An elegant white C-Class with a refined interior and smooth handling. It comes with all service records and is in pristine condition.",
+    "url": "http://127.0.0.1:5000/car/7"
+  },
+  {
+    "title": "2022 Tesla Model 3",
+    "price": "Price: $38000",
+    "mileage": "Mileage: 15000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A cutting-edge Model 3 with long range and autopilot capabilities. Zero emissions, low maintenance, and still under full warranty.",
+    "url": "http://127.0.0.1:5000/car/8"
+  },
+  {
+    "title": "2020 Hyundai Sonata",
+    "price": "Price: $20000",
+    "mileage": "Mileage: 30000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A stylish silver Sonata with a spacious interior and great tech features. Clean title, no accidents, and excellent fuel economy.",
+    "url": "http://127.0.0.1:5000/car/9"
+  },
+  {
+    "title": "2018 Kia Optima",
+    "price": "Price: $16500",
+    "mileage": "Mileage: 52000 miles",
+    "condition": "Condition: Good",
+    "description": "A practical black Optima with plenty of cargo space. It has some normal wear and tear but is reliable and ready for the road.",
+    "url": "http://127.0.0.1:5000/car/10"
+  }
+]

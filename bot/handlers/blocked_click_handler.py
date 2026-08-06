@@ -1,28 +1,36 @@
 import logging
+
+from bot import reporting
 from bot.selectors import SELECTORS
 
+
 def handle_blocked_clicks(page):
-    """Handle sticky ad that blocks clicks."""
+    """Remove the sticky ad that intercepts clicks (scenario 8).
+
+    Returns True only when an ad was actually present — callers use this
+    return value as the *detection* signal for an intercepted click.
+    """
+    ad = page.locator(SELECTORS["sticky_ad"])
+    if ad.count() == 0 or not ad.is_visible():
+        return False
+
+    reporting.disruption("blocked_clicks", "Sticky ad overlaying clickable elements", url=page.url)
+
     try:
-        sticky_ad = page.locator(SELECTORS["sticky_ad"])
-        if sticky_ad.is_visible(timeout=1000):
-            logging.info("Sticky ad detected blocking clicks. Attempting to close...")
-            
-            # Try clicking the close button first
-            close_btn = page.locator("#close-sticky-ad")
-            if close_btn.is_visible(timeout=1000):
-                close_btn.click()
-                page.wait_for_timeout(500)
-                
-                # Verify it's gone
-                if not sticky_ad.is_visible(timeout=1000):
-                    logging.info("Sticky ad closed via button.")
-                    return True
-            
-            # If close button doesn't work or isn't there, remove via JS
-            logging.info("Removing sticky ad via JavaScript...")
-            page.evaluate("document.getElementById('sticky-ad').remove()")
+        close_btn = page.locator(SELECTORS["close_sticky_ad"])
+        if close_btn.count() > 0 and close_btn.is_visible():
+            close_btn.click(timeout=2000)
+            ad.wait_for(state="hidden", timeout=3000)
+            reporting.event("RECOVERY", "Sticky ad closed via its own button")
             return True
-    except Exception as e:
-        logging.debug(f"No sticky ad found or error handling it: {e}")
-    return False
+    except Exception:
+        pass  # fall through to the JS hammer
+
+    try:
+        page.evaluate("document.getElementById('sticky-ad')?.remove()")
+        reporting.event("RECOVERY", "Sticky ad removed via JavaScript fallback")
+        return True
+    except Exception as exc:
+        reporting.screenshot(page, "sticky_ad_stuck")
+        logging.error(f"Could not remove sticky ad: {exc}")
+        return False

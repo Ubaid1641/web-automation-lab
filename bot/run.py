@@ -1,29 +1,36 @@
-import sys
 import logging
+import sys
+
 from playwright.sync_api import sync_playwright
+
+from bot import reporting
 from bot.workflow import run_workflow
-from bot.reporting import setup_logging, take_screenshot
+
 
 def main():
-    log_file = setup_logging()
-    logging.info("Bot starting...")
-    
+    rep = reporting.get_reporter()
+    logging.info(f"Bot starting — run id: {rep.run_id}")
+
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=False)
-        context = browser.new_context()
-        page = context.new_page()
-        
+        page = browser.new_context().new_page()
         try:
-            results = run_workflow(page)
-            logging.info(f"Workflow finished successfully. Extracted {len(results)} items.")
-        except Exception as e:
-            logging.error(f"Workflow failed: {e}")
-            take_screenshot(page, "fatal_error")
-            sys.exit(1)
-        finally:
+            run_workflow(page, rep)
+        except Exception as exc:
+            logging.error(f"Workflow crashed: {exc}")
+            rep.screenshot(page, "fatal_error")
+            rep.write_summary("FAIL", 0, 0, [], 0)
             browser.close()
-            
-    logging.info(f"Log saved to {log_file}")
+            sys.exit(1)
+        browser.close()
+
+    logging.info(f"All artifacts saved to {rep.run_dir}")
+    status = rep.summary["status"]
+    if status == "FAIL":
+        sys.exit(1)
+    if status == "PARTIAL":
+        sys.exit(2)  # data loss is not a clean pass
+
 
 if __name__ == "__main__":
     main()

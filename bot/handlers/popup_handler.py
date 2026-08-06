@@ -1,27 +1,35 @@
 import logging
+
+from bot import reporting
 from bot.selectors import SELECTORS
 
+
 def handle_popup(page):
-    """Handle newsletter popup. Called multiple times per workflow."""
-    max_attempts = 3
-    for attempt in range(max_attempts):
+    """Dismiss the newsletter popup if (and only if) it is actually present.
+
+    count()/is_visible() are instant — no 1-second polling — so calling this
+    on every page is cheap. And 'no popup present' is NOT logged as a failure.
+    """
+    overlay = page.locator(SELECTORS["popup_overlay"])
+    if overlay.count() == 0 or not overlay.is_visible():
+        return False
+
+    reporting.disruption("random_popup", "Newsletter popup is blocking the page", url=page.url)
+
+    for attempt in range(1, 4):
         try:
-            overlay = page.locator(SELECTORS["popup_overlay"])
-            if overlay.is_visible(timeout=1000):
-                logging.info(f"Newsletter popup detected (attempt {attempt + 1}). Closing...")
-                overlay.locator(SELECTORS["close_popup_btn"]).click()
-                # Wait briefly for it to disappear
-                page.wait_for_timeout(500)
-                
-                # Verify it's gone
-                if not overlay.is_visible(timeout=1000):
-                    logging.info("Popup successfully dismissed.")
-                    return True
-                else:
-                    logging.warning("Popup still visible after close attempt.")
-        except Exception as e:
-            logging.debug(f"Popup check attempt {attempt + 1} failed: {e}")
-            continue
-    
-    logging.warning("Popup could not be dismissed after multiple attempts.")
-    return False
+            overlay.locator(SELECTORS["close_popup_btn"]).click(timeout=3000)
+            overlay.wait_for(state="hidden", timeout=3000)
+            reporting.event("RECOVERY", f"Popup dismissed (attempt {attempt})")
+            return True
+        except Exception:
+            logging.warning(f"Popup close attempt {attempt} did not work")
+
+    try:  # last resort: remove it from the DOM ourselves
+        page.evaluate("document.getElementById('newsletter-popup-overlay')?.remove()")
+        reporting.event("RECOVERY", "Popup removed via JavaScript fallback")
+        return True
+    except Exception as exc:
+        reporting.screenshot(page, "popup_stuck")
+        logging.error(f"Popup could not be dismissed: {exc}")
+        return False

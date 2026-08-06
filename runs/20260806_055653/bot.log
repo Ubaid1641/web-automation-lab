@@ -1,0 +1,108 @@
+05:56:53 | INFO    | Bot starting — run id: 20260806_055653
+05:56:54 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5000
+05:56:55 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:55 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:55 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:56:58 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:56:58 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:56:58 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/1 (attempt 1)
+05:57:00 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:00 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:00 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:57:00 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:00 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:00 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:57:03 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:57:03 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/2 (attempt 1)
+05:57:03 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:57:03 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:57:05 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:06 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:06 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:57:06 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:09 | WARNING | Cookie banner still visible after accept; continuing
+05:57:09 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:09 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:09 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/3 (attempt 1)
+05:57:09 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:09 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:09 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:57:11 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:11 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:11 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/4 (attempt 1)
+05:57:11 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:57:11 | INFO    | [RECOVERY     ] Captcha attempt 1: 2 mul 4 = 8
+05:57:11 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5000/car/4?verified=1
+05:57:11 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:11 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:12 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:57:14 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:14 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:14 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/5 (attempt 1)
+05:57:14 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:14 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:14 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:57:16 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:16 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:18 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:18 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:18 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:57:18 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/6 (attempt 1)
+05:57:18 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:18 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:19 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:57:19 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:22 | WARNING | Cookie banner still visible after accept; continuing
+05:57:22 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:22 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:22 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:57:25 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:57:25 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/7 (attempt 1)
+05:57:27 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:27 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:27 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:57:27 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:27 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:27 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/8 (attempt 1)
+05:57:27 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:27 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:27 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:57:28 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:28 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:28 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/9 (attempt 1)
+05:57:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:30 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:30 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:57:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:30 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:30 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/10 (attempt 1)
+05:57:30 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:57:30 | INFO    | [RECOVERY     ] Captcha attempt 1: 9 mul 4 = 36
+05:57:30 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5000/car/10?verified=1
+05:57:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:30 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:30 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:57:31 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:31 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:31 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:57:34 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:57:34 | INFO    | [PAGE         ] Page 3: 0 cars listed
+05:57:34 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:57:34 | INFO    | [RUN_END      ] status=PASS extracted=10/10 disruptions=31 duration=41.2s
+05:57:34 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260806_055653  —  PASS
+==============================================================
+ Duration      : 41.2s
+ Pages visited : 3
+ Items         : 10/10 extracted
+ Disruptions   :
+   - blocked_clicks     x4
+   - captcha            x2
+   - cookie_banner      x22
+   - random_popup       x2
+   - server_500_error   x1
+ Retries       : navigation=1, extraction=0
+ Screenshots   : 0
+==============================================================
+05:57:34 | INFO    | All artifacts saved to runs/20260806_055653

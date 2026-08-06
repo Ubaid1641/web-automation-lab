@@ -27,3 +27,8 @@ A sandbox site for testing resilient web automation with Playwright, featuring c
    python3 app.py
    ```
    The site will be available at `http://127.0.0.1:5000`
+
+   **Run the bot**
+   ```bash
+   python3 -m bot.run
+   ```

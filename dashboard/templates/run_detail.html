@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}Run {{ run_id }}{% endblock %}
+{% block content %}
+<p><a href="/">&larr; all runs</a>
+   <label style="float:right; color:var(--muted); font-size:.85rem;">
+     <input type="checkbox" id="autorefresh"> auto-refresh (2s)
+   </label>
+</p>
+<h1>Run {{ run_id }}
+  <span class="badge {{ summary.get('status','') }}">{{ summary.get('status', 'RUNNING') }}</span>
+</h1>
+<p class="sub">{{ summary.get('started','') }} → {{ summary.get('finished','') }}</p>
+
+<div class="grid cards">
+  <div class="card"><div class="label">Items extracted</div>
+    <div class="value">{{ summary.get('items_extracted','–') }}/{{ summary.get('items_expected','–') }}</div></div>
+  <div class="card"><div class="label">Duration</div><div class="value">{{ summary.get('duration_s','–') }}s</div></div>
+  <div class="card"><div class="label">Disruptions</div><div class="value">{{ summary.get('disruptions_total', 0) }}</div></div>
+  <div class="card"><div class="label">Retries (nav/extract)</div>
+    <div class="value">{{ summary.get('retries',{}).get('navigation',0) }}/{{ summary.get('retries',{}).get('extraction',0) }}</div></div>
+  <div class="card"><div class="label">Screenshots</div><div class="value">{{ screenshots|length }}</div></div>
+</div>
+
+<section>
+<h2>Disruptions by scenario</h2>
+{% if summary.get('disruptions') %}
+  {% set total = summary.get('disruptions_total', 1) %}
+  {% for name, count in summary.get('disruptions', {}).items() %}
+  <div class="bar-row">
+    <span style="min-width:160px">{{ name }}</span>
+    <div class="bar-track"><div class="bar-fill" style="width: {{ (count/total*100)|round }}%"></div></div>
+    <span>×{{ count }}</span>
+  </div>
+  {% endfor %}
+{% else %}<p class="sub">None recorded (run may still be in progress).</p>{% endif %}
+{% if summary.get('missing_items') %}
+<p style="color:var(--red); margin-top:.5rem;">Missing items: {{ summary.get('missing_items')|join(', ') }}</p>
+{% endif %}
+</section>
+
+<section>
+<h2>Event timeline ({{ events|length }})</h2>
+<ul class="timeline">
+{% for e in events %}
+<li><span class="ts">{{ e.ts[-8:] }}</span><span class="tag {{ e.event }}">{{ e.event }}</span>{{ e.message }}</li>
+{% endfor %}
+</ul>
+</section>
+
+<section>
+<h2>Scraped data ({{ results|length }})</h2>
+{% if results %}
+<table>
+<tr><th>#</th><th>Title</th><th>Price</th><th>Mileage</th><th>Condition</th><th>Description</th></tr>
+{% for item in results %}
+<tr><td>{{ loop.index }}</td><td>{{ item.title }}</td><td>{{ item.price }}</td><td>{{ item.mileage }}</td>
+    <td>{{ item.condition }}</td>
+    <td>{{ item.description[:90] }}{% if item.description|length > 90 %}…{% endif %}</td></tr>
+{% endfor %}
+</table>
+{% else %}<p class="sub">No data yet.</p>{% endif %}
+</section>
+
+<section>
+<h2>Screenshots</h2>
+{% if screenshots %}
+<div class="shots">
+{% for shot in screenshots %}
+<a href="/run/{{ run_id }}/screenshot/{{ shot }}" target="_blank">
+  <img src="/run/{{ run_id }}/screenshot/{{ shot }}" alt="{{ shot }}"></a>
+{% endfor %}
+</div>
+{% else %}<p class="sub">No screenshots — either a very clean run or no chaos triggered.</p>{% endif %}
+</section>
+
+<section>
+<h2>Raw log</h2>
+<pre>{{ log_text or 'No log yet.' }}</pre>
+</section>
+
+<script>
+document.getElementById('autorefresh').addEventListener('change', e => {
+  if (e.target.checked) { window._t = setInterval(() => location.reload(), 2000); }
+  else { clearInterval(window._t); }
+});
+</script>
+{% endblock %}

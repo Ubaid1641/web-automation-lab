@@ -1,31 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Security Check</title>
-    <style>
-        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
-        .captcha-box { border: 2px solid #333; padding: 20px; display: inline-block; background: #f9f9f9; }
-        input { padding: 5px; font-size: 16px; width: 60px; text-align: center; }
-        button { padding: 5px 15px; font-size: 16px; cursor: pointer; }
-        .error { color: red; margin-top: 10px; }
-    </style>
+<meta charset="UTF-8">
+<title>Security Check</title>
+<style>
+  body { font-family: sans-serif; text-align: center; margin-top: 50px; background: #fafafa; }
+  .captcha-box { border: 2px solid #333; padding: 24px 32px; display: inline-block;
+                 background: #fff; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+  input[type=text] { padding: 6px; font-size: 16px; width: 70px; text-align: center; }
+  button.verify { padding: 6px 16px; font-size: 16px; cursor: pointer; }
+  .math { font-size: 22px; font-weight: bold; }
+  .error { color: #c0392b; margin: 0 0 12px; font-weight: bold; }
+  .color-grid { display: flex; gap: 14px; justify-content: center; margin-top: 16px; }
+  .color-box { width: 64px; height: 64px; border: 2px solid #222; border-radius: 8px; cursor: pointer; }
+  .color-box:hover { transform: scale(1.07); }
+  .hint { color: #777; font-size: 12px; margin-top: 16px; }
+</style>
 </head>
 <body>
-    <h2>Security Verification</h2>
-    <p>Please solve the math problem to continue.</p>
-    <div class="captcha-box">
-        <form method="POST" action="/captcha">
-            <input type="hidden" name="num1" value="{{ num1 }}">
-            <input type="hidden" name="num2" value="{{ num2 }}">
-            <input type="hidden" name="next_url" value="{{ next_url }}">
-            <span>{{ num1 }} + {{ num2 }} = </span>
-            <input type="text" name="answer" id="captcha-answer" required>
-            <button type="submit" id="submit-captcha">Verify</button>
-        </form>
-        {% if error %}
-        <p class="error">{{ error }}</p>
-        {% endif %}
+<h2>Security Verification</h2>
+<div class="captcha-box">
+{% if error %}<p class="error">{{ error }}</p>{% endif %}
+
+{% if challenge_type == 'color_box' %}
+  <p id="color-instruction" style="font-size:18px; margin:0;">
+    Click the <strong>{{ target_color|upper }}</strong> box
+  </p>
+  <form method="POST" action="/captcha">
+    <input type="hidden" name="challenge_type" value="color_box">
+    <input type="hidden" name="token" value="{{ token }}">
+    <input type="hidden" name="next_url" value="{{ next_url }}">
+    <div class="color-grid">
+      {% for c in colors %}
+      <button type="submit" class="color-box" name="clicked_color" value="{{ c }}"
+              data-color="{{ c }}" style="background:{{ c }};" title="{{ c }}"></button>
+      {% endfor %}
     </div>
+  </form>
+{% else %}
+  <p style="margin:0 0 10px;">Please solve the math problem to continue.</p>
+  <form method="POST" action="/captcha">
+    <input type="hidden" name="challenge_type" value="math">
+    <input type="hidden" name="num1" value="{{ num1 }}">
+    <input type="hidden" name="num2" value="{{ num2 }}">
+    <input type="hidden" name="op" value="{{ op }}">
+    <input type="hidden" name="next_url" value="{{ next_url }}">
+    <span class="math">{{ num1 }} {{ op_symbol }} {{ num2 }} = </span>
+    <input type="text" name="answer" id="captcha-answer" required>
+    <button type="submit" class="verify" id="submit-captcha">Verify</button>
+  </form>
+{% endif %}
+</div>
+<p class="hint">Simulated captcha — sandbox only. Never bypass real captchas.</p>
 </body>
 </html>

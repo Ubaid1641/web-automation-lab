@@ -1,0 +1,162 @@
+[
+  {
+    "title": "2020 Toyota Camry",
+    "price": "Price: $22500",
+    "mileage": "Mileage: 35000 miles",
+    "condition": "Condition: Excellent",
+    "description": "This well-maintained Camry features a sleek silver exterior, plush black interior, and a smooth ride. It has a clean Carfax report with no accidents and regular service records.",
+    "url": "http://127.0.0.1:5000/car/1"
+  },
+  {
+    "title": "2019 Honda Civic",
+    "price": "Price: $19900",
+    "mileage": "Mileage: 48000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A sporty white Civic with low miles and great fuel efficiency. Perfect for commuting or daily use, with all scheduled maintenance completed on time.",
+    "url": "http://127.0.0.1:5000/car/2"
+  },
+  {
+    "title": "2018 Ford F-150",
+    "price": "Price: $28500",
+    "mileage": "Mileage: 72000 miles",
+    "condition": "Condition: Good",
+    "description": "A powerful red F-150 truck ideal for work or personal use. It has minor cosmetic wear but runs perfectly, with a strong engine and transmission.",
+    "url": "http://127.0.0.1:5000/car/3"
+  },
+  {
+    "title": "2021 Chevrolet Malibu",
+    "price": "Price: $23000",
+    "mileage": "Mileage: 22000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A modern gray Malibu with advanced safety features and a comfortable interior. Like-new condition with very low mileage and still under factory warranty.",
+    "url": "http://127.0.0.1:5000/car/4"
+  },
+  {
+    "title": "2017 Nissan Altima",
+    "price": "Price: $15500",
+    "mileage": "Mileage: 65000 miles",
+    "condition": "Condition: Good",
+    "description": "A reliable blue Altima that's great for family trips. It has some minor scratches on the bumper but is mechanically sound with regular oil changes.",
+    "url": "http://127.0.0.1:5000/car/5"
+  },
+  {
+    "title": "2016 BMW 3 Series",
+    "price": "Price: $24000",
+    "mileage": "Mileage: 58000 miles",
+    "condition": "Condition: Good",
+    "description": "A luxurious black 3 Series with premium leather seats and a powerful engine. It has been well-cared for, with premium fuel used exclusively.",
+    "url": "http://127.0.0.1:5000/car/6"
+  },
+  {
+    "title": "2019 Mercedes-Benz C-Class",
+    "price": "Price: $32000",
+    "mileage": "Mileage: 41000 miles",
+    "condition": "Condition: Excellent",
+    "description": "An elegant white C-Class with a refined interior and smooth handling. It comes with all service records and is in pristine condition.",
+    "url": "http://127.0.0.1:5000/car/7"
+  },
+  {
+    "title": "2022 Tesla Model 3",
+    "price": "Price: $38000",
+    "mileage": "Mileage: 15000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A cutting-edge Model 3 with long range and autopilot capabilities. Zero emissions, low maintenance, and still under full warranty.",
+    "url": "http://127.0.0.1:5000/car/8"
+  },
+  {
+    "title": "2020 Hyundai Sonata",
+    "price": "Price: $20000",
+    "mileage": "Mileage: 30000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A stylish silver Sonata with a spacious interior and great tech features. Clean title, no accidents, and excellent fuel economy.",
+    "url": "http://127.0.0.1:5000/car/9"
+  },
+  {
+    "title": "2018 Kia Optima",
+    "price": "Price: $16500",
+    "mileage": "Mileage: 52000 miles",
+    "condition": "Condition: Good",
+    "description": "A practical black Optima with plenty of cargo space. It has some normal wear and tear but is reliable and ready for the road.",
+    "url": "http://127.0.0.1:5000/car/10"
+  },
+  {
+    "title": "2017 Subaru Outback",
+    "price": "Price: $20500",
+    "mileage": "Mileage: 68000 miles",
+    "condition": "Condition: Good",
+    "description": "A rugged blue Outback perfect for outdoor adventures. All-wheel drive, great in snow, and has been serviced regularly.",
+    "url": "http://127.0.0.1:5000/car/11"
+  },
+  {
+    "title": "2019 Volkswagen Jetta",
+    "price": "Price: $18500",
+    "mileage": "Mileage: 38000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A smooth-driving white Jetta with a comfortable ride. It has low miles, a clean interior, and great gas mileage for city and highway.",
+    "url": "http://127.0.0.1:5000/car/12"
+  },
+  {
+    "title": "2018 Audi A4",
+    "price": "Price: $26500",
+    "mileage": "Mileage: 49000 miles",
+    "condition": "Condition: Good",
+    "description": "A sophisticated gray A4 with quattro all-wheel drive and premium features. It has minor interior wear but drives perfectly.",
+    "url": "http://127.0.0.1:5000/car/13"
+  },
+  {
+    "title": "2020 Lexus ES",
+    "price": "Price: $33000",
+    "mileage": "Mileage: 29000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A luxurious silver ES with a quiet cabin and legendary Lexus reliability. Still under warranty, with all service records available.",
+    "url": "http://127.0.0.1:5000/car/14"
+  },
+  {
+    "title": "2017 Acura TLX",
+    "price": "Price: $21000",
+    "mileage": "Mileage: 61000 miles",
+    "condition": "Condition: Good",
+    "description": "A sporty black TLX with a V6 engine and responsive handling. It has some exterior scuffs but is mechanically excellent.",
+    "url": "http://127.0.0.1:5000/car/15"
+  },
+  {
+    "title": "2021 Mazda Mazda6",
+    "price": "Price: $24500",
+    "mileage": "Mileage: 19000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A sleek red Mazda6 with premium interior materials and fun-to-drive dynamics. Low mileage and in like-new condition.",
+    "url": "http://127.0.0.1:5000/car/16"
+  },
+  {
+    "title": "2018 Chrysler 300",
+    "price": "Price: $18000",
+    "mileage": "Mileage: 55000 miles",
+    "condition": "Condition: Fair",
+    "description": "A classic black 300 with a bold design and comfortable ride. It has some mechanical issues that have been addressed, priced accordingly.",
+    "url": "http://127.0.0.1:5000/car/17"
+  },
+  {
+    "title": "2019 Dodge Charger",
+    "price": "Price: $27000",
+    "mileage": "Mileage: 44000 miles",
+    "condition": "Condition: Good",
+    "description": "A powerful red Charger with a V8 engine and aggressive styling. It's been well-maintained, with performance tires and a clean interior.",
+    "url": "http://127.0.0.1:5000/car/18"
+  },
+  {
+    "title": "2017 Jeep Grand Cherokee",
+    "price": "Price: $23500",
+    "mileage": "Mileage: 75000 miles",
+    "condition": "Condition: Good",
+    "description": "A capable black Grand Cherokee with 4x4 and off-road capabilities. It has some minor wear but is ready for any adventure.",
+    "url": "http://127.0.0.1:5000/car/19"
+  },
+  {
+    "title": "2020 Volvo S60",
+    "price": "Price: $29000",
+    "mileage": "Mileage: 27000 miles",
+    "condition": "Condition: Excellent",
+    "description": "A safe and stylish white S60 with advanced safety features and a comfortable interior. Low miles, clean title, and excellent condition.",
+    "url": "http://127.0.0.1:5000/car/20"
+  }
+]

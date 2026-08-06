@@ -9,7 +9,6 @@ bot.config.BASE_URL = "http://127.0.0.1:5001"
 CHAOS_FILE = "sandbox_site/chaos.json"
 
 def reset_chaos_config():
-    """Reset all scenarios to disabled."""
     config = {
         "random_seed": 42,
         "random_popup": {"enabled": False, "probability": 0.0},
@@ -19,10 +18,52 @@ def reset_chaos_config():
         "redirect": {"enabled": False, "probability": 0.0},
         "dom_changes": {"enabled": False, "probability": 0.0},
         "blocked_clicks": {"enabled": False, "probability": 0.0},
-        "captcha": {"enabled": False, "probability": 0.0}
+        "captcha": {"enabled": False, "probability": 0.0,
+                    "types": ["math_add", "math_sub", "math_mul", "color_box"]}
     }
     with open(CHAOS_FILE, 'w') as f:
         json.dump(config, f, indent=2)
+
+
+def expected_item_count():
+    with open("sandbox_site/data/items.json") as f:
+        return len(json.load(f))
+
+
+@pytest.mark.timeout(120)
+def test_scenario_3a_captcha_math_all_ops():
+    """Bot must survive +, - and × captchas WITHOUT losing any item."""
+    reset_chaos_config()
+    enable_scenario("captcha", probability=0.5)   # uses the 3 math types from reset
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) == expected_item_count(), "Math captcha variants lost items"
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+
+@pytest.mark.timeout(120)
+def test_scenario_3b_captcha_color_box():
+    """Bot must solve the 'click the colored box' captcha WITHOUT losing items."""
+    reset_chaos_config()
+    with open(CHAOS_FILE) as f:
+        cfg = json.load(f)
+    cfg["captcha"] = {"enabled": True, "probability": 0.5, "types": ["color_box"]}
+    with open(CHAOS_FILE, 'w') as f:
+        json.dump(cfg, f, indent=2)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) == expected_item_count(), "Color captcha lost items"
+        finally:
+            browser.close()
+    reset_chaos_config()
 
 def enable_scenario(scenario_name, probability=0.3):
     """Enable a specific scenario at given probability."""

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>🤖 Resilient Bot — Run Dashboard</h1>
+<p class="sub">Every run of the automation bot against the chaos sandbox. Newest first.</p>
+
+{% if not runs %}
+<div class="card">No runs yet. Execute <code>python -m bot.run</code> first.</div>
+{% endif %}
+
+<div class="run-list">
+{% for run in runs %}
+  {% set s = run.summary %}
+  <div class="card">
+    <div>
+      <a href="/run/{{ run.run_id }}"><strong>{{ run.run_id }}</strong></a>
+      <div class="sub" style="margin:0">
+        {{ s.get('started', 'unknown') }} · {{ s.get('duration_s', '?') }}s
+        · items {{ s.get('items_extracted', '?') }}/{{ s.get('items_expected', '?') }}
+        · {{ s.get('disruptions_total', 0) }} disruptions
+      </div>
+    </div>
+    <span class="badge {{ s.get('status', '') }}">{{ s.get('status', 'NO SUMMARY') }}</span>
+  </div>
+{% endfor %}
+</div>
+{% endblock %}

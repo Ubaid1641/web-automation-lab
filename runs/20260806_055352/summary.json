@@ -1,0 +1,22 @@
+{
+  "run_id": "20260806_055352",
+  "started": "2026-08-06T05:53:52",
+  "finished": "2026-08-06T05:54:23",
+  "duration_s": 31.8,
+  "status": "PASS",
+  "pages_visited": 4,
+  "items_expected": 20,
+  "items_extracted": 20,
+  "missing_items": [],
+  "disruptions": {
+    "cookie_banner": 44,
+    "captcha": 6,
+    "random_popup": 6
+  },
+  "disruptions_total": 56,
+  "retries": {
+    "navigation": 0,
+    "extraction": 0
+  },
+  "screenshots": []
+}
