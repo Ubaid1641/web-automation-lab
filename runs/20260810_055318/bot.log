@@ -1,0 +1,1954 @@
+05:53:18 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:53:18 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:18] "GET /?page=1 HTTP/1.1" 200 -
+05:53:18 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:53:18 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:53:18 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:53:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:19] "GET /car/1 HTTP/1.1" 200 -
+05:53:19 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:19 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:19 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:53:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:19] "GET /?page=1 HTTP/1.1" 200 -
+05:53:19 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:19 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:19 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:53:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:19] "GET /car/2 HTTP/1.1" 200 -
+05:53:19 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:19 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:19 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:53:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:19] "GET /?page=1 HTTP/1.1" 200 -
+05:53:19 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:53:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:19] "GET /car/3 HTTP/1.1" 200 -
+05:53:20 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:53:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:20] "GET /?page=1 HTTP/1.1" 200 -
+05:53:20 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:53:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:20] "GET /car/4 HTTP/1.1" 200 -
+05:53:20 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:20 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:20 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:53:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:20] "GET /?page=1 HTTP/1.1" 200 -
+05:53:20 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:53:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:20] "GET /car/5 HTTP/1.1" 200 -
+05:53:20 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:20 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:20 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:53:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:20] "GET /?page=1 HTTP/1.1" 200 -
+05:53:20 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:20 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:20] "GET /?page=2 HTTP/1.1" 200 -
+05:53:21 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:53:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:53:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:21] "GET /car/6 HTTP/1.1" 200 -
+05:53:21 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:21 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:21 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:53:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:21] "GET /?page=2 HTTP/1.1" 200 -
+05:53:21 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:21 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:53:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:21] "GET /car/7 HTTP/1.1" 200 -
+05:53:21 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:53:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:21] "GET /?page=2 HTTP/1.1" 200 -
+05:53:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:53:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:21] "GET /car/8 HTTP/1.1" 200 -
+05:53:21 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:21 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:22 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:53:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:22] "GET /?page=2 HTTP/1.1" 200 -
+05:53:22 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:53:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:22] "GET /car/9 HTTP/1.1" 200 -
+05:53:22 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:53:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:22] "GET /?page=2 HTTP/1.1" 200 -
+05:53:22 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:22 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:22 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:53:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:22] "GET /car/10 HTTP/1.1" 200 -
+05:53:22 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:53:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:22] "GET /?page=2 HTTP/1.1" 200 -
+05:53:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:22] "GET /?page=3 HTTP/1.1" 200 -
+05:53:22 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:53:22 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:53:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:22] "GET /car/11 HTTP/1.1" 200 -
+05:53:23 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:23 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:23 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:53:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:23] "GET /?page=3 HTTP/1.1" 200 -
+05:53:23 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:53:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:23] "GET /car/12 HTTP/1.1" 200 -
+05:53:23 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:53:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:23] "GET /?page=3 HTTP/1.1" 200 -
+05:53:23 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:23 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:23 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:53:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:23] "GET /car/13 HTTP/1.1" 200 -
+05:53:23 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:23 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:23 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:53:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:23] "GET /?page=3 HTTP/1.1" 200 -
+05:53:23 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:53:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:23] "GET /car/14 HTTP/1.1" 200 -
+05:53:24 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:53:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:24] "GET /?page=3 HTTP/1.1" 200 -
+05:53:24 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:53:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:24] "GET /car/15 HTTP/1.1" 200 -
+05:53:24 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:53:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:24] "GET /?page=3 HTTP/1.1" 200 -
+05:53:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:24] "GET /?page=4 HTTP/1.1" 200 -
+05:53:24 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:53:24 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:53:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:24] "GET /car/16 HTTP/1.1" 200 -
+05:53:24 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:53:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:24] "GET /?page=4 HTTP/1.1" 200 -
+05:53:24 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:53:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:24] "GET /car/17 HTTP/1.1" 200 -
+05:53:25 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:53:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:25] "GET /?page=4 HTTP/1.1" 200 -
+05:53:25 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:53:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:25] "GET /car/18 HTTP/1.1" 200 -
+05:53:25 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:53:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:25] "GET /?page=4 HTTP/1.1" 200 -
+05:53:25 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:53:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:25] "GET /car/19 HTTP/1.1" 200 -
+05:53:25 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:53:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:25] "GET /?page=4 HTTP/1.1" 200 -
+05:53:25 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:25 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:25 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:53:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:25] "GET /car/20 HTTP/1.1" 200 -
+05:53:25 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:25 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:25 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:53:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:25] "GET /?page=4 HTTP/1.1" 200 -
+05:53:26 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:53:26 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:53:26 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:53:26 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=16 duration=7.7s
+05:53:26 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 7.7s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - random_popup       x16
+ Retries       : navigation=0, extraction=0
+ Screenshots   : 0
+==============================================================
+05:53:28 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:53:28 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:28] "GET /?page=1 HTTP/1.1" 200 -
+05:53:28 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:28] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:53:28 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:28 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:28 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:53:28 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:53:28 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:28] "GET /car/1 HTTP/1.1" 200 -
+05:53:28 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:28 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:29 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:53:29 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:29] "GET /?page=1 HTTP/1.1" 200 -
+05:53:29 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:29 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:29 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:53:29 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:29] "GET /car/2 HTTP/1.1" 200 -
+05:53:29 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:29 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:29 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:53:29 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:29] "GET /?page=1 HTTP/1.1" 200 -
+05:53:29 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:29 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:29 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:53:29 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:29] "GET /car/3 HTTP/1.1" 200 -
+05:53:29 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:29 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:29 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:53:29 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:29] "GET /?page=1 HTTP/1.1" 200 -
+05:53:29 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:29 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:30 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:53:30 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:30] "GET /car/4 HTTP/1.1" 200 -
+05:53:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:30 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:30 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:53:30 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:30] "GET /?page=1 HTTP/1.1" 200 -
+05:53:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:30 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:30 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:53:30 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:30] "GET /car/5 HTTP/1.1" 200 -
+05:53:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:30 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:30 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:53:30 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:30] "GET /?page=1 HTTP/1.1" 200 -
+05:53:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:30 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:30 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:30] "GET /?page=2 HTTP/1.1" 200 -
+05:53:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:31 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:31 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:53:31 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:53:31 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:31] "GET /car/6 HTTP/1.1" 200 -
+05:53:31 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:31 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:31 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:53:31 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:31] "GET /?page=2 HTTP/1.1" 200 -
+05:53:31 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:31 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:31 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:53:31 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:31] "GET /car/7 HTTP/1.1" 200 -
+05:53:31 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:31 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:31 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:53:31 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:31] "GET /?page=2 HTTP/1.1" 200 -
+05:53:31 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:31 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:31 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:53:31 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:31] "GET /car/8 HTTP/1.1" 200 -
+05:53:31 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:31 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:32 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:53:32 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:32] "GET /?page=2 HTTP/1.1" 200 -
+05:53:32 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:32 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:32 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:53:32 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:32] "GET /car/9 HTTP/1.1" 200 -
+05:53:32 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:32 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:32 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:53:32 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:32] "GET /?page=2 HTTP/1.1" 200 -
+05:53:32 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:32 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:32 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:53:32 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:32] "GET /car/10 HTTP/1.1" 200 -
+05:53:32 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:32 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:32 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:53:33 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:33] "GET /?page=2 HTTP/1.1" 200 -
+05:53:33 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:33 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:33 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:33] "GET /?page=3 HTTP/1.1" 200 -
+05:53:33 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:33 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:33 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:53:33 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:53:33 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:33] "GET /car/11 HTTP/1.1" 200 -
+05:53:33 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:33 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:33 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:53:33 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:33] "GET /?page=3 HTTP/1.1" 200 -
+05:53:33 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:33 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:33 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:53:33 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:33] "GET /car/12 HTTP/1.1" 200 -
+05:53:33 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:33 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:34 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:53:34 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:34] "GET /?page=3 HTTP/1.1" 200 -
+05:53:34 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:34 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:34 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:53:34 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:34] "GET /car/13 HTTP/1.1" 200 -
+05:53:34 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:34 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:34 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:53:34 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:34] "GET /?page=3 HTTP/1.1" 200 -
+05:53:34 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:34 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:34 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:53:34 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:34] "GET /car/14 HTTP/1.1" 200 -
+05:53:34 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:34 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:34 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:53:34 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:34] "GET /?page=3 HTTP/1.1" 200 -
+05:53:34 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:34 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:34 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:53:34 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:34] "GET /car/15 HTTP/1.1" 200 -
+05:53:35 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:35 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:35 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:53:35 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:35] "GET /?page=3 HTTP/1.1" 200 -
+05:53:35 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:35 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:35 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:35] "GET /?page=4 HTTP/1.1" 200 -
+05:53:35 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:35 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:35 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:53:35 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:53:35 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:35] "GET /car/16 HTTP/1.1" 200 -
+05:53:35 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:35 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:35 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:53:35 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:35] "GET /?page=4 HTTP/1.1" 200 -
+05:53:35 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:35 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:36 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:53:36 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:36] "GET /car/17 HTTP/1.1" 200 -
+05:53:36 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:36 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:36 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:53:36 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:36] "GET /?page=4 HTTP/1.1" 200 -
+05:53:36 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:36 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:36 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:53:36 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:36] "GET /car/18 HTTP/1.1" 200 -
+05:53:36 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:36 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:36 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:53:36 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:36] "GET /?page=4 HTTP/1.1" 200 -
+05:53:36 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:36 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:36 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:53:36 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:36] "GET /car/19 HTTP/1.1" 200 -
+05:53:36 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:36 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:37 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:53:37 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:37] "GET /?page=4 HTTP/1.1" 200 -
+05:53:37 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:37 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:37 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:53:37 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:37] "GET /car/20 HTTP/1.1" 200 -
+05:53:37 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:37 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:37 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:53:37 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:37] "GET /?page=4 HTTP/1.1" 200 -
+05:53:37 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:53:37 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:53:37 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:53:37 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=60 duration=19.2s
+05:53:37 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 19.2s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - cookie_banner      x44
+   - random_popup       x16
+ Retries       : navigation=0, extraction=0
+ Screenshots   : 0
+==============================================================
+05:53:39 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:53:39 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:39] "GET /?page=1 HTTP/1.1" 200 -
+05:53:39 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:53:39 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:53:40 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:53:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:40] "[32mGET /car/1 HTTP/1.1[0m" 302 -
+05:53:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:40] "GET /captcha?next_url=http://127.0.0.1:5001/car/1 HTTP/1.1" 200 -
+05:53:40 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:53:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:40] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:53:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:40] "GET /car/1?verified=1 HTTP/1.1" 200 -
+05:53:40 | INFO    | [RECOVERY     ] Captcha attempt 1: 7 sub 2 = 5
+05:53:40 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/1?verified=1
+05:53:40 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:53:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:40] "GET /?page=1 HTTP/1.1" 200 -
+05:53:40 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:53:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:40] "[32mGET /car/2 HTTP/1.1[0m" 302 -
+05:53:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:40] "GET /captcha?next_url=http://127.0.0.1:5001/car/2 HTTP/1.1" 200 -
+05:53:40 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:53:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:40] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:53:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:40] "GET /car/2?verified=1 HTTP/1.1" 200 -
+05:53:40 | INFO    | [RECOVERY     ] Captcha attempt 1: 3 mul 6 = 18
+05:53:40 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/2?verified=1
+05:53:41 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:53:41 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:41] "GET /?page=1 HTTP/1.1" 200 -
+05:53:41 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:53:41 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:41] "GET /car/3 HTTP/1.1" 200 -
+05:53:41 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:53:41 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:41] "GET /?page=1 HTTP/1.1" 200 -
+05:53:41 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:53:41 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:41] "GET /car/4 HTTP/1.1" 200 -
+05:53:41 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:53:41 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:41] "GET /?page=1 HTTP/1.1" 200 -
+05:53:41 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:53:41 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:41] "GET /car/5 HTTP/1.1" 200 -
+05:53:41 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:53:41 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:41] "GET /?page=1 HTTP/1.1" 200 -
+05:53:42 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:42] "GET /?page=2 HTTP/1.1" 200 -
+05:53:42 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:53:42 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:53:42 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:42] "GET /car/6 HTTP/1.1" 200 -
+05:53:42 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:53:42 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:42] "GET /?page=2 HTTP/1.1" 200 -
+05:53:42 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:53:42 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:42] "[32mGET /car/7 HTTP/1.1[0m" 302 -
+05:53:42 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:42] "GET /captcha?next_url=http://127.0.0.1:5001/car/7 HTTP/1.1" 200 -
+05:53:42 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:53:42 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:42] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:53:42 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:42] "GET /car/7?verified=1 HTTP/1.1" 200 -
+05:53:42 | INFO    | [RECOVERY     ] Captcha attempt 1: 9 sub 4 = 5
+05:53:42 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/7?verified=1
+05:53:42 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:53:42 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:42] "GET /?page=2 HTTP/1.1" 200 -
+05:53:42 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:53:42 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:42] "[32mGET /car/8 HTTP/1.1[0m" 302 -
+05:53:42 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:42] "GET /captcha?next_url=http://127.0.0.1:5001/car/8 HTTP/1.1" 200 -
+05:53:43 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:53:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:43] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:53:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:43] "GET /car/8?verified=1 HTTP/1.1" 200 -
+05:53:43 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'green' box
+05:53:43 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/8?verified=1
+05:53:43 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:53:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:43] "GET /?page=2 HTTP/1.1" 200 -
+05:53:43 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:53:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:43] "GET /car/9 HTTP/1.1" 200 -
+05:53:43 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:53:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:43] "GET /?page=2 HTTP/1.1" 200 -
+05:53:43 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:53:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:43] "GET /car/10 HTTP/1.1" 200 -
+05:53:43 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:53:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:43] "GET /?page=2 HTTP/1.1" 200 -
+05:53:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:43] "GET /?page=3 HTTP/1.1" 200 -
+05:53:43 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:53:43 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:53:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:43] "GET /car/11 HTTP/1.1" 200 -
+05:53:44 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:53:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:44] "GET /?page=3 HTTP/1.1" 200 -
+05:53:44 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:53:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:44] "[32mGET /car/12 HTTP/1.1[0m" 302 -
+05:53:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:44] "GET /captcha?next_url=http://127.0.0.1:5001/car/12 HTTP/1.1" 200 -
+05:53:44 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:53:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:44] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:53:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:44] "GET /car/12?verified=1 HTTP/1.1" 200 -
+05:53:44 | INFO    | [RECOVERY     ] Captcha attempt 1: 4 mul 8 = 32
+05:53:44 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/12?verified=1
+05:53:44 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:53:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:44] "GET /?page=3 HTTP/1.1" 200 -
+05:53:44 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:53:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:44] "GET /car/13 HTTP/1.1" 200 -
+05:53:44 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:53:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:44] "GET /?page=3 HTTP/1.1" 200 -
+05:53:44 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:53:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:44] "GET /car/14 HTTP/1.1" 200 -
+05:53:45 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:53:45 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:45] "GET /?page=3 HTTP/1.1" 200 -
+05:53:45 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:53:45 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:45] "GET /car/15 HTTP/1.1" 200 -
+05:53:45 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:53:45 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:45] "GET /?page=3 HTTP/1.1" 200 -
+05:53:45 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:45] "GET /?page=4 HTTP/1.1" 200 -
+05:53:45 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:53:45 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:53:45 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:45] "[32mGET /car/16 HTTP/1.1[0m" 302 -
+05:53:45 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:45] "GET /captcha?next_url=http://127.0.0.1:5001/car/16 HTTP/1.1" 200 -
+05:53:45 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:53:45 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:45] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:53:45 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:45] "GET /car/16?verified=1 HTTP/1.1" 200 -
+05:53:45 | INFO    | [RECOVERY     ] Captcha attempt 1: 9 sub 9 = 0
+05:53:45 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/16?verified=1
+05:53:45 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:53:45 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:45] "GET /?page=4 HTTP/1.1" 200 -
+05:53:46 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:53:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:46] "[32mGET /car/17 HTTP/1.1[0m" 302 -
+05:53:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:46] "GET /captcha?next_url=http://127.0.0.1:5001/car/17 HTTP/1.1" 200 -
+05:53:46 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:53:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:46] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:53:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:46] "GET /car/17?verified=1 HTTP/1.1" 200 -
+05:53:46 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'purple' box
+05:53:46 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/17?verified=1
+05:53:46 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:53:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:46] "GET /?page=4 HTTP/1.1" 200 -
+05:53:46 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:53:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:46] "[32mGET /car/18 HTTP/1.1[0m" 302 -
+05:53:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:46] "GET /captcha?next_url=http://127.0.0.1:5001/car/18 HTTP/1.1" 200 -
+05:53:46 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:53:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:46] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:53:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:46] "GET /car/18?verified=1 HTTP/1.1" 200 -
+05:53:46 | INFO    | [RECOVERY     ] Captcha attempt 1: 2 add 3 = 5
+05:53:46 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/18?verified=1
+05:53:46 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:53:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:46] "GET /?page=4 HTTP/1.1" 200 -
+05:53:47 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:53:47 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:47] "GET /car/19 HTTP/1.1" 200 -
+05:53:47 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:53:47 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:47] "GET /?page=4 HTTP/1.1" 200 -
+05:53:47 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:53:47 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:47] "GET /car/20 HTTP/1.1" 200 -
+05:53:47 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:53:47 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:47] "GET /?page=4 HTTP/1.1" 200 -
+05:53:47 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:53:47 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=68 duration=29.1s
+05:53:47 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 29.1s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - captcha            x8
+   - cookie_banner      x44
+   - random_popup       x16
+ Retries       : navigation=0, extraction=0
+ Screenshots   : 0
+==============================================================
+05:53:49 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:53:49 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:49] "GET /?page=1 HTTP/1.1" 200 -
+05:53:49 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:53:49 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:53:49 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:53:49 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:49] "[35m[1mGET /car/1 HTTP/1.1[0m" 500 -
+05:53:49 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:53:49 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:53:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:51] "GET /car/1 HTTP/1.1" 200 -
+05:53:52 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:53:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:52] "GET /?page=1 HTTP/1.1" 200 -
+05:53:52 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:53:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:52] "GET /car/2 HTTP/1.1" 200 -
+05:53:52 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:53:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:52] "GET /?page=1 HTTP/1.1" 200 -
+05:53:52 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:53:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:52] "GET /car/3 HTTP/1.1" 200 -
+05:53:52 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:53:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:52] "[35m[1mGET /?page=1 HTTP/1.1[0m" 500 -
+05:53:52 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:53:52 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:53:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:54] "GET /?page=1 HTTP/1.1" 200 -
+05:53:54 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:53:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:54] "GET /car/4 HTTP/1.1" 200 -
+05:53:54 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:53:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:54] "GET /?page=1 HTTP/1.1" 200 -
+05:53:54 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:53:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:54] "GET /car/5 HTTP/1.1" 200 -
+05:53:54 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:53:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:54] "GET /?page=1 HTTP/1.1" 200 -
+05:53:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:55] "[35m[1mGET /?page=2 HTTP/1.1[0m" 500 -
+05:53:55 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:53:55 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:53:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:57] "GET /?page=2 HTTP/1.1" 200 -
+05:53:57 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:53:57 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:53:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:57] "GET /car/6 HTTP/1.1" 200 -
+05:53:57 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:53:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:57] "GET /?page=2 HTTP/1.1" 200 -
+05:53:57 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:53:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:57] "GET /car/7 HTTP/1.1" 200 -
+05:53:57 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:53:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:57] "GET /?page=2 HTTP/1.1" 200 -
+05:53:57 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:53:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:57] "GET /car/8 HTTP/1.1" 200 -
+05:53:57 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:53:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:57] "[35m[1mGET /?page=2 HTTP/1.1[0m" 500 -
+05:53:57 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:53:57 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:53:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:59] "GET /?page=2 HTTP/1.1" 200 -
+05:53:59 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:53:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:59] "GET /car/9 HTTP/1.1" 200 -
+05:53:59 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:53:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:53:59] "GET /?page=2 HTTP/1.1" 200 -
+05:54:00 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:54:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:00] "GET /car/10 HTTP/1.1" 200 -
+05:54:00 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:54:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:00] "GET /?page=2 HTTP/1.1" 200 -
+05:54:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:00] "[35m[1mGET /?page=3 HTTP/1.1[0m" 500 -
+05:54:00 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:54:00 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:54:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:02] "GET /?page=3 HTTP/1.1" 200 -
+05:54:02 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:54:02 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:54:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:02] "GET /car/11 HTTP/1.1" 200 -
+05:54:02 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:54:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:02] "GET /?page=3 HTTP/1.1" 200 -
+05:54:02 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:54:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:02] "GET /car/12 HTTP/1.1" 200 -
+05:54:02 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:54:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:02] "[35m[1mGET /?page=3 HTTP/1.1[0m" 500 -
+05:54:02 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:54:02 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:54:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:04] "GET /?page=3 HTTP/1.1" 200 -
+05:54:05 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:54:05 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:05] "[35m[1mGET /car/13 HTTP/1.1[0m" 500 -
+05:54:05 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:54:05 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:54:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:07] "GET /car/13 HTTP/1.1" 200 -
+05:54:07 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:54:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:07] "GET /?page=3 HTTP/1.1" 200 -
+05:54:07 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:54:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:07] "GET /car/14 HTTP/1.1" 200 -
+05:54:07 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:54:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:07] "GET /?page=3 HTTP/1.1" 200 -
+05:54:07 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:54:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:07] "[35m[1mGET /car/15 HTTP/1.1[0m" 500 -
+05:54:07 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:54:07 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:54:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:09] "GET /car/15 HTTP/1.1" 200 -
+05:54:09 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:54:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:09] "GET /?page=3 HTTP/1.1" 200 -
+05:54:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:09] "[35m[1mGET /?page=4 HTTP/1.1[0m" 500 -
+05:54:09 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:54:09 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:54:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:11] "GET /?page=4 HTTP/1.1" 200 -
+05:54:11 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:54:11 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:54:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:11] "[35m[1mGET /car/16 HTTP/1.1[0m" 500 -
+05:54:11 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:54:11 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:54:13 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:13] "GET /car/16 HTTP/1.1" 200 -
+05:54:14 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:54:14 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:14] "GET /?page=4 HTTP/1.1" 200 -
+05:54:14 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:54:14 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:14] "[35m[1mGET /car/17 HTTP/1.1[0m" 500 -
+05:54:14 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:54:14 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:54:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:16] "GET /car/17 HTTP/1.1" 200 -
+05:54:16 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:54:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:16] "GET /?page=4 HTTP/1.1" 200 -
+05:54:16 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:54:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:16] "GET /car/18 HTTP/1.1" 200 -
+05:54:16 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:54:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:16] "GET /?page=4 HTTP/1.1" 200 -
+05:54:16 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:54:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:16] "GET /car/19 HTTP/1.1" 200 -
+05:54:16 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:54:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:16] "GET /?page=4 HTTP/1.1" 200 -
+05:54:16 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:54:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:16] "GET /car/20 HTTP/1.1" 200 -
+05:54:17 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:54:17 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:17] "GET /?page=4 HTTP/1.1" 200 -
+05:54:17 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:54:17 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=79 duration=58.7s
+05:54:17 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 58.7s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - captcha            x8
+   - cookie_banner      x44
+   - random_popup       x16
+   - server_500_error   x11
+ Retries       : navigation=11, extraction=0
+ Screenshots   : 0
+==============================================================
+05:54:19 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:54:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:21] "GET /?page=1 HTTP/1.1" 200 -
+05:54:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:21] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:54:21 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:54:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:54:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:21] "GET /car/1 HTTP/1.1" 200 -
+05:54:21 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:54:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:21] "GET /?page=1 HTTP/1.1" 200 -
+05:54:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:54:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:21] "GET /car/2 HTTP/1.1" 200 -
+05:54:21 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:54:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:21] "GET /?page=1 HTTP/1.1" 200 -
+05:54:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:54:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:21] "GET /car/3 HTTP/1.1" 200 -
+05:54:22 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:54:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:24] "GET /?page=1 HTTP/1.1" 200 -
+05:54:24 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:54:26 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:26] "GET /car/4 HTTP/1.1" 200 -
+05:54:26 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:54:26 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:26] "GET /?page=1 HTTP/1.1" 200 -
+05:54:26 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:54:26 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:26] "GET /car/5 HTTP/1.1" 200 -
+05:54:26 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:54:28 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:28] "GET /?page=1 HTTP/1.1" 200 -
+05:54:30 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:30] "GET /?page=2 HTTP/1.1" 200 -
+05:54:30 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:54:30 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:54:32 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:32] "GET /car/6 HTTP/1.1" 200 -
+05:54:32 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:54:32 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:32] "GET /?page=2 HTTP/1.1" 200 -
+05:54:32 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:54:34 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:34] "GET /car/7 HTTP/1.1" 200 -
+05:54:35 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:54:35 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:35] "GET /?page=2 HTTP/1.1" 200 -
+05:54:35 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:54:35 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:35] "GET /car/8 HTTP/1.1" 200 -
+05:54:35 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:54:37 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:37] "GET /?page=2 HTTP/1.1" 200 -
+05:54:37 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:54:39 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:39] "GET /car/9 HTTP/1.1" 200 -
+05:54:39 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:54:39 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:39] "GET /?page=2 HTTP/1.1" 200 -
+05:54:39 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:54:41 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:41] "GET /car/10 HTTP/1.1" 200 -
+05:54:41 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:54:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:43] "GET /?page=2 HTTP/1.1" 200 -
+05:54:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:43] "GET /?page=3 HTTP/1.1" 200 -
+05:54:43 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:54:43 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:54:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:43] "GET /car/11 HTTP/1.1" 200 -
+05:54:44 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:54:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:44] "GET /?page=3 HTTP/1.1" 200 -
+05:54:44 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:54:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:44] "GET /car/12 HTTP/1.1" 200 -
+05:54:44 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:54:44 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:44] "GET /?page=3 HTTP/1.1" 200 -
+05:54:44 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:54:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:46] "GET /car/13 HTTP/1.1" 200 -
+05:54:46 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:54:48 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:48] "GET /?page=3 HTTP/1.1" 200 -
+05:54:48 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:54:48 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:48] "GET /car/14 HTTP/1.1" 200 -
+05:54:48 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:54:48 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:48] "GET /?page=3 HTTP/1.1" 200 -
+05:54:48 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:54:48 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:48] "GET /car/15 HTTP/1.1" 200 -
+05:54:48 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:54:48 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:48] "GET /?page=3 HTTP/1.1" 200 -
+05:54:49 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:49] "GET /?page=4 HTTP/1.1" 200 -
+05:54:49 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:54:49 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:54:49 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:49] "GET /car/16 HTTP/1.1" 200 -
+05:54:49 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:54:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:51] "GET /?page=4 HTTP/1.1" 200 -
+05:54:51 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:54:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:51] "GET /car/17 HTTP/1.1" 200 -
+05:54:51 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:54:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:51] "GET /?page=4 HTTP/1.1" 200 -
+05:54:51 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:54:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:51] "GET /car/18 HTTP/1.1" 200 -
+05:54:51 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:54:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:53] "GET /?page=4 HTTP/1.1" 200 -
+05:54:53 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:54:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:55] "GET /car/19 HTTP/1.1" 200 -
+05:54:55 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:54:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:55] "GET /?page=4 HTTP/1.1" 200 -
+05:54:55 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:54:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:55] "GET /car/20 HTTP/1.1" 200 -
+05:54:56 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:54:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:56] "GET /?page=4 HTTP/1.1" 200 -
+05:54:56 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:54:56 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=79 duration=97.7s
+05:54:56 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 97.7s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - captcha            x8
+   - cookie_banner      x44
+   - random_popup       x16
+   - server_500_error   x11
+ Retries       : navigation=11, extraction=0
+ Screenshots   : 0
+==============================================================
+05:54:57 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:54:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:57] "GET /?page=1 HTTP/1.1" 200 -
+05:54:58 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:54:58 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:54:58 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:54:58 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:58] "GET /car/1 HTTP/1.1" 200 -
+05:54:58 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:54:58 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:58] "GET /?page=1 HTTP/1.1" 200 -
+05:54:58 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:54:58 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:58] "GET /car/2 HTTP/1.1" 200 -
+05:54:58 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:54:58 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:58] "GET /?page=1 HTTP/1.1" 200 -
+05:54:59 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:54:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:59] "GET /car/3 HTTP/1.1" 200 -
+05:54:59 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:54:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:59] "GET /?page=1 HTTP/1.1" 200 -
+05:54:59 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:54:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:59] "GET /car/4 HTTP/1.1" 200 -
+05:54:59 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:54:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:59] "GET /?page=1 HTTP/1.1" 200 -
+05:54:59 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:54:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:59] "GET /car/5 HTTP/1.1" 200 -
+05:54:59 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:54:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:59] "GET /?page=1 HTTP/1.1" 200 -
+05:54:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:54:59] "GET /?page=2 HTTP/1.1" 200 -
+05:55:00 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:55:00 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:55:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:00] "[32mGET /car/6 HTTP/1.1[0m" 302 -
+05:55:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:00] "GET /promo?next=http://127.0.0.1:5001/car/6 HTTP/1.1" 200 -
+05:55:00 | WARNING | [DISRUPTION   ] (redirect) Landed on promo page instead of target
+05:55:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:00] "GET /car/6 HTTP/1.1" 200 -
+05:55:00 | INFO    | [RECOVERY     ] Left promo page, now at http://127.0.0.1:5001/car/6
+05:55:00 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:55:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:00] "GET /?page=2 HTTP/1.1" 200 -
+05:55:00 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:55:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:00] "GET /car/7 HTTP/1.1" 200 -
+05:55:00 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:55:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:00] "GET /?page=2 HTTP/1.1" 200 -
+05:55:00 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:55:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:00] "GET /car/8 HTTP/1.1" 200 -
+05:55:01 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:55:01 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:01] "GET /?page=2 HTTP/1.1" 200 -
+05:55:01 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:55:01 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:01] "GET /car/9 HTTP/1.1" 200 -
+05:55:01 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:55:01 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:01] "GET /?page=2 HTTP/1.1" 200 -
+05:55:01 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:55:01 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:01] "GET /car/10 HTTP/1.1" 200 -
+05:55:01 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:55:01 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:01] "GET /?page=2 HTTP/1.1" 200 -
+05:55:01 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:01] "GET /?page=3 HTTP/1.1" 200 -
+05:55:01 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:55:01 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:55:01 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:01] "[32mGET /car/11 HTTP/1.1[0m" 302 -
+05:55:01 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:01] "GET /promo?next=http://127.0.0.1:5001/car/11 HTTP/1.1" 200 -
+05:55:01 | WARNING | [DISRUPTION   ] (redirect) Landed on promo page instead of target
+05:55:01 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:01] "GET /car/11 HTTP/1.1" 200 -
+05:55:01 | INFO    | [RECOVERY     ] Left promo page, now at http://127.0.0.1:5001/car/11
+05:55:02 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:55:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:02] "GET /?page=3 HTTP/1.1" 200 -
+05:55:02 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:55:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:02] "GET /car/12 HTTP/1.1" 200 -
+05:55:02 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:55:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:02] "GET /?page=3 HTTP/1.1" 200 -
+05:55:02 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:55:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:02] "GET /car/13 HTTP/1.1" 200 -
+05:55:02 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:55:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:02] "GET /?page=3 HTTP/1.1" 200 -
+05:55:02 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:55:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:02] "[32mGET /car/14 HTTP/1.1[0m" 302 -
+05:55:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:02] "GET /promo?next=http://127.0.0.1:5001/car/14 HTTP/1.1" 200 -
+05:55:02 | WARNING | [DISRUPTION   ] (redirect) Landed on promo page instead of target
+05:55:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:02] "GET /car/14 HTTP/1.1" 200 -
+05:55:03 | INFO    | [RECOVERY     ] Left promo page, now at http://127.0.0.1:5001/car/14
+05:55:03 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:55:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:03] "GET /?page=3 HTTP/1.1" 200 -
+05:55:03 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:55:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:03] "GET /car/15 HTTP/1.1" 200 -
+05:55:03 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:55:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:03] "GET /?page=3 HTTP/1.1" 200 -
+05:55:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:03] "GET /?page=4 HTTP/1.1" 200 -
+05:55:03 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:55:03 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:55:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:03] "GET /car/16 HTTP/1.1" 200 -
+05:55:03 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:55:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:03] "GET /?page=4 HTTP/1.1" 200 -
+05:55:03 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:55:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:03] "GET /car/17 HTTP/1.1" 200 -
+05:55:04 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:55:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:04] "GET /?page=4 HTTP/1.1" 200 -
+05:55:04 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:55:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:04] "GET /car/18 HTTP/1.1" 200 -
+05:55:04 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:55:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:04] "GET /?page=4 HTTP/1.1" 200 -
+05:55:04 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:55:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:04] "GET /car/19 HTTP/1.1" 200 -
+05:55:04 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:55:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:04] "GET /?page=4 HTTP/1.1" 200 -
+05:55:04 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:55:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:04] "GET /car/20 HTTP/1.1" 200 -
+05:55:04 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:55:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:04] "GET /?page=4 HTTP/1.1" 200 -
+05:55:05 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:55:05 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=82 duration=106.6s
+05:55:05 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 106.6s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - captcha            x8
+   - cookie_banner      x44
+   - random_popup       x16
+   - redirect           x3
+   - server_500_error   x11
+ Retries       : navigation=11, extraction=0
+ Screenshots   : 0
+==============================================================
+05:55:06 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:55:06 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:06] "GET /?page=1 HTTP/1.1" 200 -
+05:55:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:55:07 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:55:07 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:55:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:07] "GET /car/1 HTTP/1.1" 200 -
+05:55:07 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:55:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:07] "GET /?page=1 HTTP/1.1" 200 -
+05:55:07 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:55:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:07] "GET /car/2 HTTP/1.1" 200 -
+05:55:07 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:55:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:07] "GET /?page=1 HTTP/1.1" 200 -
+05:55:07 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:55:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:07] "GET /car/3 HTTP/1.1" 200 -
+05:55:08 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:55:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:08] "GET /?page=1 HTTP/1.1" 200 -
+05:55:08 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:55:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:08] "GET /car/4 HTTP/1.1" 200 -
+05:55:08 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:55:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:08] "GET /?page=1 HTTP/1.1" 200 -
+05:55:08 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:55:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:08] "GET /car/5 HTTP/1.1" 200 -
+05:55:08 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:55:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:08] "GET /?page=1 HTTP/1.1" 200 -
+05:55:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:08] "GET /?page=2 HTTP/1.1" 200 -
+05:55:08 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:55:08 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:55:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:08] "GET /car/6 HTTP/1.1" 200 -
+05:55:09 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:55:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:09] "GET /?page=2 HTTP/1.1" 200 -
+05:55:09 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:55:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:09] "GET /car/7 HTTP/1.1" 200 -
+05:55:09 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:55:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:09] "GET /?page=2 HTTP/1.1" 200 -
+05:55:09 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:55:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:09] "GET /car/8 HTTP/1.1" 200 -
+05:55:09 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:55:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:09] "GET /?page=2 HTTP/1.1" 200 -
+05:55:09 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:55:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:09] "GET /car/9 HTTP/1.1" 200 -
+05:55:09 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:55:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:09] "GET /?page=2 HTTP/1.1" 200 -
+05:55:09 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:55:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:09] "GET /car/10 HTTP/1.1" 200 -
+05:55:10 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:55:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:10] "GET /?page=2 HTTP/1.1" 200 -
+05:55:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:10] "GET /?page=3 HTTP/1.1" 200 -
+05:55:10 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:55:10 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:55:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:10] "GET /car/11 HTTP/1.1" 200 -
+05:55:10 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:55:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:10] "GET /?page=3 HTTP/1.1" 200 -
+05:55:10 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:55:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:10] "GET /car/12 HTTP/1.1" 200 -
+05:55:10 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:55:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:10] "GET /?page=3 HTTP/1.1" 200 -
+05:55:10 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:55:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:10] "GET /car/13 HTTP/1.1" 200 -
+05:55:10 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:55:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:10] "GET /?page=3 HTTP/1.1" 200 -
+05:55:11 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:55:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:11] "GET /car/14 HTTP/1.1" 200 -
+05:55:11 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:55:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:11] "GET /?page=3 HTTP/1.1" 200 -
+05:55:11 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:55:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:11] "GET /car/15 HTTP/1.1" 200 -
+05:55:11 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:55:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:11] "GET /?page=3 HTTP/1.1" 200 -
+05:55:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:11] "GET /?page=4 HTTP/1.1" 200 -
+05:55:11 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:55:11 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:55:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:11] "GET /car/16 HTTP/1.1" 200 -
+05:55:11 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:55:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:11] "GET /?page=4 HTTP/1.1" 200 -
+05:55:11 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:55:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:11] "GET /car/17 HTTP/1.1" 200 -
+05:55:12 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:55:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:12] "GET /?page=4 HTTP/1.1" 200 -
+05:55:12 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:55:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:12] "GET /car/18 HTTP/1.1" 200 -
+05:55:12 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:55:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:12] "GET /?page=4 HTTP/1.1" 200 -
+05:55:12 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:55:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:12] "GET /car/19 HTTP/1.1" 200 -
+05:55:12 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:55:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:12] "GET /?page=4 HTTP/1.1" 200 -
+05:55:12 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:55:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:12] "GET /car/20 HTTP/1.1" 200 -
+05:55:12 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:55:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:12] "GET /?page=4 HTTP/1.1" 200 -
+05:55:12 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:55:12 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=82 duration=114.5s
+05:55:12 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 114.5s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - captcha            x8
+   - cookie_banner      x44
+   - random_popup       x16
+   - redirect           x3
+   - server_500_error   x11
+ Retries       : navigation=11, extraction=0
+ Screenshots   : 0
+==============================================================
+05:55:14 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:55:14 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:14] "GET /?page=1 HTTP/1.1" 200 -
+05:55:14 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:55:15 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:55:18 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:55:18 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:55:18 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:55:18 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:18] "GET /car/1 HTTP/1.1" 200 -
+05:55:18 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:55:18 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:18] "GET /?page=1 HTTP/1.1" 200 -
+05:55:18 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:55:21 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:55:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:55:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:21] "GET /car/2 HTTP/1.1" 200 -
+05:55:21 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:55:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:21] "GET /?page=1 HTTP/1.1" 200 -
+05:55:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:55:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:21] "GET /car/3 HTTP/1.1" 200 -
+05:55:21 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:55:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:21] "GET /?page=1 HTTP/1.1" 200 -
+05:55:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:55:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:21] "GET /car/4 HTTP/1.1" 200 -
+05:55:22 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:55:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:22] "GET /?page=1 HTTP/1.1" 200 -
+05:55:22 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:55:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:22] "GET /car/5 HTTP/1.1" 200 -
+05:55:22 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:55:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:22] "GET /?page=1 HTTP/1.1" 200 -
+05:55:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:22] "GET /?page=2 HTTP/1.1" 200 -
+05:55:22 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:55:25 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:55:25 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:55:25 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:55:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:25] "GET /car/6 HTTP/1.1" 200 -
+05:55:25 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:55:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:25] "GET /?page=2 HTTP/1.1" 200 -
+05:55:25 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:55:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:25] "GET /car/7 HTTP/1.1" 200 -
+05:55:25 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:55:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:25] "GET /?page=2 HTTP/1.1" 200 -
+05:55:26 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:55:26 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:26] "GET /car/8 HTTP/1.1" 200 -
+05:55:26 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:55:26 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:26] "GET /?page=2 HTTP/1.1" 200 -
+05:55:26 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:55:29 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:55:29 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:55:29 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:29] "GET /car/9 HTTP/1.1" 200 -
+05:55:29 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:55:29 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:29] "GET /?page=2 HTTP/1.1" 200 -
+05:55:29 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:55:29 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:29] "GET /car/10 HTTP/1.1" 200 -
+05:55:29 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:55:29 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:29] "GET /?page=2 HTTP/1.1" 200 -
+05:55:29 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:55:32 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:55:32 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:32] "GET /?page=3 HTTP/1.1" 200 -
+05:55:32 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:55:35 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:55:35 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:55:35 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:55:35 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:35] "GET /car/11 HTTP/1.1" 200 -
+05:55:36 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:55:36 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:36] "GET /?page=3 HTTP/1.1" 200 -
+05:55:36 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:55:36 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:36] "GET /car/12 HTTP/1.1" 200 -
+05:55:36 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:55:36 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:36] "GET /?page=3 HTTP/1.1" 200 -
+05:55:36 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:55:36 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:36] "GET /car/13 HTTP/1.1" 200 -
+05:55:36 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:55:36 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:36] "GET /?page=3 HTTP/1.1" 200 -
+05:55:36 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:55:39 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:55:39 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:55:39 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:39] "GET /car/14 HTTP/1.1" 200 -
+05:55:39 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:55:39 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:39] "GET /?page=3 HTTP/1.1" 200 -
+05:55:39 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:55:39 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:39] "GET /car/15 HTTP/1.1" 200 -
+05:55:39 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:55:39 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:39] "GET /?page=3 HTTP/1.1" 200 -
+05:55:39 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:39] "GET /?page=4 HTTP/1.1" 200 -
+05:55:40 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:55:40 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:55:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:40] "GET /car/16 HTTP/1.1" 200 -
+05:55:40 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:55:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:40] "GET /?page=4 HTTP/1.1" 200 -
+05:55:40 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:55:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:40] "GET /car/17 HTTP/1.1" 200 -
+05:55:40 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:55:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:40] "GET /?page=4 HTTP/1.1" 200 -
+05:55:40 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:55:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:40] "GET /car/18 HTTP/1.1" 200 -
+05:55:40 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:55:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:40] "GET /?page=4 HTTP/1.1" 200 -
+05:55:40 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:55:43 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:55:43 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:55:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:43] "GET /car/19 HTTP/1.1" 200 -
+05:55:43 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:55:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:43] "GET /?page=4 HTTP/1.1" 200 -
+05:55:43 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:55:47 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:55:47 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:55:47 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:47] "GET /car/20 HTTP/1.1" 200 -
+05:55:47 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:55:47 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:47] "GET /?page=4 HTTP/1.1" 200 -
+05:55:47 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:55:47 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=91 duration=148.8s
+05:55:47 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 148.8s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - blocked_clicks     x9
+   - captcha            x8
+   - cookie_banner      x44
+   - random_popup       x16
+   - redirect           x3
+   - server_500_error   x11
+ Retries       : navigation=11, extraction=0
+ Screenshots   : 0
+==============================================================
+05:55:48 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:55:48 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:48] "GET /?page=1 HTTP/1.1" 200 -
+05:55:49 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:55:49 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:55:49 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:55:49 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:49] "GET /car/1 HTTP/1.1" 200 -
+05:55:49 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:55:49 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:49] "GET /?page=1 HTTP/1.1" 200 -
+05:55:49 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:55:49 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:49] "GET /car/2 HTTP/1.1" 200 -
+05:55:49 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:55:49 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:49] "GET /?page=1 HTTP/1.1" 200 -
+05:55:50 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "[32mGET /car/3 HTTP/1.1[0m" 302 -
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "GET /captcha?next_url=http://127.0.0.1:5001/car/3 HTTP/1.1" 200 -
+05:55:50 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "GET /car/3?verified=1 HTTP/1.1" 200 -
+05:55:50 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'purple' box
+05:55:50 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/3?verified=1
+05:55:50 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "GET /?page=1 HTTP/1.1" 200 -
+05:55:50 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "GET /car/4 HTTP/1.1" 200 -
+05:55:50 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "GET /?page=1 HTTP/1.1" 200 -
+05:55:50 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "[32mGET /car/5 HTTP/1.1[0m" 302 -
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "GET /captcha?next_url=http://127.0.0.1:5001/car/5 HTTP/1.1" 200 -
+05:55:50 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:50 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:50] "GET /car/5?verified=1 HTTP/1.1" 200 -
+05:55:50 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'blue' box
+05:55:51 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/5?verified=1
+05:55:51 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:55:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:51] "GET /?page=1 HTTP/1.1" 200 -
+05:55:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:51] "GET /?page=2 HTTP/1.1" 200 -
+05:55:51 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:55:51 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:55:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:51] "GET /car/6 HTTP/1.1" 200 -
+05:55:51 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:55:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:51] "GET /?page=2 HTTP/1.1" 200 -
+05:55:51 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:55:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:51] "[32mGET /car/7 HTTP/1.1[0m" 302 -
+05:55:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:51] "GET /captcha?next_url=http://127.0.0.1:5001/car/7 HTTP/1.1" 200 -
+05:55:51 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:51] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:51] "GET /car/7?verified=1 HTTP/1.1" 200 -
+05:55:51 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'purple' box
+05:55:51 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/7?verified=1
+05:55:52 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "GET /?page=2 HTTP/1.1" 200 -
+05:55:52 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "[32mGET /car/8 HTTP/1.1[0m" 302 -
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "GET /captcha?next_url=http://127.0.0.1:5001/car/8 HTTP/1.1" 200 -
+05:55:52 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "GET /car/8?verified=1 HTTP/1.1" 200 -
+05:55:52 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'red' box
+05:55:52 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/8?verified=1
+05:55:52 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "GET /?page=2 HTTP/1.1" 200 -
+05:55:52 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "[32mGET /car/9 HTTP/1.1[0m" 302 -
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "GET /captcha?next_url=http://127.0.0.1:5001/car/9 HTTP/1.1" 200 -
+05:55:52 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "GET /car/9?verified=1 HTTP/1.1" 200 -
+05:55:52 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'purple' box
+05:55:52 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/9?verified=1
+05:55:52 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:55:52 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:52] "GET /?page=2 HTTP/1.1" 200 -
+05:55:53 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:55:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:53] "[32mGET /car/10 HTTP/1.1[0m" 302 -
+05:55:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:53] "GET /captcha?next_url=http://127.0.0.1:5001/car/10 HTTP/1.1" 200 -
+05:55:53 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:53] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:53] "GET /car/10?verified=1 HTTP/1.1" 200 -
+05:55:53 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'yellow' box
+05:55:53 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/10?verified=1
+05:55:53 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:55:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:53] "GET /?page=2 HTTP/1.1" 200 -
+05:55:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:53] "GET /?page=3 HTTP/1.1" 200 -
+05:55:53 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:55:53 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:55:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:53] "GET /car/11 HTTP/1.1" 200 -
+05:55:53 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:55:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:53] "GET /?page=3 HTTP/1.1" 200 -
+05:55:53 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:55:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:53] "[32mGET /car/12 HTTP/1.1[0m" 302 -
+05:55:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:53] "GET /captcha?next_url=http://127.0.0.1:5001/car/12 HTTP/1.1" 200 -
+05:55:54 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:54] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:54] "GET /car/12?verified=1 HTTP/1.1" 200 -
+05:55:54 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'green' box
+05:55:54 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/12?verified=1
+05:55:54 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:55:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:54] "GET /?page=3 HTTP/1.1" 200 -
+05:55:54 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:55:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:54] "[32mGET /car/13 HTTP/1.1[0m" 302 -
+05:55:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:54] "GET /captcha?next_url=http://127.0.0.1:5001/car/13 HTTP/1.1" 200 -
+05:55:54 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:54] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:54] "GET /car/13?verified=1 HTTP/1.1" 200 -
+05:55:54 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'red' box
+05:55:54 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/13?verified=1
+05:55:54 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:55:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:54] "GET /?page=3 HTTP/1.1" 200 -
+05:55:54 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:55:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:54] "GET /car/14 HTTP/1.1" 200 -
+05:55:54 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:55:54 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:54] "GET /?page=3 HTTP/1.1" 200 -
+05:55:55 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:55:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:55] "[32mGET /car/15 HTTP/1.1[0m" 302 -
+05:55:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:55] "GET /captcha?next_url=http://127.0.0.1:5001/car/15 HTTP/1.1" 200 -
+05:55:55 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:55] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:55] "GET /car/15?verified=1 HTTP/1.1" 200 -
+05:55:55 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'blue' box
+05:55:55 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/15?verified=1
+05:55:55 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:55:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:55] "GET /?page=3 HTTP/1.1" 200 -
+05:55:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:55] "GET /?page=4 HTTP/1.1" 200 -
+05:55:55 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:55:55 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:55:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:55] "[32mGET /car/16 HTTP/1.1[0m" 302 -
+05:55:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:55] "GET /captcha?next_url=http://127.0.0.1:5001/car/16 HTTP/1.1" 200 -
+05:55:55 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:55] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:55 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:55] "GET /car/16?verified=1 HTTP/1.1" 200 -
+05:55:55 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'yellow' box
+05:55:55 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/16?verified=1
+05:55:56 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:55:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:56] "GET /?page=4 HTTP/1.1" 200 -
+05:55:56 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:55:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:56] "GET /car/17 HTTP/1.1" 200 -
+05:55:56 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:55:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:56] "GET /?page=4 HTTP/1.1" 200 -
+05:55:56 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:55:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:56] "[32mGET /car/18 HTTP/1.1[0m" 302 -
+05:55:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:56] "GET /captcha?next_url=http://127.0.0.1:5001/car/18 HTTP/1.1" 200 -
+05:55:56 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:56] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:56] "GET /car/18?verified=1 HTTP/1.1" 200 -
+05:55:56 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'green' box
+05:55:56 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/18?verified=1
+05:55:56 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:55:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:56] "GET /?page=4 HTTP/1.1" 200 -
+05:55:56 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:55:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:56] "GET /car/19 HTTP/1.1" 200 -
+05:55:57 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:55:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:57] "GET /?page=4 HTTP/1.1" 200 -
+05:55:57 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:55:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:57] "[32mGET /car/20 HTTP/1.1[0m" 302 -
+05:55:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:57] "GET /captcha?next_url=http://127.0.0.1:5001/car/20 HTTP/1.1" 200 -
+05:55:57 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:55:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:57] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:55:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:57] "GET /car/20?verified=1 HTTP/1.1" 200 -
+05:55:57 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'purple' box
+05:55:57 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/20?verified=1
+05:55:57 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:55:57 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:57] "GET /?page=4 HTTP/1.1" 200 -
+05:55:57 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:55:57 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=103 duration=159.2s
+05:55:57 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 159.2s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - blocked_clicks     x9
+   - captcha            x20
+   - cookie_banner      x44
+   - random_popup       x16
+   - redirect           x3
+   - server_500_error   x11
+ Retries       : navigation=11, extraction=0
+ Screenshots   : 0
+==============================================================
+05:55:59 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:55:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:59] "GET /?page=1 HTTP/1.1" 200 -
+05:55:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:55:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:55:59 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:55:59 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:00 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:56:00 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:56:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:00] "GET /car/1 HTTP/1.1" 200 -
+05:56:00 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:00 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:00 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:56:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:00] "GET /?page=1 HTTP/1.1" 200 -
+05:56:00 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:00 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:00 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:56:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:00] "GET /car/2 HTTP/1.1" 200 -
+05:56:00 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:00 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:00 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:56:00 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:00] "[35m[1mGET /?page=1 HTTP/1.1[0m" 500 -
+05:56:00 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:56:00 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:56:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:02] "GET /?page=1 HTTP/1.1" 200 -
+05:56:02 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:02 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:02 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:56:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:02] "[32mGET /car/3 HTTP/1.1[0m" 302 -
+05:56:02 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:02] "GET /captcha?next_url=http://127.0.0.1:5001/car/3 HTTP/1.1" 200 -
+05:56:03 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:56:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:03] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:56:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:03] "GET /car/3?verified=1 HTTP/1.1" 200 -
+05:56:03 | INFO    | [RECOVERY     ] Captcha attempt 1: 4 add 8 = 12
+05:56:03 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/3?verified=1
+05:56:03 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:03 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:03 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:56:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:03] "GET /?page=1 HTTP/1.1" 200 -
+05:56:03 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:03 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:03 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:56:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:03] "GET /car/4 HTTP/1.1" 200 -
+05:56:03 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:03 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:03 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:56:05 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:05] "GET /?page=1 HTTP/1.1" 200 -
+05:56:05 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:05 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:05 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:56:05 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:05] "[32mGET /car/5 HTTP/1.1[0m" 302 -
+05:56:05 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:05] "GET /captcha?next_url=http://127.0.0.1:5001/car/5 HTTP/1.1" 200 -
+05:56:05 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:56:05 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:05] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:56:05 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:05] "GET /car/5?verified=1 HTTP/1.1" 200 -
+05:56:06 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'orange' box
+05:56:06 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/5?verified=1
+05:56:06 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:06 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:06 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:56:06 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:06] "GET /?page=1 HTTP/1.1" 200 -
+05:56:06 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:06 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:06 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:06] "GET /?page=2 HTTP/1.1" 200 -
+05:56:06 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:09 | WARNING | Cookie banner still visible after accept; continuing
+05:56:09 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:56:09 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:56:09 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:56:09 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:56:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:11] "GET /car/6 HTTP/1.1" 200 -
+05:56:11 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:11 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:11 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:56:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:11] "GET /?page=2 HTTP/1.1" 200 -
+05:56:11 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:11 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:11 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:56:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:11] "GET /car/7 HTTP/1.1" 200 -
+05:56:11 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:12 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:12 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:56:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:12] "GET /?page=2 HTTP/1.1" 200 -
+05:56:12 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:12 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:12 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:56:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:12] "GET /car/8 HTTP/1.1" 200 -
+05:56:12 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:12 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:12 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:56:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:12] "GET /?page=2 HTTP/1.1" 200 -
+05:56:12 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:15 | WARNING | Cookie banner still visible after accept; continuing
+05:56:15 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:56:15 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:56:15 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:56:15 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:15] "[32mGET /car/9 HTTP/1.1[0m" 302 -
+05:56:15 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:15] "GET /captcha?next_url=http://127.0.0.1:5001/car/9 HTTP/1.1" 200 -
+05:56:15 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:56:15 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:15] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:56:15 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:15] "GET /car/9?verified=1 HTTP/1.1" 200 -
+05:56:15 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'blue' box
+05:56:15 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/9?verified=1
+05:56:15 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:15 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:15 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:56:15 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:15] "GET /?page=2 HTTP/1.1" 200 -
+05:56:15 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:15 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:15 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:56:15 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:15] "[32mGET /car/10 HTTP/1.1[0m" 302 -
+05:56:15 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:15] "GET /promo?next=http://127.0.0.1:5001/car/10 HTTP/1.1" 200 -
+05:56:16 | WARNING | [DISRUPTION   ] (redirect) Landed on promo page instead of target
+05:56:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:16] "[32mGET /car/10 HTTP/1.1[0m" 302 -
+05:56:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:16] "GET /captcha?next_url=http://127.0.0.1:5001/car/10 HTTP/1.1" 200 -
+05:56:16 | INFO    | [RECOVERY     ] Left promo page, now at http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/10
+05:56:16 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:56:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:16] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:56:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:16] "GET /car/10?verified=1 HTTP/1.1" 200 -
+05:56:16 | INFO    | [RECOVERY     ] Captcha attempt 1: 6 add 4 = 10
+05:56:16 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/10?verified=1
+05:56:16 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:16 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:16 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:56:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:16] "GET /?page=2 HTTP/1.1" 200 -
+05:56:16 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:19 | WARNING | Cookie banner still visible after accept; continuing
+05:56:19 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:56:19 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:56:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:19] "GET /?page=3 HTTP/1.1" 200 -
+05:56:19 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:19 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:19 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:56:19 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:56:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:19] "[32mGET /car/11 HTTP/1.1[0m" 302 -
+05:56:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:19] "GET /captcha?next_url=http://127.0.0.1:5001/car/11 HTTP/1.1" 200 -
+05:56:19 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:56:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:20] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:56:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:20] "GET /car/11?verified=1 HTTP/1.1" 200 -
+05:56:20 | INFO    | [RECOVERY     ] Captcha attempt 1: 3 add 5 = 8
+05:56:20 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/11?verified=1
+05:56:20 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:23 | WARNING | Cookie banner still visible after accept; continuing
+05:56:23 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:56:23 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:56:23 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:56:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:23] "GET /?page=3 HTTP/1.1" 200 -
+05:56:23 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:23 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:23 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:56:26 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:56:26 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:56:26 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:26] "[32mGET /car/12 HTTP/1.1[0m" 302 -
+05:56:26 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:26] "GET /captcha?next_url=http://127.0.0.1:5001/car/12 HTTP/1.1" 200 -
+05:56:26 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:56:26 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:26] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:56:26 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:26] "GET /car/12?verified=1 HTTP/1.1" 200 -
+05:56:26 | INFO    | [RECOVERY     ] Captcha attempt 1: 2 mul 1 = 2
+05:56:26 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/12?verified=1
+05:56:26 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:26 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:26 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:56:26 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:26] "GET /?page=3 HTTP/1.1" 200 -
+05:56:26 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:26 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:26 | WARNING | [DISRUPTION   ] (blocked_clicks) Sticky ad overlaying clickable elements
+05:56:29 | INFO    | [RECOVERY     ] Sticky ad removed via JavaScript fallback
+05:56:30 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:56:30 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:30] "GET /car/13 HTTP/1.1" 200 -
+05:56:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:30 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:30 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:56:30 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:30] "GET /?page=3 HTTP/1.1" 200 -
+05:56:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:30 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:30 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:56:30 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:30] "GET /car/14 HTTP/1.1" 200 -
+05:56:30 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:30 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:30 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:56:30 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:30] "[35m[1mGET /?page=3 HTTP/1.1[0m" 500 -
+05:56:30 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:56:30 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:56:32 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:32] "GET /?page=3 HTTP/1.1" 200 -
+05:56:32 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:32 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:32 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:56:32 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:32] "[35m[1mGET /car/15 HTTP/1.1[0m" 500 -
+05:56:32 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:56:32 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:56:34 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:34] "[32mGET /car/15 HTTP/1.1[0m" 302 -
+05:56:34 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:34] "GET /promo?next=http://127.0.0.1:5001/car/15 HTTP/1.1" 200 -
+05:56:34 | WARNING | [DISRUPTION   ] (redirect) Landed on promo page instead of target
+05:56:34 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:34] "GET /car/15 HTTP/1.1" 200 -
+05:56:34 | INFO    | [RECOVERY     ] Left promo page, now at http://127.0.0.1:5001/car/15
+05:56:34 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:35 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:35 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:56:35 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:35] "GET /?page=3 HTTP/1.1" 200 -
+05:56:35 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:38 | WARNING | Cookie banner still visible after accept; continuing
+05:56:38 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:56:38 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:56:38 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:38] "GET /?page=4 HTTP/1.1" 200 -
+05:56:38 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:38 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:38 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:56:38 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:56:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:40] "GET /car/16 HTTP/1.1" 200 -
+05:56:40 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:40 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:40 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:56:40 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:40] "GET /?page=4 HTTP/1.1" 200 -
+05:56:40 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:43 | WARNING | Cookie banner still visible after accept; continuing
+05:56:43 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:56:43 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:56:43 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:56:43 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:43] "GET /car/17 HTTP/1.1" 200 -
+05:56:43 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:43 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:44 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:56:46 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:46] "GET /?page=4 HTTP/1.1" 200 -
+05:56:46 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:46 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:46 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:56:48 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:48] "GET /car/18 HTTP/1.1" 200 -
+05:56:48 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:48 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:48 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:56:48 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:48] "GET /?page=4 HTTP/1.1" 200 -
+05:56:48 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:48 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:48 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:56:48 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:48] "GET /car/19 HTTP/1.1" 200 -
+05:56:48 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:51 | WARNING | Cookie banner still visible after accept; continuing
+05:56:51 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:56:51 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:56:51 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:56:51 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:51] "[35m[1mGET /?page=4 HTTP/1.1[0m" 500 -
+05:56:51 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: Server error: HTTP 500
+05:56:51 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:56:53 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:53] "GET /?page=4 HTTP/1.1" 200 -
+05:56:53 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:56 | WARNING | Cookie banner still visible after accept; continuing
+05:56:56 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:56:56 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:56:56 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:56:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:56] "[32mGET /car/20 HTTP/1.1[0m" 302 -
+05:56:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:56] "GET /captcha?next_url=http://127.0.0.1:5001/car/20 HTTP/1.1" 200 -
+05:56:56 | WARNING | [DISRUPTION   ] (captcha) Captcha gate detected
+05:56:56 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:56] "[32mPOST /captcha HTTP/1.1[0m" 302 -
+05:56:58 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:58] "GET /car/20?verified=1 HTTP/1.1" 200 -
+05:56:58 | INFO    | [RECOVERY     ] Captcha attempt 1: clicked the 'purple' box
+05:56:58 | INFO    | [RECOVERY     ] Captcha passed — back on http://127.0.0.1:5001/car/20?verified=1
+05:56:59 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:56:59 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:56:59 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:56:59 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:56:59] "GET /?page=4 HTTP/1.1" 200 -
+05:56:59 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:02 | WARNING | Cookie banner still visible after accept; continuing
+05:57:02 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:02 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:02 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:57:02 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=171 duration=223.8s
+05:57:02 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 223.8s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - blocked_clicks     x11
+   - captcha            x27
+   - cookie_banner      x88
+   - random_popup       x25
+   - redirect           x5
+   - server_500_error   x15
+ Retries       : navigation=15, extraction=0
+ Screenshots   : 0
+==============================================================
+05:57:03 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:57:03 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:03] "GET /?page=1 HTTP/1.1" 200 -
+05:57:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:57:04 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:04 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:04 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:57:04 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:57:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:04] "GET /car/1 HTTP/1.1" 200 -
+05:57:04 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:04 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:04 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:57:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:04] "GET /?page=1 HTTP/1.1" 200 -
+05:57:04 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:04 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:04 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:57:04 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:04] "GET /car/2 HTTP/1.1" 200 -
+05:57:05 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:05 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:05 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:57:05 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:05] "GET /?page=1 HTTP/1.1" 200 -
+05:57:05 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:05 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:05 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:57:05 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:05] "GET /car/3 HTTP/1.1" 200 -
+05:57:05 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:05 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:05 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:57:05 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:05] "GET /?page=1 HTTP/1.1" 200 -
+05:57:05 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:05 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:05 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:57:05 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:05] "GET /car/4 HTTP/1.1" 200 -
+05:57:05 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:05 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:06 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:57:06 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:06] "GET /?page=1 HTTP/1.1" 200 -
+05:57:06 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:06 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:06 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:57:06 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:06] "GET /car/5 HTTP/1.1" 200 -
+05:57:06 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:06 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:06 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:57:06 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:06] "GET /?page=1 HTTP/1.1" 200 -
+05:57:06 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:06 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:06 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:06] "GET /?page=2 HTTP/1.1" 200 -
+05:57:06 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:06 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:06 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:57:06 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:57:06 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:06] "GET /car/6 HTTP/1.1" 200 -
+05:57:06 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:07 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:07 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:57:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:07] "GET /?page=2 HTTP/1.1" 200 -
+05:57:07 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:07 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:07 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:57:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:07] "GET /car/7 HTTP/1.1" 200 -
+05:57:07 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:07 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:07 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:57:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:07] "GET /?page=2 HTTP/1.1" 200 -
+05:57:07 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:07 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:07 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:57:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:07] "GET /car/8 HTTP/1.1" 200 -
+05:57:07 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:07 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:07 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:57:07 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:07] "GET /?page=2 HTTP/1.1" 200 -
+05:57:08 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:08 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:08 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:57:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:08] "GET /car/9 HTTP/1.1" 200 -
+05:57:08 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:08 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:08 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:57:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:08] "GET /?page=2 HTTP/1.1" 200 -
+05:57:08 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:08 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:08 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:57:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:08] "GET /car/10 HTTP/1.1" 200 -
+05:57:08 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:08 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:08 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:57:08 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:08] "GET /?page=2 HTTP/1.1" 200 -
+05:57:08 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:08 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:09] "GET /?page=3 HTTP/1.1" 200 -
+05:57:09 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:09 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:09 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:57:09 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:57:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:09] "GET /car/11 HTTP/1.1" 200 -
+05:57:09 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:09 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:09 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:57:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:09] "GET /?page=3 HTTP/1.1" 200 -
+05:57:09 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:09 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:09 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:57:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:09] "GET /car/12 HTTP/1.1" 200 -
+05:57:09 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:09 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:09 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:57:09 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:09] "GET /?page=3 HTTP/1.1" 200 -
+05:57:09 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:10 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:10 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:57:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:10] "GET /car/13 HTTP/1.1" 200 -
+05:57:10 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:10 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:10 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:57:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:10] "GET /?page=3 HTTP/1.1" 200 -
+05:57:10 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:10 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:10 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:57:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:10] "GET /car/14 HTTP/1.1" 200 -
+05:57:10 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:10 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:10 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:57:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:10] "GET /?page=3 HTTP/1.1" 200 -
+05:57:10 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:10 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:10 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:57:10 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:10] "GET /car/15 HTTP/1.1" 200 -
+05:57:11 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:11 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:11 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:57:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:11] "GET /?page=3 HTTP/1.1" 200 -
+05:57:11 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:11 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:11] "GET /?page=4 HTTP/1.1" 200 -
+05:57:11 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:11 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:11 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:57:11 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:57:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:11] "GET /car/16 HTTP/1.1" 200 -
+05:57:11 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:11 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:11 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:57:11 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:11] "GET /?page=4 HTTP/1.1" 200 -
+05:57:11 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:11 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:12 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:57:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:12] "GET /car/17 HTTP/1.1" 200 -
+05:57:12 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:12 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:12 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:57:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:12] "GET /?page=4 HTTP/1.1" 200 -
+05:57:12 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:12 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:12 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:57:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:12] "GET /car/18 HTTP/1.1" 200 -
+05:57:12 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:12 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:12 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:57:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:12] "GET /?page=4 HTTP/1.1" 200 -
+05:57:12 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:12 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:12 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:57:12 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:12] "GET /car/19 HTTP/1.1" 200 -
+05:57:12 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:13 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:13 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:57:13 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:13] "GET /?page=4 HTTP/1.1" 200 -
+05:57:13 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:13 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:13 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:57:13 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:13] "GET /car/20 HTTP/1.1" 200 -
+05:57:13 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:13 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:13 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:57:13 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:13] "GET /?page=4 HTTP/1.1" 200 -
+05:57:13 | WARNING | [DISRUPTION   ] (random_popup) Newsletter popup is blocking the page
+05:57:13 | INFO    | [RECOVERY     ] Popup dismissed (attempt 1)
+05:57:13 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:57:13 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=215 duration=235.2s
+05:57:13 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 235.2s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - blocked_clicks     x11
+   - captcha            x27
+   - cookie_banner      x88
+   - random_popup       x69
+   - redirect           x5
+   - server_500_error   x15
+ Retries       : navigation=15, extraction=0
+ Screenshots   : 0
+==============================================================
+05:57:15 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5001
+05:57:15 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:15] "GET /?page=1 HTTP/1.1" 200 -
+05:57:15 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+05:57:15 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:16 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:16 | INFO    | [PAGE         ] Page 1: 5 cars listed
+05:57:16 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/1 (attempt 1)
+05:57:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:16] "GET /car/1 HTTP/1.1" 200 -
+05:57:16 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:16 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:16 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+05:57:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:16] "GET /?page=1 HTTP/1.1" 200 -
+05:57:16 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:16 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:16 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/2 (attempt 1)
+05:57:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:16] "GET /car/2 HTTP/1.1" 200 -
+05:57:16 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:16 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:16 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+05:57:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:16] "GET /?page=1 HTTP/1.1" 200 -
+05:57:16 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:16 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:16 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/3 (attempt 1)
+05:57:16 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:16] "GET /car/3 HTTP/1.1" 200 -
+05:57:17 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:17 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:17 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+05:57:17 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:17] "GET /?page=1 HTTP/1.1" 200 -
+05:57:17 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:17 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:17 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/4 (attempt 1)
+05:57:17 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:17] "GET /car/4 HTTP/1.1" 200 -
+05:57:17 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:17 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:17 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+05:57:17 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:17] "GET /?page=1 HTTP/1.1" 200 -
+05:57:17 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:17 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:17 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/5 (attempt 1)
+05:57:17 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:17] "GET /car/5 HTTP/1.1" 200 -
+05:57:17 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:17 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:18 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+05:57:18 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:18] "GET /?page=1 HTTP/1.1" 200 -
+05:57:18 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:18 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:18 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:18] "GET /?page=2 HTTP/1.1" 200 -
+05:57:18 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:18 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:18 | INFO    | [PAGE         ] Page 2: 5 cars listed
+05:57:18 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/6 (attempt 1)
+05:57:18 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:18] "GET /car/6 HTTP/1.1" 200 -
+05:57:18 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:18 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:18 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+05:57:18 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:18] "GET /?page=2 HTTP/1.1" 200 -
+05:57:18 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:18 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:18 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/7 (attempt 1)
+05:57:18 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:18] "GET /car/7 HTTP/1.1" 200 -
+05:57:18 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:18 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:18 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+05:57:18 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:18] "GET /?page=2 HTTP/1.1" 200 -
+05:57:19 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:19 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:19 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/8 (attempt 1)
+05:57:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:19] "GET /car/8 HTTP/1.1" 200 -
+05:57:19 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:19 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:19 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+05:57:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:19] "GET /?page=2 HTTP/1.1" 200 -
+05:57:19 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:19 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:19 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/9 (attempt 1)
+05:57:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:19] "GET /car/9 HTTP/1.1" 200 -
+05:57:19 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:19 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:19 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+05:57:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:19] "GET /?page=2 HTTP/1.1" 200 -
+05:57:19 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:19 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:19 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/10 (attempt 1)
+05:57:19 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:19] "GET /car/10 HTTP/1.1" 200 -
+05:57:20 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:20 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:20 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+05:57:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:20] "GET /?page=2 HTTP/1.1" 200 -
+05:57:20 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:20 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:20] "GET /?page=3 HTTP/1.1" 200 -
+05:57:20 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:20 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:20 | INFO    | [PAGE         ] Page 3: 5 cars listed
+05:57:20 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/11 (attempt 1)
+05:57:20 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:20] "GET /car/11 HTTP/1.1" 200 -
+05:57:20 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:20 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:21 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+05:57:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:21] "GET /?page=3 HTTP/1.1" 200 -
+05:57:21 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:21 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/12 (attempt 1)
+05:57:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:21] "GET /car/12 HTTP/1.1" 200 -
+05:57:21 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:21 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:21 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+05:57:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:21] "GET /?page=3 HTTP/1.1" 200 -
+05:57:21 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:21 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/13 (attempt 1)
+05:57:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:21] "GET /car/13 HTTP/1.1" 200 -
+05:57:21 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:21 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:21 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+05:57:21 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:21] "GET /?page=3 HTTP/1.1" 200 -
+05:57:22 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:22 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:22 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/14 (attempt 1)
+05:57:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:22] "GET /car/14 HTTP/1.1" 200 -
+05:57:22 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:22 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:22 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+05:57:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:22] "GET /?page=3 HTTP/1.1" 200 -
+05:57:22 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:22 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:22 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/15 (attempt 1)
+05:57:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:22] "GET /car/15 HTTP/1.1" 200 -
+05:57:22 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:22 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:22 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+05:57:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:22] "GET /?page=3 HTTP/1.1" 200 -
+05:57:22 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:22 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:22 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:22] "GET /?page=4 HTTP/1.1" 200 -
+05:57:23 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:23 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:23 | INFO    | [PAGE         ] Page 4: 5 cars listed
+05:57:23 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/16 (attempt 1)
+05:57:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:23] "GET /car/16 HTTP/1.1" 200 -
+05:57:23 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:23 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:23 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+05:57:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:23] "GET /?page=4 HTTP/1.1" 200 -
+05:57:23 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:23 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:23 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/17 (attempt 1)
+05:57:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:23] "GET /car/17 HTTP/1.1" 200 -
+05:57:23 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:23 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:23 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+05:57:23 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:23] "GET /?page=4 HTTP/1.1" 200 -
+05:57:23 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:23 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:24 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/18 (attempt 1)
+05:57:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:24] "GET /car/18 HTTP/1.1" 200 -
+05:57:24 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:24 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:24 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+05:57:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:24] "GET /?page=4 HTTP/1.1" 200 -
+05:57:24 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:24 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:24 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/19 (attempt 1)
+05:57:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:24] "GET /car/19 HTTP/1.1" 200 -
+05:57:24 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:24 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:24 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+05:57:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:24] "GET /?page=4 HTTP/1.1" 200 -
+05:57:24 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:24 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:24 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5001/car/20 (attempt 1)
+05:57:24 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:24] "GET /car/20 HTTP/1.1" 200 -
+05:57:24 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:24 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:25 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+05:57:25 | INFO    | 127.0.0.1 - - [10/Aug/2026 05:57:25] "GET /?page=4 HTTP/1.1" 200 -
+05:57:25 | WARNING | [DISRUPTION   ] (cookie_banner) Cookie consent banner overlaying the page
+05:57:25 | INFO    | [RECOVERY     ] Cookie banner accepted and gone
+05:57:25 | INFO    | [PAGE         ] No further pages — listing fully walked
+05:57:25 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=259 duration=246.7s
+05:57:25 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_055318  —  PASS
+==============================================================
+ Duration      : 246.7s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   :
+   - blocked_clicks     x11
+   - captcha            x27
+   - cookie_banner      x132
+   - random_popup       x69
+   - redirect           x5
+   - server_500_error   x15
+ Retries       : navigation=15, extraction=0
+ Screenshots   : 0
+==============================================================
+05:57:25 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: 500 Internal Server Error
+05:57:25 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:57:27 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: 500 Internal Server Error
+05:57:27 | WARNING | [RETRY        ] Navigation retry 2/5 in 4s
+05:57:31 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: 503 Service Unavailable
+05:57:31 | WARNING | [RETRY        ] Navigation retry 1/5 in 2s
+05:57:33 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: 503 Service Unavailable
+05:57:33 | WARNING | [RETRY        ] Navigation retry 2/5 in 4s
+05:57:37 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: 503 Service Unavailable
+05:57:37 | WARNING | [RETRY        ] Navigation retry 3/5 in 8s
+05:57:45 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: 503 Service Unavailable
+05:57:45 | WARNING | [RETRY        ] Navigation retry 4/5 in 16s
+05:58:01 | WARNING | [DISRUPTION   ] (server_500_error) Server/connection error: 503 Service Unavailable

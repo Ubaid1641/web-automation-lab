@@ -1,0 +1,18 @@
+{
+  "run_id": "20260810_061515",
+  "started": "2026-08-10T06:15:15",
+  "finished": "2026-08-10T06:15:24",
+  "duration_s": 9.1,
+  "status": "PASS",
+  "pages_visited": 4,
+  "items_expected": 20,
+  "items_extracted": 20,
+  "missing_items": [],
+  "disruptions": {},
+  "disruptions_total": 0,
+  "retries": {
+    "navigation": 0,
+    "extraction": 0
+  },
+  "screenshots": []
+}

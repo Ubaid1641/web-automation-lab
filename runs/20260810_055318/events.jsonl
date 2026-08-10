@@ -1,0 +1,1113 @@
+{"ts": "2026-08-10T05:53:18", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:53:18", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:53:18", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:53:19", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/1"}
+{"ts": "2026-08-10T05:53:19", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:19", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:53:19", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:53:19", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:19", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:53:19", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/2"}
+{"ts": "2026-08-10T05:53:19", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:19", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:53:19", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:53:20", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:53:20", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:53:20", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/4"}
+{"ts": "2026-08-10T05:53:20", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:20", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:53:20", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:53:20", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/5"}
+{"ts": "2026-08-10T05:53:20", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:20", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:53:20", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:53:20", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:21", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:53:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:53:21", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/6"}
+{"ts": "2026-08-10T05:53:21", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:21", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:53:21", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:53:21", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:53:21", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:53:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:53:21", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/8"}
+{"ts": "2026-08-10T05:53:21", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:22", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:53:22", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:53:22", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:53:22", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:53:22", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:22", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:53:22", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:53:22", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:53:22", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:53:23", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/11"}
+{"ts": "2026-08-10T05:53:23", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:23", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:53:23", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:53:23", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:53:23", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:53:23", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:23", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:53:23", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/13"}
+{"ts": "2026-08-10T05:53:23", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:23", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:53:23", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:53:24", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:53:24", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:53:24", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:53:24", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:53:24", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:53:24", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:53:24", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:53:25", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:53:25", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:53:25", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:53:25", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:53:25", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:53:25", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:53:25", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:25", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:53:25", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/20"}
+{"ts": "2026-08-10T05:53:25", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:25", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:53:26", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:53:26", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:53:26", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:53:26", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=16 duration=7.7s"}
+{"ts": "2026-08-10T05:53:28", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:53:28", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:53:28", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:28", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:53:28", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:53:28", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/1"}
+{"ts": "2026-08-10T05:53:28", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:29", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:53:29", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:53:29", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:29", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:53:29", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/2"}
+{"ts": "2026-08-10T05:53:29", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:29", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:53:29", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:53:29", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:29", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:53:29", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/3"}
+{"ts": "2026-08-10T05:53:29", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:29", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:53:29", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:53:29", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:30", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:53:30", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/4"}
+{"ts": "2026-08-10T05:53:30", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:30", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:53:30", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:53:30", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:30", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:53:30", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/5"}
+{"ts": "2026-08-10T05:53:30", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:30", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:53:30", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:53:30", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:30", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:53:31", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:31", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:53:31", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:53:31", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/6"}
+{"ts": "2026-08-10T05:53:31", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:31", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:53:31", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:53:31", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:31", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:53:31", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/7"}
+{"ts": "2026-08-10T05:53:31", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:31", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:53:31", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:53:31", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:31", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:53:31", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/8"}
+{"ts": "2026-08-10T05:53:31", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:32", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:53:32", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:53:32", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:32", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:53:32", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/9"}
+{"ts": "2026-08-10T05:53:32", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:32", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:53:32", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:53:32", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:32", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:53:32", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/10"}
+{"ts": "2026-08-10T05:53:32", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:32", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:53:33", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:53:33", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:33", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:53:33", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:33", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:53:33", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:53:33", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/11"}
+{"ts": "2026-08-10T05:53:33", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:33", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:53:33", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:53:33", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:33", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:53:33", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/12"}
+{"ts": "2026-08-10T05:53:33", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:34", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:53:34", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:53:34", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:34", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:53:34", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/13"}
+{"ts": "2026-08-10T05:53:34", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:34", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:53:34", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:53:34", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:34", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:53:34", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/14"}
+{"ts": "2026-08-10T05:53:34", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:34", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:53:34", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:53:34", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:34", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:53:35", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/15"}
+{"ts": "2026-08-10T05:53:35", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:35", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:53:35", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:53:35", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:35", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:53:35", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:35", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:53:35", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:53:35", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/16"}
+{"ts": "2026-08-10T05:53:35", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:35", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:53:35", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:53:35", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:36", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:53:36", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/17"}
+{"ts": "2026-08-10T05:53:36", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:36", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:53:36", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:53:36", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:36", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:53:36", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/18"}
+{"ts": "2026-08-10T05:53:36", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:36", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:53:36", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:53:36", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:36", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:53:36", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/19"}
+{"ts": "2026-08-10T05:53:36", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:37", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:53:37", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:53:37", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:37", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:53:37", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/20"}
+{"ts": "2026-08-10T05:53:37", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:37", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:53:37", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:53:37", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:53:37", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:53:37", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=60 duration=19.2s"}
+{"ts": "2026-08-10T05:53:39", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:53:39", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:53:40", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:53:40", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/1"}
+{"ts": "2026-08-10T05:53:40", "event": "RECOVERY", "message": "Captcha attempt 1: 7 sub 2 = 5"}
+{"ts": "2026-08-10T05:53:40", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/1?verified=1"}
+{"ts": "2026-08-10T05:53:40", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:53:40", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:53:40", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/2"}
+{"ts": "2026-08-10T05:53:40", "event": "RECOVERY", "message": "Captcha attempt 1: 3 mul 6 = 18"}
+{"ts": "2026-08-10T05:53:40", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/2?verified=1"}
+{"ts": "2026-08-10T05:53:41", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:53:41", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:53:41", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:53:41", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:53:41", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:53:41", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:53:41", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:53:42", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:53:42", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:53:42", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:53:42", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:53:42", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/7"}
+{"ts": "2026-08-10T05:53:42", "event": "RECOVERY", "message": "Captcha attempt 1: 9 sub 4 = 5"}
+{"ts": "2026-08-10T05:53:42", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/7?verified=1"}
+{"ts": "2026-08-10T05:53:42", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:53:42", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:53:43", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/8"}
+{"ts": "2026-08-10T05:53:43", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'green' box"}
+{"ts": "2026-08-10T05:53:43", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/8?verified=1"}
+{"ts": "2026-08-10T05:53:43", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:53:43", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:53:43", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:53:43", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:53:43", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:53:43", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:53:43", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:53:44", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:53:44", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:53:44", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/12"}
+{"ts": "2026-08-10T05:53:44", "event": "RECOVERY", "message": "Captcha attempt 1: 4 mul 8 = 32"}
+{"ts": "2026-08-10T05:53:44", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/12?verified=1"}
+{"ts": "2026-08-10T05:53:44", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:53:44", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:53:44", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:53:44", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:53:45", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:53:45", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:53:45", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:53:45", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:53:45", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:53:45", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/16"}
+{"ts": "2026-08-10T05:53:45", "event": "RECOVERY", "message": "Captcha attempt 1: 9 sub 9 = 0"}
+{"ts": "2026-08-10T05:53:45", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/16?verified=1"}
+{"ts": "2026-08-10T05:53:45", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:53:46", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:53:46", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/17"}
+{"ts": "2026-08-10T05:53:46", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'purple' box"}
+{"ts": "2026-08-10T05:53:46", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/17?verified=1"}
+{"ts": "2026-08-10T05:53:46", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:53:46", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:53:46", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/18"}
+{"ts": "2026-08-10T05:53:46", "event": "RECOVERY", "message": "Captcha attempt 1: 2 add 3 = 5"}
+{"ts": "2026-08-10T05:53:46", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/18?verified=1"}
+{"ts": "2026-08-10T05:53:46", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:53:47", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:53:47", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:53:47", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:53:47", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:53:47", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:53:47", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=68 duration=29.1s"}
+{"ts": "2026-08-10T05:53:49", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:53:49", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:53:49", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:53:49", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:53:49", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:53:52", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:53:52", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:53:52", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:53:52", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:53:52", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:53:52", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:53:52", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:53:54", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:53:54", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:53:54", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:53:54", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:53:55", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:53:55", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:53:57", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:53:57", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:53:57", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:53:57", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:53:57", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:53:57", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:53:57", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:53:57", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:53:57", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:53:59", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:53:59", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:54:00", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:54:00", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:54:00", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:54:00", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:54:02", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:54:02", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:54:02", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:54:02", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:54:02", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:54:02", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:54:02", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:54:05", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:54:05", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:54:05", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:54:07", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:54:07", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:54:07", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:54:07", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:54:07", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:54:07", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:54:09", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:54:09", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:54:09", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:54:11", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:54:11", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:54:11", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:54:11", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:54:14", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:54:14", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:54:14", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:54:14", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:54:16", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:54:16", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:54:16", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:54:16", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:54:16", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:54:16", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:54:17", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:54:17", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:54:17", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=79 duration=58.7s"}
+{"ts": "2026-08-10T05:54:19", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:54:21", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:54:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:54:21", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:54:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:54:21", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:54:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:54:22", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:54:24", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:54:26", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:54:26", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:54:26", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:54:30", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:54:30", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:54:32", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:54:32", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:54:35", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:54:35", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:54:35", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:54:37", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:54:39", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:54:39", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:54:41", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:54:43", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:54:43", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:54:44", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:54:44", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:54:44", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:54:44", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:54:46", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:54:48", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:54:48", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:54:48", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:54:48", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:54:49", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:54:49", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:54:49", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:54:51", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:54:51", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:54:51", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:54:51", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:54:53", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:54:55", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:54:55", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:54:56", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:54:56", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:54:56", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=79 duration=97.7s"}
+{"ts": "2026-08-10T05:54:57", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:54:58", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:54:58", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:54:58", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:54:58", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:54:58", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:54:59", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:54:59", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:54:59", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:54:59", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:54:59", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:54:59", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:55:00", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:55:00", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:55:00", "event": "DISRUPTION", "message": "(redirect) Landed on promo page instead of target", "url": "http://127.0.0.1:5001/promo?next=http://127.0.0.1:5001/car/6"}
+{"ts": "2026-08-10T05:55:00", "event": "RECOVERY", "message": "Left promo page, now at http://127.0.0.1:5001/car/6"}
+{"ts": "2026-08-10T05:55:00", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:55:00", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:55:00", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:55:00", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:55:01", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:55:01", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:55:01", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:55:01", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:55:01", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:55:01", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:55:01", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:55:01", "event": "DISRUPTION", "message": "(redirect) Landed on promo page instead of target", "url": "http://127.0.0.1:5001/promo?next=http://127.0.0.1:5001/car/11"}
+{"ts": "2026-08-10T05:55:01", "event": "RECOVERY", "message": "Left promo page, now at http://127.0.0.1:5001/car/11"}
+{"ts": "2026-08-10T05:55:02", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:55:02", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:55:02", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:55:02", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:55:02", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:55:02", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:55:02", "event": "DISRUPTION", "message": "(redirect) Landed on promo page instead of target", "url": "http://127.0.0.1:5001/promo?next=http://127.0.0.1:5001/car/14"}
+{"ts": "2026-08-10T05:55:03", "event": "RECOVERY", "message": "Left promo page, now at http://127.0.0.1:5001/car/14"}
+{"ts": "2026-08-10T05:55:03", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:55:03", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:55:03", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:55:03", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:55:03", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:55:03", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:55:03", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:55:04", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:55:04", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:55:04", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:55:04", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:55:04", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:55:04", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:55:04", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:55:05", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:55:05", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=82 duration=106.6s"}
+{"ts": "2026-08-10T05:55:06", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:55:07", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:55:07", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:55:07", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:55:07", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:55:07", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:55:07", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:55:08", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:55:08", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:55:08", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:55:08", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:55:08", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:55:08", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:55:08", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:55:09", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:55:09", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:55:09", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:55:09", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:55:09", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:55:09", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:55:09", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:55:09", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:55:10", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:55:10", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:55:10", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:55:10", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:55:10", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:55:10", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:55:10", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:55:10", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:55:11", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:55:11", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:55:11", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:55:11", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:55:11", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:55:11", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:55:11", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:55:11", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:55:12", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:55:12", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:55:12", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:55:12", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:55:12", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:55:12", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:55:12", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:55:12", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:55:12", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=82 duration=114.5s"}
+{"ts": "2026-08-10T05:55:14", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:55:15", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:55:18", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:55:18", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:55:18", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:55:18", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:55:18", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:55:21", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:55:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:55:21", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:55:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:55:21", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:55:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:55:22", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:55:22", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:55:22", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:55:22", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:55:25", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:55:25", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:55:25", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:55:25", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:55:25", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:55:25", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:55:26", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:55:26", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:55:26", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:55:29", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:55:29", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:55:29", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:55:29", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:55:29", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:55:29", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:55:32", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:55:32", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:55:35", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:55:35", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:55:35", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:55:36", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:55:36", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:55:36", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:55:36", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:55:36", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:55:36", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:55:39", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:55:39", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:55:39", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:55:39", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:55:39", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:55:40", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:55:40", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:55:40", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:55:40", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:55:40", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:55:40", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:55:40", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:55:40", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:55:43", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:55:43", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:55:43", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:55:43", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:55:47", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:55:47", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:55:47", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:55:47", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:55:47", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=91 duration=148.8s"}
+{"ts": "2026-08-10T05:55:48", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:55:49", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:55:49", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:55:49", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:55:49", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:55:49", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:55:50", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:55:50", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/3"}
+{"ts": "2026-08-10T05:55:50", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'purple' box"}
+{"ts": "2026-08-10T05:55:50", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/3?verified=1"}
+{"ts": "2026-08-10T05:55:50", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:55:50", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:55:50", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:55:50", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:55:50", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/5"}
+{"ts": "2026-08-10T05:55:50", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'blue' box"}
+{"ts": "2026-08-10T05:55:51", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/5?verified=1"}
+{"ts": "2026-08-10T05:55:51", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:55:51", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:55:51", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:55:51", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:55:51", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:55:51", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/7"}
+{"ts": "2026-08-10T05:55:51", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'purple' box"}
+{"ts": "2026-08-10T05:55:51", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/7?verified=1"}
+{"ts": "2026-08-10T05:55:52", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:55:52", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:55:52", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/8"}
+{"ts": "2026-08-10T05:55:52", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'red' box"}
+{"ts": "2026-08-10T05:55:52", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/8?verified=1"}
+{"ts": "2026-08-10T05:55:52", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:55:52", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:55:52", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/9"}
+{"ts": "2026-08-10T05:55:52", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'purple' box"}
+{"ts": "2026-08-10T05:55:52", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/9?verified=1"}
+{"ts": "2026-08-10T05:55:52", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:55:53", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:55:53", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/10"}
+{"ts": "2026-08-10T05:55:53", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'yellow' box"}
+{"ts": "2026-08-10T05:55:53", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/10?verified=1"}
+{"ts": "2026-08-10T05:55:53", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:55:53", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:55:53", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:55:53", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:55:53", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:55:54", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/12"}
+{"ts": "2026-08-10T05:55:54", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'green' box"}
+{"ts": "2026-08-10T05:55:54", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/12?verified=1"}
+{"ts": "2026-08-10T05:55:54", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:55:54", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:55:54", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/13"}
+{"ts": "2026-08-10T05:55:54", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'red' box"}
+{"ts": "2026-08-10T05:55:54", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/13?verified=1"}
+{"ts": "2026-08-10T05:55:54", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:55:54", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:55:54", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:55:55", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:55:55", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/15"}
+{"ts": "2026-08-10T05:55:55", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'blue' box"}
+{"ts": "2026-08-10T05:55:55", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/15?verified=1"}
+{"ts": "2026-08-10T05:55:55", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:55:55", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:55:55", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:55:55", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/16"}
+{"ts": "2026-08-10T05:55:55", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'yellow' box"}
+{"ts": "2026-08-10T05:55:55", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/16?verified=1"}
+{"ts": "2026-08-10T05:55:56", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:55:56", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:55:56", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:55:56", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:55:56", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/18"}
+{"ts": "2026-08-10T05:55:56", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'green' box"}
+{"ts": "2026-08-10T05:55:56", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/18?verified=1"}
+{"ts": "2026-08-10T05:55:56", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:55:56", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:55:57", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:55:57", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:55:57", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/20"}
+{"ts": "2026-08-10T05:55:57", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'purple' box"}
+{"ts": "2026-08-10T05:55:57", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/20?verified=1"}
+{"ts": "2026-08-10T05:55:57", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:55:57", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:55:57", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=103 duration=159.2s"}
+{"ts": "2026-08-10T05:55:59", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:55:59", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:55:59", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:00", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:56:00", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:56:00", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/1"}
+{"ts": "2026-08-10T05:56:00", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:00", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:56:00", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:56:00", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:00", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:56:00", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/2"}
+{"ts": "2026-08-10T05:56:00", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:00", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:56:00", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:56:00", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:56:02", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:56:02", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:02", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:56:03", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/3"}
+{"ts": "2026-08-10T05:56:03", "event": "RECOVERY", "message": "Captcha attempt 1: 4 add 8 = 12"}
+{"ts": "2026-08-10T05:56:03", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/3?verified=1"}
+{"ts": "2026-08-10T05:56:03", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/3?verified=1"}
+{"ts": "2026-08-10T05:56:03", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:03", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:56:03", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:56:03", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:03", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:56:03", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/4"}
+{"ts": "2026-08-10T05:56:03", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:03", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:56:05", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:56:05", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:05", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:56:05", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/5"}
+{"ts": "2026-08-10T05:56:06", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'orange' box"}
+{"ts": "2026-08-10T05:56:06", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/5?verified=1"}
+{"ts": "2026-08-10T05:56:06", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/5?verified=1"}
+{"ts": "2026-08-10T05:56:06", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:06", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:56:06", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:56:06", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:06", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:56:09", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:56:09", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:56:09", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:56:09", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:56:11", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/6"}
+{"ts": "2026-08-10T05:56:11", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:11", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:56:11", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:56:11", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:11", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:56:11", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/7"}
+{"ts": "2026-08-10T05:56:12", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:12", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:56:12", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:56:12", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:12", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:56:12", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/8"}
+{"ts": "2026-08-10T05:56:12", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:12", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:56:12", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:56:15", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:56:15", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:56:15", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:56:15", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/9"}
+{"ts": "2026-08-10T05:56:15", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'blue' box"}
+{"ts": "2026-08-10T05:56:15", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/9?verified=1"}
+{"ts": "2026-08-10T05:56:15", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/9?verified=1"}
+{"ts": "2026-08-10T05:56:15", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:15", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:56:15", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:56:15", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:15", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:56:16", "event": "DISRUPTION", "message": "(redirect) Landed on promo page instead of target", "url": "http://127.0.0.1:5001/promo?next=http://127.0.0.1:5001/car/10"}
+{"ts": "2026-08-10T05:56:16", "event": "RECOVERY", "message": "Left promo page, now at http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/10"}
+{"ts": "2026-08-10T05:56:16", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/10"}
+{"ts": "2026-08-10T05:56:16", "event": "RECOVERY", "message": "Captcha attempt 1: 6 add 4 = 10"}
+{"ts": "2026-08-10T05:56:16", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/10?verified=1"}
+{"ts": "2026-08-10T05:56:16", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/10?verified=1"}
+{"ts": "2026-08-10T05:56:16", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:16", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:56:16", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:56:19", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:56:19", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:56:19", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:56:19", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:19", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:56:19", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:56:19", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/11"}
+{"ts": "2026-08-10T05:56:20", "event": "RECOVERY", "message": "Captcha attempt 1: 3 add 5 = 8"}
+{"ts": "2026-08-10T05:56:20", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/11?verified=1"}
+{"ts": "2026-08-10T05:56:20", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/11?verified=1"}
+{"ts": "2026-08-10T05:56:23", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/11?verified=1"}
+{"ts": "2026-08-10T05:56:23", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:56:23", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:56:23", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:56:23", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:23", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:56:26", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:56:26", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:56:26", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/12"}
+{"ts": "2026-08-10T05:56:26", "event": "RECOVERY", "message": "Captcha attempt 1: 2 mul 1 = 2"}
+{"ts": "2026-08-10T05:56:26", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/12?verified=1"}
+{"ts": "2026-08-10T05:56:26", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/12?verified=1"}
+{"ts": "2026-08-10T05:56:26", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:26", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:56:26", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:56:26", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:26", "event": "DISRUPTION", "message": "(blocked_clicks) Sticky ad overlaying clickable elements", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:56:29", "event": "RECOVERY", "message": "Sticky ad removed via JavaScript fallback"}
+{"ts": "2026-08-10T05:56:30", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:56:30", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/13"}
+{"ts": "2026-08-10T05:56:30", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:30", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:56:30", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:56:30", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:30", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:56:30", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/14"}
+{"ts": "2026-08-10T05:56:30", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:30", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:56:30", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:56:30", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:56:32", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:56:32", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:32", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:56:32", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:56:32", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:56:34", "event": "DISRUPTION", "message": "(redirect) Landed on promo page instead of target", "url": "http://127.0.0.1:5001/promo?next=http://127.0.0.1:5001/car/15"}
+{"ts": "2026-08-10T05:56:34", "event": "RECOVERY", "message": "Left promo page, now at http://127.0.0.1:5001/car/15"}
+{"ts": "2026-08-10T05:56:34", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/15"}
+{"ts": "2026-08-10T05:56:35", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:35", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:56:35", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:56:38", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:56:38", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:56:38", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:56:38", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:38", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:56:38", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:56:40", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/16"}
+{"ts": "2026-08-10T05:56:40", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:40", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:56:40", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:56:43", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:56:43", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:56:43", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:56:43", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/17"}
+{"ts": "2026-08-10T05:56:43", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:44", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:56:46", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:56:46", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:46", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:56:48", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/18"}
+{"ts": "2026-08-10T05:56:48", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:48", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:56:48", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:56:48", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:48", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:56:48", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/19"}
+{"ts": "2026-08-10T05:56:51", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/19"}
+{"ts": "2026-08-10T05:56:51", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:56:51", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:56:51", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: Server error: HTTP 500"}
+{"ts": "2026-08-10T05:56:51", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:56:53", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:56:56", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:56:56", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:56:56", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:56:56", "event": "DISRUPTION", "message": "(captcha) Captcha gate detected", "url": "http://127.0.0.1:5001/captcha?next_url=http://127.0.0.1:5001/car/20"}
+{"ts": "2026-08-10T05:56:58", "event": "RECOVERY", "message": "Captcha attempt 1: clicked the 'purple' box"}
+{"ts": "2026-08-10T05:56:58", "event": "RECOVERY", "message": "Captcha passed \u2014 back on http://127.0.0.1:5001/car/20?verified=1"}
+{"ts": "2026-08-10T05:56:59", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/20?verified=1"}
+{"ts": "2026-08-10T05:56:59", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:56:59", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:56:59", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:02", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:02", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:02", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:57:02", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=171 duration=223.8s"}
+{"ts": "2026-08-10T05:57:03", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:57:04", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:04", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:04", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:57:04", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:57:04", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/1"}
+{"ts": "2026-08-10T05:57:04", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:04", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:57:04", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:04", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:04", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:57:05", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/2"}
+{"ts": "2026-08-10T05:57:05", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:05", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:57:05", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:05", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:05", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:57:05", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/3"}
+{"ts": "2026-08-10T05:57:05", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:05", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:57:05", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:05", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:05", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:57:05", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/4"}
+{"ts": "2026-08-10T05:57:05", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:06", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:57:06", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:06", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:06", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:57:06", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/5"}
+{"ts": "2026-08-10T05:57:06", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:06", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:57:06", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:06", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:06", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:06", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:06", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:57:06", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:57:06", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/6"}
+{"ts": "2026-08-10T05:57:07", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:07", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:57:07", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:07", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:07", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:57:07", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/7"}
+{"ts": "2026-08-10T05:57:07", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:07", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:57:07", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:07", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:07", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:57:07", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/8"}
+{"ts": "2026-08-10T05:57:07", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:07", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:57:08", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:08", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:08", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:57:08", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/9"}
+{"ts": "2026-08-10T05:57:08", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:08", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:57:08", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:08", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:08", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:57:08", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/10"}
+{"ts": "2026-08-10T05:57:08", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:08", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:57:08", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:08", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:09", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:09", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:09", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:57:09", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:57:09", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/11"}
+{"ts": "2026-08-10T05:57:09", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:09", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:57:09", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:09", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:09", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:57:09", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/12"}
+{"ts": "2026-08-10T05:57:09", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:09", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:57:09", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:10", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:10", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:57:10", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/13"}
+{"ts": "2026-08-10T05:57:10", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:10", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:57:10", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:10", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:10", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:57:10", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/14"}
+{"ts": "2026-08-10T05:57:10", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:10", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:57:10", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:10", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:10", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:57:11", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/15"}
+{"ts": "2026-08-10T05:57:11", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:11", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:57:11", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:11", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:11", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:11", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:11", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:57:11", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:57:11", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/16"}
+{"ts": "2026-08-10T05:57:11", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:11", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:57:11", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:11", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:12", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:57:12", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/17"}
+{"ts": "2026-08-10T05:57:12", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:12", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:57:12", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:12", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:12", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:57:12", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/18"}
+{"ts": "2026-08-10T05:57:12", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:12", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:57:12", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:12", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:12", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:57:12", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/19"}
+{"ts": "2026-08-10T05:57:13", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:13", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:57:13", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:13", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:13", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:57:13", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/car/20"}
+{"ts": "2026-08-10T05:57:13", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:13", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:57:13", "event": "DISRUPTION", "message": "(random_popup) Newsletter popup is blocking the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:13", "event": "RECOVERY", "message": "Popup dismissed (attempt 1)"}
+{"ts": "2026-08-10T05:57:13", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:57:13", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=215 duration=235.2s"}
+{"ts": "2026-08-10T05:57:15", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5001"}
+{"ts": "2026-08-10T05:57:15", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:16", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:16", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T05:57:16", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/1 (attempt 1)"}
+{"ts": "2026-08-10T05:57:16", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/1"}
+{"ts": "2026-08-10T05:57:16", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:16", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T05:57:16", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:16", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:16", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/2 (attempt 1)"}
+{"ts": "2026-08-10T05:57:16", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/2"}
+{"ts": "2026-08-10T05:57:16", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:16", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T05:57:16", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:16", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:16", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/3 (attempt 1)"}
+{"ts": "2026-08-10T05:57:17", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/3"}
+{"ts": "2026-08-10T05:57:17", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:17", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T05:57:17", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:17", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:17", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/4 (attempt 1)"}
+{"ts": "2026-08-10T05:57:17", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/4"}
+{"ts": "2026-08-10T05:57:17", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:17", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T05:57:17", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:17", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:17", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/5 (attempt 1)"}
+{"ts": "2026-08-10T05:57:17", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/5"}
+{"ts": "2026-08-10T05:57:17", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:18", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T05:57:18", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=1"}
+{"ts": "2026-08-10T05:57:18", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:18", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:18", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:18", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T05:57:18", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/6 (attempt 1)"}
+{"ts": "2026-08-10T05:57:18", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/6"}
+{"ts": "2026-08-10T05:57:18", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:18", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T05:57:18", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:18", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:18", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/7 (attempt 1)"}
+{"ts": "2026-08-10T05:57:18", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/7"}
+{"ts": "2026-08-10T05:57:18", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:18", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T05:57:19", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:19", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:19", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/8 (attempt 1)"}
+{"ts": "2026-08-10T05:57:19", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/8"}
+{"ts": "2026-08-10T05:57:19", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:19", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T05:57:19", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:19", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:19", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/9 (attempt 1)"}
+{"ts": "2026-08-10T05:57:19", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/9"}
+{"ts": "2026-08-10T05:57:19", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:19", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T05:57:19", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:19", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:19", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/10 (attempt 1)"}
+{"ts": "2026-08-10T05:57:20", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/10"}
+{"ts": "2026-08-10T05:57:20", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:20", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T05:57:20", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=2"}
+{"ts": "2026-08-10T05:57:20", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:20", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:20", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:20", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T05:57:20", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/11 (attempt 1)"}
+{"ts": "2026-08-10T05:57:20", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/11"}
+{"ts": "2026-08-10T05:57:20", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:21", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T05:57:21", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:21", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/12 (attempt 1)"}
+{"ts": "2026-08-10T05:57:21", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/12"}
+{"ts": "2026-08-10T05:57:21", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:21", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T05:57:21", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:21", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/13 (attempt 1)"}
+{"ts": "2026-08-10T05:57:21", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/13"}
+{"ts": "2026-08-10T05:57:21", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:21", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T05:57:22", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:22", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:22", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/14 (attempt 1)"}
+{"ts": "2026-08-10T05:57:22", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/14"}
+{"ts": "2026-08-10T05:57:22", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:22", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T05:57:22", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:22", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:22", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/15 (attempt 1)"}
+{"ts": "2026-08-10T05:57:22", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/15"}
+{"ts": "2026-08-10T05:57:22", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:22", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T05:57:22", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=3"}
+{"ts": "2026-08-10T05:57:22", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:23", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:23", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:23", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T05:57:23", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/16 (attempt 1)"}
+{"ts": "2026-08-10T05:57:23", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/16"}
+{"ts": "2026-08-10T05:57:23", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:23", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T05:57:23", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:23", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:23", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/17 (attempt 1)"}
+{"ts": "2026-08-10T05:57:23", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/17"}
+{"ts": "2026-08-10T05:57:23", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:23", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T05:57:23", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:23", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:24", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/18 (attempt 1)"}
+{"ts": "2026-08-10T05:57:24", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/18"}
+{"ts": "2026-08-10T05:57:24", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:24", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T05:57:24", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:24", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:24", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/19 (attempt 1)"}
+{"ts": "2026-08-10T05:57:24", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/19"}
+{"ts": "2026-08-10T05:57:24", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:24", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T05:57:24", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:24", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:24", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5001/car/20 (attempt 1)"}
+{"ts": "2026-08-10T05:57:24", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/car/20"}
+{"ts": "2026-08-10T05:57:24", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:25", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T05:57:25", "event": "DISRUPTION", "message": "(cookie_banner) Cookie consent banner overlaying the page", "url": "http://127.0.0.1:5001/?page=4"}
+{"ts": "2026-08-10T05:57:25", "event": "RECOVERY", "message": "Cookie banner accepted and gone"}
+{"ts": "2026-08-10T05:57:25", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T05:57:25", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=259 duration=246.7s"}
+{"ts": "2026-08-10T05:57:25", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: 500 Internal Server Error"}
+{"ts": "2026-08-10T05:57:25", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:57:27", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: 500 Internal Server Error"}
+{"ts": "2026-08-10T05:57:27", "event": "RETRY", "message": "Navigation retry 2/5 in 4s"}
+{"ts": "2026-08-10T05:57:31", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: 503 Service Unavailable"}
+{"ts": "2026-08-10T05:57:31", "event": "RETRY", "message": "Navigation retry 1/5 in 2s"}
+{"ts": "2026-08-10T05:57:33", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: 503 Service Unavailable"}
+{"ts": "2026-08-10T05:57:33", "event": "RETRY", "message": "Navigation retry 2/5 in 4s"}
+{"ts": "2026-08-10T05:57:37", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: 503 Service Unavailable"}
+{"ts": "2026-08-10T05:57:37", "event": "RETRY", "message": "Navigation retry 3/5 in 8s"}
+{"ts": "2026-08-10T05:57:45", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: 503 Service Unavailable"}
+{"ts": "2026-08-10T05:57:45", "event": "RETRY", "message": "Navigation retry 4/5 in 16s"}
+{"ts": "2026-08-10T05:58:01", "event": "DISRUPTION", "message": "(server_500_error) Server/connection error: 503 Service Unavailable"}

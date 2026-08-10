@@ -1,3 +1,7 @@
+==============================
+ PYTHON CODE FILES
+==============================
+
 sandbox_site/app.py
 --------------------------------------
 import json
@@ -8,7 +12,6 @@ from flask import Flask, render_template, request, redirect, url_for
 
 app = Flask(__name__)
 
-# FIX: Resolve paths relative to this file's location
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 with open(os.path.join(BASE_DIR, 'data', 'items.json'), 'r') as f:
@@ -21,18 +24,15 @@ random.seed(chaos_config['random_seed'])
 CARS_PER_PAGE = 5
 
 def check_chaos():
-    """Check chaos config and return relevant flags."""
     show_cookie_banner = chaos_config['cookie_banner']['enabled']
     show_popup = False
     if chaos_config['random_popup']['enabled']:
         show_popup = random.random() < chaos_config['random_popup']['probability']
     
-    # SCENARIO 8: Blocked clicks flag
     show_blocked_clicks = False
     if chaos_config['blocked_clicks']['enabled']:
         show_blocked_clicks = random.random() < chaos_config['blocked_clicks']['probability']
     
-    # SCENARIO 4: Server 500 error
     if chaos_config['server_500_error']['enabled']:
         if random.random() < chaos_config['server_500_error']['probability']:
             return '500_error'
@@ -49,7 +49,6 @@ def index():
     if chaos_result == '500_error':
         return "Internal Server Error", 500
     
-    # SCENARIO 5: Slow response
     if chaos_config['slow_response']['enabled']:
         if random.random() < chaos_config['slow_response']['probability']:
             time.sleep(chaos_config['slow_response']['delay_seconds'])
@@ -72,12 +71,10 @@ def index():
 
 @app.route('/car/<int:id>')
 def car_detail(id):
-    # SCENARIO 3: Captcha gate
     if chaos_config['captcha']['enabled']:
         if random.random() < chaos_config['captcha']['probability']:
             return redirect(url_for('captcha_gate', next_url=request.url))
 
-    # SCENARIO 6: Redirect to promo page
     if chaos_config['redirect']['enabled']:
         if random.random() < chaos_config['redirect']['probability']:
             return redirect(url_for('promo_page', next=request.url))
@@ -86,7 +83,6 @@ def car_detail(id):
     if chaos_result == '500_error':
         return "Internal Server Error", 500
     
-    # SCENARIO 5: Slow response
     if chaos_config['slow_response']['enabled']:
         if random.random() < chaos_config['slow_response']['probability']:
             time.sleep(chaos_config['slow_response']['delay_seconds'])
@@ -95,20 +91,17 @@ def car_detail(id):
     if car is None:
         return "Car not found", 404
     
-    # SCENARIO 7: DOM drift - serve alternate layout
     if chaos_config['dom_changes']['enabled']:
         if random.random() < chaos_config['dom_changes']['probability']:
             return render_template('detail_alt.html', car=car, **chaos_result)
             
     return render_template('detail.html', car=car, **chaos_result)
 
-# SCENARIO 6: Promo page route
 @app.route('/promo')
 def promo_page():
     next_url = request.args.get('next', '/')
     return render_template('promo.html', next_url=next_url)
 
-# SCENARIO 3: Captcha gate route
 @app.route('/captcha', methods=['GET', 'POST'])
 def captcha_gate():
     next_url = request.args.get('next_url', '/')
@@ -129,362 +122,6 @@ def captcha_gate():
 if __name__ == '__main__':
     app.run(debug=True, port=5000)
 
-bot/handlers/blocked_click_handler.py
---------------------------------------
-import logging
-from bot.selectors import SELECTORS
-
-def handle_blocked_clicks(page):
-    """Handle sticky ad that blocks clicks."""
-    try:
-        sticky_ad = page.locator(SELECTORS["sticky_ad"])
-        if sticky_ad.is_visible(timeout=1000):
-            logging.info("Sticky ad detected blocking clicks. Attempting to close...")
-            
-            # Try clicking the close button first
-            close_btn = page.locator("#close-sticky-ad")
-            if close_btn.is_visible(timeout=1000):
-                close_btn.click()
-                page.wait_for_timeout(500)
-                
-                # Verify it's gone
-                if not sticky_ad.is_visible(timeout=1000):
-                    logging.info("Sticky ad closed via button.")
-                    return True
-            
-            # If close button doesn't work or isn't there, remove via JS
-            logging.info("Removing sticky ad via JavaScript...")
-            page.evaluate("document.getElementById('sticky-ad').remove()")
-            return True
-    except Exception as e:
-        logging.debug(f"No sticky ad found or error handling it: {e}")
-    return False
-
-tests/test_all_scenarios.py
---------------------------------------
-# tests/test_all_scenarios.py
-import json
-import pytest
-import bot.config
-from playwright.sync_api import sync_playwright
-from bot.workflow import run_workflow
-
-bot.config.BASE_URL = "http://127.0.0.1:5001"
-CHAOS_FILE = "sandbox_site/chaos.json"
-
-def reset_chaos_config():
-    """Reset all scenarios to disabled."""
-    config = {
-        "random_seed": 42,
-        "random_popup": {"enabled": False, "probability": 0.0},
-        "cookie_banner": {"enabled": False, "probability": 0.0},
-        "server_500_error": {"enabled": False, "probability": 0.0},
-        "slow_response": {"enabled": False, "probability": 0.0, "delay_seconds": 2},
-        "redirect": {"enabled": False, "probability": 0.0},
-        "dom_changes": {"enabled": False, "probability": 0.0},
-        "blocked_clicks": {"enabled": False, "probability": 0.0},
-        "captcha": {"enabled": False, "probability": 0.0}
-    }
-    with open(CHAOS_FILE, 'w') as f:
-        json.dump(config, f, indent=2)
-
-def enable_scenario(scenario_name, probability=0.3):
-    """Enable a specific scenario at given probability."""
-    with open(CHAOS_FILE, 'r') as f:
-        config = json.load(f)
-    config[scenario_name]['enabled'] = True
-    config[scenario_name]['probability'] = probability
-    with open(CHAOS_FILE, 'w') as f:
-        json.dump(config, f, indent=2)
-
-@pytest.mark.timeout(60)
-def test_scenario_1_random_popup():
-    """Test that bot survives random popups at 30% probability."""
-    reset_chaos_config()
-    enable_scenario('random_popup', probability=0.3)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Bot failed with random popups enabled"
-            print(f"✓ Scenario 1 passed: Extracted {len(results)} items")
-        finally:
-            browser.close()
-    reset_chaos_config()
-
-@pytest.mark.timeout(60)
-def test_scenario_2_cookie_banner():
-    """Test that bot handles cookie banner at 80% probability."""
-    reset_chaos_config()
-    enable_scenario('cookie_banner', probability=0.8)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Bot failed with cookie banner enabled"
-            print(f"✓ Scenario 2 passed: Extracted {len(results)} items")
-        finally:
-            browser.close()
-    reset_chaos_config()
-
-@pytest.mark.timeout(60)
-def test_scenario_3_captcha():
-    """Test that bot solves simulated captcha at 30% probability."""
-    reset_chaos_config()
-    enable_scenario('captcha', probability=0.3)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Bot failed with captcha enabled"
-            print(f"✓ Scenario 3 passed: Extracted {len(results)} items")
-        finally:
-            browser.close()
-    reset_chaos_config()
-
-@pytest.mark.timeout(60)
-def test_scenario_4_server_errors():
-    """Test that bot retries on 500 errors at 20% probability."""
-    reset_chaos_config()
-    enable_scenario('server_500_error', probability=0.2)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Bot failed to recover from 500 errors"
-            print(f"✓ Scenario 4 passed: Extracted {len(results)} items")
-        finally:
-            browser.close()
-    reset_chaos_config()
-
-@pytest.mark.timeout(60)
-def test_scenario_5_slow_responses():
-    """Test that bot handles slow page loads at 25% probability."""
-    reset_chaos_config()
-    enable_scenario('slow_response', probability=0.25)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Bot failed with slow responses enabled"
-            print(f"✓ Scenario 5 passed: Extracted {len(results)} items")
-        finally:
-            browser.close()
-    reset_chaos_config()
-
-@pytest.mark.timeout(60)
-def test_scenario_6_redirect():
-    """Test that bot handles unexpected redirects at 20% probability."""
-    reset_chaos_config()
-    enable_scenario('redirect', probability=0.2)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Bot failed with redirects enabled"
-            print(f"✓ Scenario 6 passed: Extracted {len(results)} items")
-        finally:
-            browser.close()
-    reset_chaos_config()
-
-@pytest.mark.timeout(60)
-def test_scenario_7_dom_drift():
-    """Test that bot handles alternate layouts at 30% probability."""
-    reset_chaos_config()
-    enable_scenario('dom_changes', probability=0.3)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Bot failed with DOM drift enabled"
-            print(f"✓ Scenario 7 passed: Extracted {len(results)} items")
-        finally:
-            browser.close()
-    reset_chaos_config()
-
-@pytest.mark.timeout(60)
-def test_scenario_8_blocked_clicks():
-    """Test that bot removes sticky ad obstructions at 25% probability."""
-    reset_chaos_config()
-    enable_scenario('blocked_clicks', probability=0.25)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Bot failed with blocked clicks enabled"
-            print(f"✓ Scenario 8 passed: Extracted {len(results)} items")
-        finally:
-            browser.close()
-    reset_chaos_config()
-
-@pytest.mark.timeout(90)
-def test_chaos_gauntlet_all_scenarios():
-    """The ultimate test: all scenarios enabled at realistic probabilities."""
-    reset_chaos_config()
-    
-    with open(CHAOS_FILE, 'r') as f:
-        config = json.load(f)
-    
-    # Enable all scenarios with realistic probabilities
-    config['random_popup']['enabled'] = True
-    config['random_popup']['probability'] = 0.15
-    
-    config['cookie_banner']['enabled'] = True
-    config['cookie_banner']['probability'] = 0.8
-    
-    config['server_500_error']['enabled'] = True
-    config['server_500_error']['probability'] = 0.1
-    
-    config['slow_response']['enabled'] = True
-    config['slow_response']['probability'] = 0.15
-    
-    config['redirect']['enabled'] = True
-    config['redirect']['probability'] = 0.1
-    
-    config['dom_changes']['enabled'] = True
-    config['dom_changes']['probability'] = 0.2
-    
-    config['blocked_clicks']['enabled'] = True
-    config['blocked_clicks']['probability'] = 0.15
-    
-    config['captcha']['enabled'] = True
-    config['captcha']['probability'] = 0.2
-    
-    config['random_seed'] = 42
-    
-    with open(CHAOS_FILE, 'w') as f:
-        json.dump(config, f, indent=2)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Gauntlet failed: bot couldn't survive all chaos"
-            print(f"✓ Gauntlet passed! Extracted {len(results)} items through realistic chaos")
-        finally:
-            browser.close()
-    
-    reset_chaos_config()
-
-tests/test_scenarios.py
---------------------------------------
-import json
-import pytest
-import bot.config
-from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
-from bot.workflow import run_workflow
-
-bot.config.BASE_URL = "http://127.0.0.1:5001"
-CHAOS_FILE = "sandbox_site/chaos.json"
-
-def reset_chaos_config():
-    """Reset all scenarios to disabled."""
-    config = {
-        "random_seed": 42,
-        "random_popup": {"enabled": False, "probability": 0.0},
-        "cookie_banner": {"enabled": False, "probability": 0.0},
-        "server_500_error": {"enabled": False, "probability": 0.0},
-        "slow_response": {"enabled": False, "probability": 0.0, "delay_seconds": 3},
-        "redirect": {"enabled": False, "probability": 0.0},
-        "dom_changes": {"enabled": False, "probability": 0.0},
-        "blocked_clicks": {"enabled": False, "probability": 0.0},
-        "captcha": {"enabled": False, "probability": 0.0}
-    }
-    with open(CHAOS_FILE, 'w') as f:
-        json.dump(config, f, indent=2)
-
-def enable_scenario(scenario_name, probability=1.0):
-    """Enable a specific scenario at given probability."""
-    with open(CHAOS_FILE, 'r') as f:
-        config = json.load(f)
-    config[scenario_name]['enabled'] = True
-    config[scenario_name]['probability'] = probability
-    with open(CHAOS_FILE, 'w') as f:
-        json.dump(config, f, indent=2)
-
-@pytest.mark.timeout(60)  # Each test must complete within 60 seconds
-def test_scenario_1_random_popup():
-    """Test that bot survives random popups."""
-    reset_chaos_config()
-    enable_scenario('random_popup', probability=1.0)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Bot failed with random popups enabled"
-            print(f"✓ Scenario 1 passed: Extracted {len(results)} items")
-        finally:
-            browser.close()
-    reset_chaos_config()
-
-# Add @pytest.mark.timeout(60) to ALL other test functions too
-@pytest.mark.timeout(60)
-def test_scenario_2_cookie_banner():
-    """Test that bot handles cookie banner."""
-    reset_chaos_config()
-    enable_scenario('cookie_banner', probability=1.0)
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            results = run_workflow(page)
-            assert len(results) > 0, "Bot failed with cookie banner enabled"
-            print(f"✓ Scenario 2 passed: Extracted {len(results)} items")
-        finally:
-            browser.close()
-    reset_chaos_config()
-
-# ... continue for all other tests, adding @pytest.mark.timeout(60) to each
-
-bot/handlers/popup_handler.py
---------------------------------------
-import logging
-from bot.selectors import SELECTORS
-
-def handle_popup(page):
-    """Handle newsletter popup. Called multiple times per workflow."""
-    max_attempts = 3
-    for attempt in range(max_attempts):
-        try:
-            overlay = page.locator(SELECTORS["popup_overlay"])
-            if overlay.is_visible(timeout=1000):
-                logging.info(f"Newsletter popup detected (attempt {attempt + 1}). Closing...")
-                overlay.locator(SELECTORS["close_popup_btn"]).click()
-                # Wait briefly for it to disappear
-                page.wait_for_timeout(500)
-                
-                # Verify it's gone
-                if not overlay.is_visible(timeout=1000):
-                    logging.info("Popup successfully dismissed.")
-                    return True
-                else:
-                    logging.warning("Popup still visible after close attempt.")
-        except Exception as e:
-            logging.debug(f"Popup check attempt {attempt + 1} failed: {e}")
-            continue
-    
-    logging.warning("Popup could not be dismissed after multiple attempts.")
-    return False
 
 bot/workflow.py
 --------------------------------------
@@ -514,8 +151,6 @@ def safe_goto(page, url):
     response = page.goto(url, wait_until="domcontentloaded", timeout=15000)
     if response and response.status >= 500:
         raise Exception(f"Server error: HTTP {response.status}")
-    # FIX: Use domcontentloaded instead of networkidle to prevent hanging
-    # networkidle waits for ALL network activity to stop, which can hang with popups
     page.wait_for_load_state("domcontentloaded", timeout=10000)
 
 def run_workflow(page):
@@ -529,7 +164,7 @@ def run_workflow(page):
     
     while True:
         handle_popup(page)
-        handle_blocked_clicks(page) # Clear obstructions before interacting
+        handle_blocked_clicks(page)
         
         car_links = page.locator(SELECTORS["car_link"]).all()
         logging.info(f"Found {len(car_links)} cars on page {current_page_num}.")
@@ -540,7 +175,6 @@ def run_workflow(page):
             
             safe_goto(page, full_url)
             
-            # Handle interceptions in order of likelihood
             handle_captcha(page)
             handle_redirect(page)
             handle_popup(page)
@@ -573,65 +207,6 @@ def run_workflow(page):
     logging.info(f"Saved {len(extracted_data)} items to runs/results.json")
     return extracted_data
 
-tests/test_unit.py
---------------------------------------
-# tests/test_unit.py
-import pytest
-from bot.handlers.server_error_handler import retry_on_server_error
-
-def test_retry_decorator_succeeds_on_third_try():
-    """Test that retry decorator works with exponential backoff."""
-    call_count = [0]
-    
-    @retry_on_server_error
-    def flaky_function():
-        call_count[0] += 1
-        if call_count[0] < 3:
-            raise Exception("500 Internal Server Error")
-        return "success"
-    
-    result = flaky_function()
-    assert result == "success"
-    assert call_count[0] == 3
-
-def test_retry_decorator_fails_after_max_retries():
-    """Test that retry decorator gives up after MAX_RETRIES."""
-    @retry_on_server_error
-    def always_fails():
-        raise Exception("503 Service Unavailable")
-    
-    with pytest.raises(Exception) as exc_info:
-        always_fails()
-    
-    assert "Max retries" in str(exc_info.value)
-
-def test_retry_decorator_doesnt_retry_non_server_errors():
-    """Test that retry decorator only retries on server errors."""
-    @retry_on_server_error
-    def non_server_error():
-        raise Exception("Timeout waiting for element")
-    
-    with pytest.raises(Exception) as exc_info:
-        non_server_error()
-    
-    assert "Timeout waiting for element" in str(exc_info.value)
-
-bot/handlers/redirect_handler.py
---------------------------------------
-import logging
-from bot.selectors import SELECTORS
-
-def handle_redirect(page):
-    try:
-        promo_header = page.locator(SELECTORS["promo_header"])
-        if promo_header.is_visible(timeout=2000):
-            logging.info("Redirected to promo page. Navigating back to target...")
-            page.locator(SELECTORS["proceed_link"]).click()
-            page.wait_for_load_state("networkidle", timeout=10000)
-            return True
-    except Exception:
-        pass
-    return False
 
 bot/selectors.py
 --------------------------------------
@@ -650,7 +225,6 @@ SELECTORS = {
     "car_link": ".car-link",
     "next_page_btn": "#next-page",
     
-    # SCENARIO 7: Fallback chains for DOM Drift
     "car_title": "#car-title, .alt-title",
     "car_price": "#car-price, .alt-price",
     "car_mileage": "#car-mileage, .alt-mileage",
@@ -658,38 +232,20 @@ SELECTORS = {
     "car_description": "#car-description, .alt-description",
     "back_to_listings": "#back-to-listings, .alt-back, #return-home",
     
-    # SCENARIO 6: Redirect detection
     "promo_header": "h1:has-text('Special Promo!')",
     "proceed_link": "#proceed-to-car",
     
-    # SCENARIO 8: Blocked clicks
     "sticky_ad": "#sticky-ad"
 }
 
-tests/conftest.py
---------------------------------------
-# tests/conftest.py
-import pytest
-import threading
-import time
-import json
-import os
-from sandbox_site.app import app
 
-@pytest.fixture(scope="session", autouse=True)
-def start_sandbox():
-    """Starts the Flask app in a background thread for testing."""
-    # Force a specific port for testing to avoid conflicts
-    os.environ['FLASK_RUN_PORT'] = '5001' 
-    
-    def run_app():
-        app.run(port=5001, use_reloader=False, debug=False)
-        
-    thread = threading.Thread(target=run_app, daemon=True)
-    thread.start()
-    time.sleep(2) # Give Flask a second to boot up
-    yield
-    # Thread will automatically die when pytest finishes (daemon=True)
+bot/config.py
+--------------------------------------
+BASE_URL = "http://127.0.0.1:5000"
+TIMEOUT = 10000
+MAX_RETRIES = 5
+BACKOFF_FACTOR = 2
+
 
 bot/run.py
 --------------------------------------
@@ -723,77 +279,6 @@ def main():
 if __name__ == "__main__":
     main()
 
-bot/handlers/server_error_handler.py
---------------------------------------
-import logging
-import time
-from bot.config import MAX_RETRIES, BACKOFF_FACTOR
-
-def retry_on_server_error(func):
-    def wrapper(*args, **kwargs):
-        retries = 0
-        while retries < MAX_RETRIES:
-            try:
-                return func(*args, **kwargs)
-            except Exception as e:
-                error_str = str(e).lower()
-                # Check for 500/503 or connection errors
-                if any(code in error_str for code in ["500", "503", "net::err", "connection refused", "failed to fetch"]):
-                    retries += 1
-                    wait_time = (BACKOFF_FACTOR ** retries)
-                    logging.warning(f"Server error detected. Retrying in {wait_time}s... (Attempt {retries}/{MAX_RETRIES})")
-                    time.sleep(wait_time)
-                else:
-                    raise e
-        raise Exception(f"Max retries ({MAX_RETRIES}) exceeded for server error.")
-    return wrapper
-
-bot/handlers/captcha_handler.py
---------------------------------------
-import logging
-from bot.selectors import SELECTORS
-
-def handle_captcha(page):
-    try:
-        captcha_header = page.locator(SELECTORS["captcha_page"])
-        if captcha_header.is_visible(timeout=2000):
-            logging.info("Captcha gate detected. Solving...")
-            
-            # Extract the hidden math values
-            num1 = int(page.locator("input[name='num1']").get_attribute("value"))
-            num2 = int(page.locator("input[name='num2']").get_attribute("value"))
-            answer = num1 + num2
-            
-            logging.info(f"Solving captcha: {num1} + {num2} = {answer}")
-            
-            page.locator(SELECTORS["captcha_input"]).fill(str(answer))
-            page.locator(SELECTORS["captcha_submit"]).click()
-            
-            # Wait for the redirect to the actual destination
-            page.wait_for_load_state("networkidle", timeout=10000)
-            logging.info("Captcha solved and passed.")
-            return True
-    except Exception as e:
-        logging.error(f"Error handling captcha: {e}")
-    return False
-
-bot/handlers/cookie_handler.py
---------------------------------------
-import logging
-from bot.selectors import SELECTORS
-
-def handle_cookie_banner(page):
-    try:
-        banner = page.locator(SELECTORS["cookie_banner"])
-        if banner.is_visible(timeout=2000):
-            logging.info("Cookie banner detected. Accepting...")
-            banner.locator(SELECTORS["accept_cookies_btn"]).click()
-            banner.wait_for(state="hidden", timeout=5000)
-            logging.info("Cookie banner dismissed.")
-            return True
-    except Exception:
-        pass # Banner not present
-    return False
 
 bot/reporting.py
 --------------------------------------
@@ -822,35 +307,580 @@ def take_screenshot(page, name="failure"):
     logging.info(f"Screenshot saved: {path}")
     return path
 
-bot/config.py
+
+bot/handlers/cookie_handler.py
 --------------------------------------
-BASE_URL = "http://127.0.0.1:5000"
-TIMEOUT = 10000  # 10 seconds in milliseconds
-MAX_RETRIES = 5
-BACKOFF_FACTOR = 2
+import logging
+from bot.selectors import SELECTORS
+
+def handle_cookie_banner(page):
+    try:
+        banner = page.locator(SELECTORS["cookie_banner"])
+        if banner.is_visible(timeout=2000):
+            logging.info("Cookie banner detected. Accepting...")
+            banner.locator(SELECTORS["accept_cookies_btn"]).click()
+            banner.wait_for(state="hidden", timeout=5000)
+            logging.info("Cookie banner dismissed.")
+            return True
+    except Exception:
+        pass
+    return False
+
+
+bot/handlers/popup_handler.py
+--------------------------------------
+import logging
+from bot.selectors import SELECTORS
+
+def handle_popup(page):
+    max_attempts = 3
+    for attempt in range(max_attempts):
+        try:
+            overlay = page.locator(SELECTORS["popup_overlay"])
+            if overlay.is_visible(timeout=1000):
+                logging.info(f"Newsletter popup detected (attempt {attempt + 1}). Closing...")
+                overlay.locator(SELECTORS["close_popup_btn"]).click()
+                page.wait_for_timeout(500)
+                
+                if not overlay.is_visible(timeout=1000):
+                    logging.info("Popup successfully dismissed.")
+                    return True
+                else:
+                    logging.warning("Popup still visible after close attempt.")
+        except Exception as e:
+            logging.debug(f"Popup check attempt {attempt + 1} failed: {e}")
+            continue
+    
+    logging.warning("Popup could not be dismissed after multiple attempts.")
+    return False
+
+
+bot/handlers/captcha_handler.py
+--------------------------------------
+import logging
+from bot.selectors import SELECTORS
+
+def handle_captcha(page):
+    try:
+        captcha_header = page.locator(SELECTORS["captcha_page"])
+        if captcha_header.is_visible(timeout=2000):
+            logging.info("Captcha gate detected. Solving...")
+            
+            num1 = int(page.locator("input[name='num1']").get_attribute("value"))
+            num2 = int(page.locator("input[name='num2']").get_attribute("value"))
+            answer = num1 + num2
+            
+            logging.info(f"Solving captcha: {num1} + {num2} = {answer}")
+            
+            page.locator(SELECTORS["captcha_input"]).fill(str(answer))
+            page.locator(SELECTORS["captcha_submit"]).click()
+            
+            page.wait_for_load_state("networkidle", timeout=10000)
+            logging.info("Captcha solved and passed.")
+            return True
+    except Exception as e:
+        logging.error(f"Error handling captcha: {e}")
+    return False
+
+
+bot/handlers/redirect_handler.py
+--------------------------------------
+import logging
+from bot.selectors import SELECTORS
+
+def handle_redirect(page):
+    try:
+        promo_header = page.locator(SELECTORS["promo_header"])
+        if promo_header.is_visible(timeout=2000):
+            logging.info("Redirected to promo page. Navigating back to target...")
+            page.locator(SELECTORS["proceed_link"]).click()
+            page.wait_for_load_state("networkidle", timeout=10000)
+            return True
+    except Exception:
+        pass
+    return False
+
+
+bot/handlers/blocked_click_handler.py
+--------------------------------------
+import logging
+from bot.selectors import SELECTORS
+
+def handle_blocked_clicks(page):
+    try:
+        sticky_ad = page.locator(SELECTORS["sticky_ad"])
+        if sticky_ad.is_visible(timeout=1000):
+            logging.info("Sticky ad detected blocking clicks. Attempting to close...")
+            
+            close_btn = page.locator("#close-sticky-ad")
+            if close_btn.is_visible(timeout=1000):
+                close_btn.click()
+                page.wait_for_timeout(500)
+                
+                if not sticky_ad.is_visible(timeout=1000):
+                    logging.info("Sticky ad closed via button.")
+                    return True
+            
+            logging.info("Removing sticky ad via JavaScript...")
+            page.evaluate("document.getElementById('sticky-ad').remove()")
+            return True
+    except Exception as e:
+        logging.debug(f"No sticky ad found or error handling it: {e}")
+    return False
+
+
+bot/handlers/server_error_handler.py
+--------------------------------------
+import logging
+import time
+from bot.config import MAX_RETRIES, BACKOFF_FACTOR
+
+def retry_on_server_error(func):
+    def wrapper(*args, **kwargs):
+        retries = 0
+        while retries < MAX_RETRIES:
+            try:
+                return func(*args, **kwargs)
+            except Exception as e:
+                error_str = str(e).lower()
+                if any(code in error_str for code in ["500", "503", "net::err", "connection refused", "failed to fetch"]):
+                    retries += 1
+                    wait_time = (BACKOFF_FACTOR ** retries)
+                    logging.warning(f"Server error detected. Retrying in {wait_time}s... (Attempt {retries}/{MAX_RETRIES})")
+                    time.sleep(wait_time)
+                else:
+                    raise e
+        raise Exception(f"Max retries ({MAX_RETRIES}) exceeded for server error.")
+    return wrapper
+
 
 bot/handlers/__init__.py
 --------------------------------------
 (empty file)
 
+
 bot/__init__.py
 --------------------------------------
 (empty file)
 
-sandbox_site/templates/detail_alt.html
+
+tests/conftest.py
 --------------------------------------
-{% extends 'base.html' %}
-{% block title %}{{ car.year }} {{ car.make }} {{ car.model }}{% endblock %}
-{% block content %}
-<div class="container">
-    <h1 class="alt-title" data-testid="vehicle-name">{{ car.year }} {{ car.make }} {{ car.model }}</h1>
-    <p class="alt-price" data-testid="vehicle-price">Price: ${{ car.price }}</p>
-    <p class="alt-mileage" data-testid="vehicle-mileage">Mileage: {{ car.mileage }} miles</p>
-    <p class="alt-condition" data-testid="vehicle-condition">Condition: {{ car.condition }}</p>
-    <p class="alt-description" data-testid="vehicle-desc">{{ car.description }}</p>
-    <a href="/" class="alt-back" id="return-home">Back to listings</a>
-</div>
-{% endblock %}
+import pytest
+import threading
+import time
+import json
+import os
+from sandbox_site.app import app
+
+@pytest.fixture(scope="session", autouse=True)
+def start_sandbox():
+    os.environ['FLASK_RUN_PORT'] = '5001' 
+    
+    def run_app():
+        app.run(port=5001, use_reloader=False, debug=False)
+        
+    thread = threading.Thread(target=run_app, daemon=True)
+    thread.start()
+    time.sleep(2)
+    yield
+
+
+tests/test_unit.py
+--------------------------------------
+import pytest
+from bot.handlers.server_error_handler import retry_on_server_error
+
+def test_retry_decorator_succeeds_on_third_try():
+    call_count = [0]
+    
+    @retry_on_server_error
+    def flaky_function():
+        call_count[0] += 1
+        if call_count[0] < 3:
+            raise Exception("500 Internal Server Error")
+        return "success"
+    
+    result = flaky_function()
+    assert result == "success"
+    assert call_count[0] == 3
+
+def test_retry_decorator_fails_after_max_retries():
+    @retry_on_server_error
+    def always_fails():
+        raise Exception("503 Service Unavailable")
+    
+    with pytest.raises(Exception) as exc_info:
+        always_fails()
+    
+    assert "Max retries" in str(exc_info.value)
+
+def test_retry_decorator_doesnt_retry_non_server_errors():
+    @retry_on_server_error
+    def non_server_error():
+        raise Exception("Timeout waiting for element")
+    
+    with pytest.raises(Exception) as exc_info:
+        non_server_error()
+    
+    assert "Timeout waiting for element" in str(exc_info.value)
+
+
+tests/test_scenarios.py
+--------------------------------------
+import json
+import pytest
+import bot.config
+from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
+from bot.workflow import run_workflow
+
+bot.config.BASE_URL = "http://127.0.0.1:5001"
+CHAOS_FILE = "sandbox_site/chaos.json"
+
+def reset_chaos_config():
+    config = {
+        "random_seed": 42,
+        "random_popup": {"enabled": False, "probability": 0.0},
+        "cookie_banner": {"enabled": False, "probability": 0.0},
+        "server_500_error": {"enabled": False, "probability": 0.0},
+        "slow_response": {"enabled": False, "probability": 0.0, "delay_seconds": 3},
+        "redirect": {"enabled": False, "probability": 0.0},
+        "dom_changes": {"enabled": False, "probability": 0.0},
+        "blocked_clicks": {"enabled": False, "probability": 0.0},
+        "captcha": {"enabled": False, "probability": 0.0}
+    }
+    with open(CHAOS_FILE, 'w') as f:
+        json.dump(config, f, indent=2)
+
+def enable_scenario(scenario_name, probability=1.0):
+    with open(CHAOS_FILE, 'r') as f:
+        config = json.load(f)
+    config[scenario_name]['enabled'] = True
+    config[scenario_name]['probability'] = probability
+    with open(CHAOS_FILE, 'w') as f:
+        json.dump(config, f, indent=2)
+
+@pytest.mark.timeout(60)
+def test_scenario_1_random_popup():
+    reset_chaos_config()
+    enable_scenario('random_popup', probability=1.0)
+    
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0, "Bot failed with random popups enabled"
+            print(f"Scenario 1 passed: Extracted {len(results)} items")
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+@pytest.mark.timeout(60)
+def test_scenario_2_cookie_banner():
+    reset_chaos_config()
+    enable_scenario('cookie_banner', probability=1.0)
+    
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0, "Bot failed with cookie banner enabled"
+            print(f"Scenario 2 passed: Extracted {len(results)} items")
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+
+tests/test_all_scenarios.py
+--------------------------------------
+import json
+import pytest
+import bot.config
+from playwright.sync_api import sync_playwright
+from bot.workflow import run_workflow
+
+bot.config.BASE_URL = "http://127.0.0.1:5001"
+CHAOS_FILE = "sandbox_site/chaos.json"
+
+def reset_chaos_config():
+    config = {
+        "random_seed": 42,
+        "random_popup": {"enabled": False, "probability": 0.0},
+        "cookie_banner": {"enabled": False, "probability": 0.0},
+        "server_500_error": {"enabled": False, "probability": 0.0},
+        "slow_response": {"enabled": False, "probability": 0.0, "delay_seconds": 2},
+        "redirect": {"enabled": False, "probability": 0.0},
+        "dom_changes": {"enabled": False, "probability": 0.0},
+        "blocked_clicks": {"enabled": False, "probability": 0.0},
+        "captcha": {"enabled": False, "probability": 0.0}
+    }
+    with open(CHAOS_FILE, 'w') as f:
+        json.dump(config, f, indent=2)
+
+def enable_scenario(scenario_name, probability=0.3):
+    with open(CHAOS_FILE, 'r') as f:
+        config = json.load(f)
+    config[scenario_name]['enabled'] = True
+    config[scenario_name]['probability'] = probability
+    with open(CHAOS_FILE, 'w') as f:
+        json.dump(config, f, indent=2)
+
+@pytest.mark.timeout(60)
+def test_scenario_1_random_popup():
+    reset_chaos_config()
+    enable_scenario('random_popup', probability=0.3)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+@pytest.mark.timeout(60)
+def test_scenario_2_cookie_banner():
+    reset_chaos_config()
+    enable_scenario('cookie_banner', probability=0.8)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+@pytest.mark.timeout(60)
+def test_scenario_3_captcha():
+    reset_chaos_config()
+    enable_scenario('captcha', probability=0.3)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+@pytest.mark.timeout(60)
+def test_scenario_4_server_errors():
+    reset_chaos_config()
+    enable_scenario('server_500_error', probability=0.2)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+@pytest.mark.timeout(60)
+def test_scenario_5_slow_responses():
+    reset_chaos_config()
+    enable_scenario('slow_response', probability=0.25)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+@pytest.mark.timeout(60)
+def test_scenario_6_redirect():
+    reset_chaos_config()
+    enable_scenario('redirect', probability=0.2)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+@pytest.mark.timeout(60)
+def test_scenario_7_dom_drift():
+    reset_chaos_config()
+    enable_scenario('dom_changes', probability=0.3)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+@pytest.mark.timeout(60)
+def test_scenario_8_blocked_clicks():
+    reset_chaos_config()
+    enable_scenario('blocked_clicks', probability=0.25)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+@pytest.mark.timeout(90)
+def test_chaos_gauntlet_all_scenarios():
+    reset_chaos_config()
+    with open(CHAOS_FILE, 'r') as f:
+        config = json.load(f)
+    config['random_popup']['enabled'] = True
+    config['random_popup']['probability'] = 0.15
+    config['cookie_banner']['enabled'] = True
+    config['cookie_banner']['probability'] = 0.8
+    config['server_500_error']['enabled'] = True
+    config['server_500_error']['probability'] = 0.1
+    config['slow_response']['enabled'] = True
+    config['slow_response']['probability'] = 0.15
+    config['redirect']['enabled'] = True
+    config['redirect']['probability'] = 0.1
+    config['dom_changes']['enabled'] = True
+    config['dom_changes']['probability'] = 0.2
+    config['blocked_clicks']['enabled'] = True
+    config['blocked_clicks']['probability'] = 0.15
+    config['captcha']['enabled'] = True
+    config['captcha']['probability'] = 0.2
+    config['random_seed'] = 42
+    with open(CHAOS_FILE, 'w') as f:
+        json.dump(config, f, indent=2)
+    
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        try:
+            results = run_workflow(page)
+            assert len(results) > 0
+        finally:
+            browser.close()
+    reset_chaos_config()
+
+
+==============================
+ HTML TEMPLATE FILES
+==============================
+
+sandbox_site/templates/base.html
+--------------------------------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Used Cars{% endblock %}</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f4f7f6; color: #333; line-height: 1.6; padding-bottom: 80px;
+        }
+        .container { max-width: 1000px; margin: 0 auto; padding: 2rem; }
+        #car-list {
+            list-style: none; display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem; margin-top: 1.5rem;
+        }
+        .car-card {
+            background: white; padding: 1.5rem; border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .car-link {
+            text-decoration: none; color: inherit; font-size: 1.1rem; font-weight: 500;
+        }
+        .car-link:hover { color: #007bff; }
+        #pagination { margin-top: 2rem; text-align: center; }
+        #pagination a { margin: 0 0.5rem; text-decoration: none; color: #007bff; }
+        #pagination a:hover { text-decoration: underline; }
+        #cookie-banner {
+            position: fixed; bottom: 0; left: 0; right: 0;
+            background: #ff6b6b; color: white; padding: 1.25rem;
+            display: flex; justify-content: center; align-items: center;
+            gap: 1rem; z-index: 1000;
+        }
+        #cookie-banner button {
+            background: white; color: #ff6b6b; border: none;
+            padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-weight: 600;
+        }
+        #newsletter-popup-overlay {
+            position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.6); display: flex;
+            justify-content: center; align-items: center; z-index: 1001;
+        }
+        #newsletter-popup {
+            background: white; padding: 2rem; border-radius: 8px;
+            max-width: 400px; width: 90%;
+        }
+        #newsletter-popup button {
+            margin-top: 1rem; background: #333; color: white;
+            border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer;
+        }
+        #back-to-listings {
+            display: inline-block; margin-top: 1.5rem;
+            color: #007bff; text-decoration: none;
+        }
+        #back-to-listings:hover { text-decoration: underline; }
+        #car-title { margin-bottom: 1rem; }
+        #car-price, #car-mileage, #car-condition {
+            font-size: 1.1rem; margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    {% if show_cookie_banner %}
+    <div id="cookie-banner">
+        <p>Cookie banner text here</p>
+        <button id="accept-cookies">Accept</button>
+    </div>
+    {% endif %}
+
+    {% if show_popup %}
+    <div id="newsletter-popup-overlay">
+        {% include 'popup.html' %}
+    </div>
+    {% endif %}
+
+    <div id="content">
+        {% block content %}{% endblock %}
+    </div>
+
+    <script>
+        const closePopupBtn = document.getElementById('close-popup');
+        if (closePopupBtn) {
+            closePopupBtn.addEventListener('click', function() {
+                const overlay = document.getElementById('newsletter-popup-overlay');
+                if (overlay) { overlay.style.display = 'none'; }
+            });
+        }
+        const acceptCookiesBtn = document.getElementById('accept-cookies');
+        if (acceptCookiesBtn) {
+            acceptCookiesBtn.addEventListener('click', function() {
+                const banner = document.getElementById('cookie-banner');
+                if (banner) { banner.style.display = 'none'; }
+            });
+        }
+    </script>
+</body>
+</html>
+
 
 sandbox_site/templates/listing.html
 --------------------------------------
@@ -883,7 +913,6 @@ sandbox_site/templates/listing.html
     </div>
 </div>
 
-<!-- SCENARIO 8: Sticky Ad that blocks the pagination -->
 {% if blocked_clicks %}
 <div id="sticky-ad" style="position: fixed; bottom: 0; left: 0; right: 0; height: 120px; background: rgba(255, 0, 0, 0.9); z-index: 999; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; font-weight: bold;">
     <span>BUY NOW! (Blocks Clicks)</span>
@@ -892,179 +921,47 @@ sandbox_site/templates/listing.html
 {% endif %}
 {% endblock %}
 
-sandbox_site/templates/base.html
+
+sandbox_site/templates/detail.html
 --------------------------------------
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Used Cars{% endblock %}</title>
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            background-color: #f4f7f6;
-            color: #333;
-            line-height: 1.6;
-            padding-bottom: 80px;
-        }
-        .container {
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 2rem;
-        }
-        #car-list {
-            list-style: none;
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 1.5rem;
-            margin-top: 1.5rem;
-        }
-        .car-card {
-            background: white;
-            padding: 1.5rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        }
-        .car-link {
-            text-decoration: none;
-            color: inherit;
-            font-size: 1.1rem;
-            font-weight: 500;
-        }
-        .car-link:hover {
-            color: #007bff;
-        }
-        #pagination {
-            margin-top: 2rem;
-            text-align: center;
-        }
-        #pagination a {
-            margin: 0 0.5rem;
-            text-decoration: none;
-            color: #007bff;
-        }
-        #pagination a:hover {
-            text-decoration: underline;
-        }
-        #cookie-banner {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: #ff6b6b;
-            color: white;
-            padding: 1.25rem;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 1rem;
-            z-index: 1000;
-        }
-        #cookie-banner button {
-            background: white;
-            color: #ff6b6b;
-            border: none;
-            padding: 0.5rem 1rem;
-            border-radius: 4px;
-            cursor: pointer;
-            font-weight: 600;
-        }
-        #newsletter-popup-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: rgba(0,0,0,0.6);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            z-index: 1001;
-        }
-        #newsletter-popup {
-            background: white;
-            padding: 2rem;
-            border-radius: 8px;
-            max-width: 400px;
-            width: 90%;
-        }
-        #newsletter-popup button {
-            margin-top: 1rem;
-            background: #333;
-            color: white;
-            border: none;
-            padding: 0.5rem 1rem;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-        #back-to-listings {
-            display: inline-block;
-            margin-top: 1.5rem;
-            color: #007bff;
-            text-decoration: none;
-        }
-        #back-to-listings:hover {
-            text-decoration: underline;
-        }
-        #car-title {
-            margin-bottom: 1rem;
-        }
-        #car-price, #car-mileage, #car-condition {
-            font-size: 1.1rem;
-            margin-bottom: 0.5rem;
-        }
-    </style>
-</head>
-<body>
-    {% if show_cookie_banner %}
-    <div id="cookie-banner">
-        <p>Cookie banner text here</p>
-        <button id="accept-cookies">Accept</button>
-    </div>
-    {% endif %}
+{% extends 'base.html' %}
+{% block title %}{{ car.year }} {{ car.make }} {{ car.model }}{% endblock %}
+{% block content %}
+<div class="container">
+    <h1 id="car-title">{{ car.year }} {{ car.make }} {{ car.model }}</h1>
+    <p id="car-price">Price: ${{ car.price }}</p>
+    <p id="car-mileage">Mileage: {{ car.mileage }} miles</p>
+    <p id="car-condition">Condition: {{ car.condition }}</p>
+    <p id="car-description">{{ car.description }}</p>
+    <a href="/" id="back-to-listings">Back to listings</a>
+</div>
+{% endblock %}
 
-    {% if show_popup %}
-    <div id="newsletter-popup-overlay">
-        {% include 'popup.html' %}
-    </div>
-    {% endif %}
 
-    <div id="content">
-        {% block content %}{% endblock %}
-    </div>
+sandbox_site/templates/detail_alt.html
+--------------------------------------
+{% extends 'base.html' %}
+{% block title %}{{ car.year }} {{ car.make }} {{ car.model }}{% endblock %}
+{% block content %}
+<div class="container">
+    <h1 class="alt-title" data-testid="vehicle-name">{{ car.year }} {{ car.make }} {{ car.model }}</h1>
+    <p class="alt-price" data-testid="vehicle-price">Price: ${{ car.price }}</p>
+    <p class="alt-mileage" data-testid="vehicle-mileage">Mileage: {{ car.mileage }} miles</p>
+    <p class="alt-condition" data-testid="vehicle-condition">Condition: {{ car.condition }}</p>
+    <p class="alt-description" data-testid="vehicle-desc">{{ car.description }}</p>
+    <a href="/" class="alt-back" id="return-home">Back to listings</a>
+</div>
+{% endblock %}
 
-    <!-- FIX: JavaScript to make buttons actually work -->
-    <script>
-        // Close popup when the Close button is clicked
-        const closePopupBtn = document.getElementById('close-popup');
-        if (closePopupBtn) {
-            closePopupBtn.addEventListener('click', function() {
-                const overlay = document.getElementById('newsletter-popup-overlay');
-                if (overlay) {
-                    overlay.style.display = 'none';
-                }
-            });
-        }
 
-        // Dismiss cookie banner when Accept is clicked
-        const acceptCookiesBtn = document.getElementById('accept-cookies');
-        if (acceptCookiesBtn) {
-            acceptCookiesBtn.addEventListener('click', function() {
-                const banner = document.getElementById('cookie-banner');
-                if (banner) {
-                    banner.style.display = 'none';
-                }
-            });
-        }
-    </script>
-</body>
-</html>
+sandbox_site/templates/popup.html
+--------------------------------------
+<div id="newsletter-popup">
+    <h2>Subscribe to our Newsletter!</h2>
+    <p>Get the latest deals on used cars delivered to your inbox.</p>
+    <button id="close-popup">Close</button>
+</div>
+
 
 sandbox_site/templates/promo.html
 --------------------------------------
@@ -1077,6 +974,7 @@ sandbox_site/templates/promo.html
     <a href="{{ next_url }}" id="proceed-to-car" style="font-size: 1.2rem; color: blue;">Proceed to Car Details &rarr;</a>
 </body>
 </html>
+
 
 sandbox_site/templates/captcha.html
 --------------------------------------
@@ -1112,27 +1010,345 @@ sandbox_site/templates/captcha.html
 </body>
 </html>
 
-sandbox_site/templates/popup.html
+
+==============================
+ CONFIG & DATA FILES
+==============================
+
+requirements.txt
 --------------------------------------
-<div id="newsletter-popup">
-    <h2>Subscribe to our Newsletter!</h2>
-    <p>Get the latest deals on used cars delivered to your inbox.</p>
-    <button id="close-popup">Close</button>
-</div>
+flask
+playwright
+pytest
+pytest-timeout
 
-sandbox_site/templates/detail.html
+
+sandbox_site/chaos.json
 --------------------------------------
-{% extends 'base.html' %}
+{
+  "random_seed": 42,
+  "random_popup":   { "enabled": true,  "probability": 0.15 },
+  "cookie_banner":  { "enabled": true,  "probability": 1.0 },
+  "server_500_error": { "enabled": true, "probability": 0.1 },
+  "slow_response":  { "enabled": true, "probability": 0.15, "delay_seconds": 2 },
+  "redirect":       { "enabled": true, "probability": 0.1 },
+  "dom_changes":    { "enabled": true, "probability": 0.2 },
+  "blocked_clicks": { "enabled": true, "probability": 0.15 },
+  "captcha": {
+    "enabled": true,
+    "probability": 0.3,
+    "types": ["math_add", "math_sub", "math_mul", "color_box"]
+  }
+}
 
-{% block title %}{{ car.year }} {{ car.make }} {{ car.model }}{% endblock %}
 
-{% block content %}
-<div class="container">
-    <h1 id="car-title">{{ car.year }} {{ car.make }} {{ car.model }}</h1>
-    <p id="car-price">Price: ${{ car.price }}</p>
-    <p id="car-mileage">Mileage: {{ car.mileage }} miles</p>
-    <p id="car-condition">Condition: {{ car.condition }}</p>
-    <p id="car-description">{{ car.description }}</p>
-    <a href="/" id="back-to-listings">Back to listings</a>
-</div>
-{% endblock %}
+sandbox_site/data/items.json
+--------------------------------------
+[{"id":1,"make":"Toyota","model":"Camry","year":2020,"mileage":35000,"price":22500,"condition":"Excellent","description":"This well-maintained Camry features a sleek silver exterior, plush black interior, and a smooth ride. It has a clean Carfax report with no accidents and regular service records."},{"id":2,"make":"Honda","model":"Civic","year":2019,"mileage":48000,"price":19900,"condition":"Excellent","description":"A sporty white Civic with low miles and great fuel efficiency. Perfect for commuting or daily use, with all scheduled maintenance completed on time."},{"id":3,"make":"Ford","model":"F-150","year":2018,"mileage":72000,"price":28500,"condition":"Good","description":"A powerful red F-150 truck ideal for work or personal use. It has minor cosmetic wear but runs perfectly, with a strong engine and transmission."},{"id":4,"make":"Chevrolet","model":"Malibu","year":2021,"mileage":22000,"price":23000,"condition":"Excellent","description":"A modern gray Malibu with advanced safety features and a comfortable interior. Like-new condition with very low mileage and still under factory warranty."},{"id":5,"make":"Nissan","model":"Altima","year":2017,"mileage":65000,"price":15500,"condition":"Good","description":"A reliable blue Altima that's great for family trips. It has some minor scratches on the bumper but is mechanically sound with regular oil changes."},{"id":6,"make":"BMW","model":"3 Series","year":2016,"mileage":58000,"price":24000,"condition":"Good","description":"A luxurious black 3 Series with premium leather seats and a powerful engine. It has been well-cared for, with premium fuel used exclusively."},{"id":7,"make":"Mercedes-Benz","model":"C-Class","year":2019,"mileage":41000,"price":32000,"condition":"Excellent","description":"An elegant white C-Class with a refined interior and smooth handling. It comes with all service records and is in pristine condition."},{"id":8,"make":"Tesla","model":"Model 3","year":2022,"mileage":15000,"price":38000,"condition":"Excellent","description":"A cutting-edge Model 3 with long range and autopilot capabilities. Zero emissions, low maintenance, and still under full warranty."},{"id":9,"make":"Hyundai","model":"Sonata","year":2020,"mileage":30000,"price":20000,"condition":"Excellent","description":"A stylish silver Sonata with a spacious interior and great tech features. Clean title, no accidents, and excellent fuel economy."},{"id":10,"make":"Kia","model":"Optima","year":2018,"mileage":52000,"price":16500,"condition":"Good","description":"A practical black Optima with plenty of cargo space. It has some normal wear and tear but is reliable and ready for the road."},{"id":11,"make":"Subaru","model":"Outback","year":2017,"mileage":68000,"price":20500,"condition":"Good","description":"A rugged blue Outback perfect for outdoor adventures. All-wheel drive, great in snow, and has been serviced regularly."},{"id":12,"make":"Volkswagen","model":"Jetta","year":2019,"mileage":38000,"price":18500,"condition":"Excellent","description":"A smooth-driving white Jetta with a comfortable ride. It has low miles, a clean interior, and great gas mileage for city and highway."},{"id":13,"make":"Audi","model":"A4","year":2018,"mileage":49000,"price":26500,"condition":"Good","description":"A sophisticated gray A4 with quattro all-wheel drive and premium features. It has minor interior wear but drives perfectly."},{"id":14,"make":"Lexus","model":"ES","year":2020,"mileage":29000,"price":33000,"condition":"Excellent","description":"A luxurious silver ES with a quiet cabin and legendary Lexus reliability. Still under warranty, with all service records available."},{"id":15,"make":"Acura","model":"TLX","year":2017,"mileage":61000,"price":21000,"condition":"Good","description":"A sporty black TLX with a V6 engine and responsive handling. It has some exterior scuffs but is mechanically excellent."},{"id":16,"make":"Mazda","model":"Mazda6","year":2021,"mileage":19000,"price":24500,"condition":"Excellent","description":"A sleek red Mazda6 with premium interior materials and fun-to-drive dynamics. Low mileage and in like-new condition."},{"id":17,"make":"Chrysler","model":"300","year":2018,"mileage":55000,"price":18000,"condition":"Fair","description":"A classic black 300 with a bold design and comfortable ride. It has some mechanical issues that have been addressed, priced accordingly."},{"id":18,"make":"Dodge","model":"Charger","year":2019,"mileage":44000,"price":27000,"condition":"Good","description":"A powerful red Charger with a V8 engine and aggressive styling. It's been well-maintained, with performance tires and a clean interior."},{"id":19,"make":"Jeep","model":"Grand Cherokee","year":2017,"mileage":75000,"price":23500,"condition":"Good","description":"A capable black Grand Cherokee with 4x4 and off-road capabilities. It has some minor wear but is ready for any adventure."},{"id":20,"make":"Volvo","model":"S60","year":2020,"mileage":27000,"price":29000,"condition":"Excellent","description":"A safe and stylish white S60 with advanced safety features and a comfortable interior. Low miles, clean title, and excellent condition."}]
+
+
+runs/20260806_061142/summary.json
+--------------------------------------
+{
+  "run_id": "20260806_061142",
+  "started": "2026-08-06T06:11:42",
+  "finished": "2026-08-06T06:13:17",
+  "duration_s": 95.1,
+  "status": "PASS",
+  "pages_visited": 4,
+  "items_expected": 20,
+  "items_extracted": 20,
+  "missing_items": [],
+  "disruptions": {
+    "cookie_banner": 44,
+    "random_popup": 12,
+    "redirect": 5,
+    "captcha": 9,
+    "server_500_error": 6
+  },
+  "disruptions_total": 76,
+  "retries": {
+    "navigation": 6,
+    "extraction": 2
+  },
+  "screenshots": [
+    "visit_fail_attempt1_061157.png",
+    "visit_fail_attempt1_061222.png",
+    "redirect_stuck_061236.png"
+  ]
+}
+
+
+runs/20260806_055653/summary.json
+--------------------------------------
+{
+  "run_id": "20260806_055653",
+  "started": "2026-08-06T05:56:53",
+  "finished": "2026-08-06T05:57:34",
+  "duration_s": 41.2,
+  "status": "PASS",
+  "pages_visited": 3,
+  "items_expected": 10,
+  "items_extracted": 10,
+  "missing_items": [],
+  "disruptions": {
+    "cookie_banner": 22,
+    "blocked_clicks": 4,
+    "server_500_error": 1,
+    "random_popup": 2,
+    "captcha": 2
+  },
+  "disruptions_total": 31,
+  "retries": {
+    "navigation": 1,
+    "extraction": 0
+  },
+  "screenshots": []
+}
+
+
+runs/20260806_055352/summary.json
+--------------------------------------
+{
+  "run_id": "20260806_055352",
+  "started": "2026-08-06T05:53:52",
+  "finished": "2026-08-06T05:54:23",
+  "duration_s": 31.8,
+  "status": "PASS",
+  "pages_visited": 4,
+  "items_expected": 20,
+  "items_extracted": 20,
+  "missing_items": [],
+  "disruptions": {
+    "cookie_banner": 44,
+    "captcha": 6,
+    "random_popup": 6
+  },
+  "disruptions_total": 56,
+  "retries": {
+    "navigation": 0,
+    "extraction": 0
+  },
+  "screenshots": []
+}
+
+
+==============================
+ MARKDOWN / DOCUMENTATION FILES
+==============================
+
+README.md
+--------------------------------------
+# Resilient Web Automation Lab
+
+A sandbox site for testing resilient web automation with Playwright, featuring configurable chaos scenarios.
+
+## Setup Instructions
+
+1. **Clone the Repository**
+   ```bash
+   git clone https://github.com/Ubaid1641/web-automation-lab
+   cd web-automation-lab
+   ```
+
+2. **Create a Python Virtual Environment**
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
+
+3. **Install Dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Run the Flask Sandbox Site**
+   ```bash
+   cd sandbox_site
+   python3 app.py
+   ```
+   The site will be available at `http://127.0.0.1:5000`
+
+   **Run the bot**
+   ```bash
+   python3 -m bot.run
+   ```
+**Run the Dashboard**
+```bash
+   python3 -m dashboard.app #http://127.0.0.1:5002
+```
+
+
+docs/SCENARIO.md
+--------------------------------------
+# Scenario Coverage Matrix
+
+This document details how each of the 8 core disruption scenarios is simulated in the sandbox and handled by the automation bot.
+
+## Core Scenarios
+
+| # | Scenario | Sandbox Simulation | Bot Detection Strategy | Handling Strategy | Evidence |
+|---|----------|--------------------|------------------------|-------------------|----------|
+| 1 | Random Pop-up/Modal | `chaos.json` -> `random_popup` (15% chance). Modal appears on any page load. | Check `is_visible()` on `#newsletter-popup-overlay` after every navigation. | Click `#close-popup` button, wait for overlay to reach `state="hidden"`. | Log: `INFO - Newsletter popup detected. Closing...` |
+| 2 | Cookie/Consent Banner | `chaos.json` -> `cookie_banner` (80% chance). Banner appears on first visit. | Check `is_visible()` on `#cookie-banner` on initial page load. | Click `#accept-cookies` button, verify banner is removed from DOM with `wait_for(state="hidden")`. | Log: `INFO - Cookie banner detected. Accepting...` |
+| 3 | Simulated Captcha Gate | `app.py` intercepts `/car/<id>` navigation and redirects to `/captcha` with math challenge. | Check for `h2:has-text('Security Verification')` after navigation to detail page. | Extract hidden `num1` and `num2` values from form, calculate sum, fill `#captcha-answer` input, click `#submit-captcha`. Wait for redirect to complete. | Log: `INFO - Solving captcha: 5 + 3 = 8` |
+| 4 | Site Down/Server Errors | `chaos.json` -> `server_500_error` (10% chance). Returns HTTP 500 response. | Check `response.status >= 500` in `safe_goto()` wrapper around `page.goto()`. | `@retry_on_server_error` decorator with exponential backoff (2s, 4s, 8s, 16s). Max 5 retries. Raises exception manually since Playwright doesn't throw on 5xx. | Log: `WARNING - Server error detected. Retrying in 2s...` |
+| 5 | Slow Responses/Timeouts | `chaos.json` -> `slow_response` (15% chance). Adds 2-second `time.sleep()` delay before serving page. | Use `page.wait_for_load_state("domcontentloaded", timeout=10000)` instead of fixed sleeps. | Explicit waits with 10-second timeout. Distinguishes "slow" (eventually loads) from "dead" (timeout exceeded). No hardcoded `time.sleep()` in bot code. | Log: No explicit log, but bot waits without crashing. Test verifies data extraction still succeeds. |
+| 6 | Unexpected Redirection | `chaos.json` -> `redirect` (10% chance). `/car/<id>` redirects to `/promo` interstitial page. | Check for `h1:has-text('Special Promo!')` after navigation. | Click `#proceed-to-car` link to navigate back to original target URL. Wait for `networkidle`. | Log: `INFO - Redirected to promo page. Navigating back to target...` |
+| 7 | DOM Change/Selector Drift | `chaos.json` -> `dom_changes` (20% chance). Serves `detail_alt.html` with completely different IDs and classes. | Use CSS selector fallback chains in `selectors.py`: `"#car-title, .alt-title"`. Playwright tries first, falls back to second. | Centralized selectors with comma-separated fallbacks. Bot code unchanged - just uses `SELECTORS["car_title"]` which resolves to multiple options. | Log: Extraction succeeds regardless of which layout is served. Test verifies both layouts work. |
+| 8 | Blocked/Intercepted Clicks | `chaos.json` -> `blocked_clicks` (15% chance). Sticky ad overlay covers pagination buttons on listing page. | Check `is_visible()` on `#sticky-ad` before attempting pagination interactions. | Try clicking `#close-sticky-ad` button first. If that fails, use `page.evaluate("document.getElementById('sticky-ad').remove()")` to completely remove obstruction from DOM via JavaScript. | Log: `INFO - Sticky ad detected blocking clicks. Removing via JS...` |
+
+## Handling Strategy Principles
+
+1. **Never hang forever**: Every action has explicit timeouts (10-15 seconds).
+2. **Never crash silently**: Every exception is caught, logged, and either handled or re-raised with context.
+3. **Exponential backoff**: Server errors retry with increasing delays (2s, 4s, 8s) to avoid hammering a struggling server.
+4. **Resilient selectors**: CSS fallback chains handle DOM drift without code changes.
+5. **JavaScript for obstructions**: When overlays block clicks, remove them via JS rather than using `force=True` (which can cause other issues).
+6. **Explicit waits**: Use `wait_for_load_state("domcontentloaded")` instead of fixed `time.sleep()` to handle slow responses gracefully.
+
+## Stretch Scenarios (Future Work)
+
+- Session/state expiry mid-run
+- Pagination switching to "load more" or infinite scroll
+- Stale element references
+- Random logout or "your session timed out" pages
+- Duplicate or missing items in listings (data integrity checks)
+- Rate-limit responses (HTTP 429) requiring the bot to slow down
+
+
+docs/PLANNING.md
+--------------------------------------
+# Project Planning
+
+## Project Overview
+A resilient web automation lab demonstrating an automation bot that survives real-world disruptions on a chaos-engineered sandbox site.
+
+## Scenario List (8 Core)
+1. Random pop-up/modal
+2. Cookie/consent banner
+3. Simulated captcha gate
+4. Site down/server errors (500/503)
+5. Slow responses/timeouts
+6. Unexpected redirection
+7. DOM change/selector drift
+8. Blocked/intercepted clicks
+
+## Architecture
+
+### Sandbox Site
+- Flask server with chaos middleware
+- `chaos.json` controls scenario toggles and probabilities
+- Random seed for reproducibility
+- Templates for listing, detail, popup, captcha, promo, and alternate layout
+
+### Automation Bot
+- Playwright-based (Chromium)
+- Modular handlers in `bot/handlers/`
+- Centralized selectors with CSS fallback chains
+- Retry decorator with exponential backoff
+- Structured logging and screenshot capture
+
+## Key Design Decisions
+- Centralized selectors for maintainability
+- One handler per scenario for clean separation
+- Explicit waits instead of fixed sleeps
+- JavaScript evaluation for removing obstructions
+- Reproducible chaos via random seed
+
+## Risks & Mitigations
+| Risk | Mitigation |
+|------|-----------|
+| Bot hangs on slow responses | Explicit timeouts on all waits |
+| Selectors break with DOM drift | CSS fallback chains |
+| 500 errors crash bot | Retry decorator with backoff |
+| Popups block interactions | Global popup watcher |
+| Tests take too long | pytest-timeout on all tests |
+
+
+docs/AI_LOG.md
+--------------------------------------
+# AI Development Log
+
+## Entry 1
+How I used AI to plan the architecture and generate the initial Flask skeleton: Used Trae AI to outline the project structure, plan the chaos.json config format, and generate the initial Flask app skeleton with route definitions.
+
+## Entry 2
+How I used AI to implement the chaos engine and pagination, and one thing I had to correct or verify myself: Used Trae AI to implement the chaos engine logic and pagination system, but I had to manually verify that the pagination URLs preserved the search query parameter and that the chaos seed was properly set for reproducibility.
+
+## Entry 3
+I asked the AI to write a retry decorator for 500 errors. It worked for connection drops, but failed for actual 500 pages because Playwright's goto doesn't throw exceptions for HTTP 5xx status codes. I had to update the code to check response.status and raise an exception manually. Learned that browser automation tools treat error pages as 'successful' page loads.
+
+## Entry 4
+Discovered that the sandbox popup had no JavaScript click handler -- the Close button was purely decorative. Neither manual clicks nor Playwright's .click() could dismiss it. Fixed by adding addEventListener to base.html. Learned that when debugging bot failures, always verify the target website actually works manually first.
+
+## Entry 5: Building the 500 Error Retry Decorator
+**Date:** 2026-08-02
+**Goal:** Create a retry mechanism for 500 Internal Server Errors.
+**Prompt to AI:** "Write a Python decorator that retries a Playwright page.goto function if it hits a 500 error, using exponential backoff."
+**What AI got right:** It generated a clean decorator with a `while` loop and `time.sleep()`.
+**What AI got wrong / Edge cases missed:** The AI assumed `page.goto()` throws an exception on a 500 error. It doesn't; it just loads the error page. The bot silently failed and found 0 cars.
+**What I changed:** I had to manually update the code to capture the `response` object from `page.goto()`, check `response.status >= 500`, and raise an exception manually so the decorator could catch it.
+**Lesson Learned:** Browser automation tools treat HTTP 5xx pages as "successful" page loads. I must always verify the HTTP status code explicitly.
+
+## Entry 6: Handling DOM Drift with CSS Fallback Chains
+**Date:** 2026-08-02
+**Goal:** Make selectors resilient to DOM changes.
+**Prompt to AI:** "How do I make Playwright selectors resilient to DOM changes?"
+**What AI got right:** It suggested using multiple selectors with fallback logic.
+**What AI got wrong:** It suggested writing complex JavaScript to detect which layout was present.
+**What I changed:** I used Playwright's native CSS selector grouping: `"#car-title, .alt-title"`. Playwright automatically tries the first selector, and if it fails, tries the second. Much simpler and more maintainable.
+**Lesson Learned:** Playwright has built-in support for selector fallbacks via comma-separated CSS selectors. Don't over-engineer solutions when the framework provides them.
+
+## Entry 7: Fixing Non-Functional Buttons
+**Date:** 2026-08-02
+**Goal:** Debug why the popup close button wasn't working.
+**Prompt to AI:** "The popup close button doesn't work when I click it."
+**What AI got right:** It identified that the button had no JavaScript event listener.
+**What AI got wrong:** Initially suggested using `force=True` in Playwright to click through the issue.
+**What I changed:** I added `addEventListener('click')` to `base.html` to make the button actually functional. This fixed both manual testing and bot automation.
+**Lesson Learned:** When debugging bot failures, always verify the target website actually works manually first. A broken button can't be clicked by anyone - human or bot.
+
+## Entry 8: Preventing Test Hangs
+**Date:** 2026-08-02
+**Goal:** Fix tests that were hanging indefinitely.
+**Prompt to AI:** "My pytest tests are hanging and never completing."
+**What AI got right:** It identified that `wait_for_load_state("networkidle")` was causing hangs.
+**What AI got wrong:** It suggested adding longer timeouts.
+**What I changed:** I switched to `wait_for_load_state("domcontentloaded")` which is more appropriate for our use case. I also added `pytest-timeout` to prevent any test from hanging indefinitely.
+**Lesson Learned:** `networkidle` waits for ALL network activity to stop, which can hang with popups or ads. `domcontentloaded` is usually sufficient and more reliable.
+
+## Entry 9: Realistic Chaos Probabilities
+**Date:** 2026-08-02
+**Goal:** Make chaos realistic so the bot can actually complete workflows.
+**Prompt to AI:** "My bot is fighting for its life and can't scrape anything."
+**What AI got right:** It identified that 100% probabilities were too aggressive.
+**What AI got wrong:** Initially suggested just lowering all probabilities to 10%.
+**What I changed:** I set realistic probabilities based on real-world scenarios: cookie banners (80%), popups (15%), server errors (10%), etc. This allows the bot to complete workflows while still being properly tested.
+**Lesson Learned:** Testing should be realistic, not extreme. 100% failure rates don't reflect real-world conditions and make it impossible to verify the bot actually works.
+
+## Entry 10: Log analysis of a failing run
+**Goal:** Figure out why a run saved 15/20 items.
+**How I used AI:** Pasted the full bot log and asked for a timeline analysis of the failures instead of guessing.
+**What worked:** The AI spotted that every extraction failure came exactly 30s after "Captcha solved and passed" -- a pattern I had read past. That led to the `next_url` bug in the captcha POST.
+**What I changed:** I verified the diagnosis in the sandbox code myself before applying any fix -- the AI's first suggested fix touched the bot only, but the root cause was in the sandbox.
+**Lesson:** Paste complete evidence (full logs), and treat the AI's diagnosis as a hypothesis to verify, not a conclusion.
+
+## Entry 11 -- The silent false positive
+**Goal:** Understand why an "all scenarios" run reported PASS 10/10 when the dataset has 20 items.
+**How I used AI:** I pasted the run log and said "the summary says success but this is wrong -- find where it stopped and why."
+**Result:** Page 3 had loaded a 500 error page. `.click()` doesn't surface HTTP status, so the bot saw 0 links and assumed the listing ended.
+**Fix:** Navigate via the Next-button href through my retrying `safe_goto` instead of clicking.
+**Lesson:** A bot's own success report is a claim, not proof. Completeness must be checked against the source of truth (expected item count).
+
+## Entry 12 -- Tests that cannot fail
+**Goal:** Make scenario tests meaningful.
+**What went wrong:** The AI-drafted tests asserted `len(results) > 0` and the sandbox read `chaos.json` once at import -- so rewritten test configs never reached the running server. The tests passed with chaos effectively off.
+**Fix:** Config is re-read per request; assertions now check `len(results) == expected_total`.
+**Lesson:** A green test proves nothing until you've confirmed it can go red.
+
+## Entry 13 -- Waits instead of sleeps
+**Goal:** Stop random 30s hangs.
+**What the AI got wrong:** Early generated handlers used `time.sleep()` and `networkidle` waits -- both classic AI failure modes named in the brief.
+**Fix:** Replaced with explicit locator waits, `domcontentloaded`, and `wait_for_url` for post-navigation verification.
+**Lesson:** Check generated wait logic against the Playwright docs; "wait for the state you need" beats any sleep.

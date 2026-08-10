@@ -1,0 +1,60 @@
+06:15:15 | INFO    | Bot starting — run id: 20260810_061515
+06:15:17 | INFO    | [RUN_START    ] Workflow starting against http://127.0.0.1:5000
+06:15:17 | INFO    | [PAGE         ] Page 1: 5 cars listed
+06:15:17 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/1 (attempt 1)
+06:15:18 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Toyota Camry
+06:15:18 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/2 (attempt 1)
+06:15:18 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Honda Civic
+06:15:18 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/3 (attempt 1)
+06:15:18 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Ford F-150
+06:15:18 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/4 (attempt 1)
+06:15:19 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Chevrolet Malibu
+06:15:19 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/5 (attempt 1)
+06:15:19 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Nissan Altima
+06:15:19 | INFO    | [PAGE         ] Page 2: 5 cars listed
+06:15:19 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/6 (attempt 1)
+06:15:19 | INFO    | [EXTRACT_OK   ] Extracted: 2016 BMW 3 Series
+06:15:19 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/7 (attempt 1)
+06:15:20 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Mercedes-Benz C-Class
+06:15:20 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/8 (attempt 1)
+06:15:20 | INFO    | [EXTRACT_OK   ] Extracted: 2022 Tesla Model 3
+06:15:20 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/9 (attempt 1)
+06:15:20 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Hyundai Sonata
+06:15:20 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/10 (attempt 1)
+06:15:21 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Kia Optima
+06:15:21 | INFO    | [PAGE         ] Page 3: 5 cars listed
+06:15:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/11 (attempt 1)
+06:15:21 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Subaru Outback
+06:15:21 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/12 (attempt 1)
+06:15:21 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Volkswagen Jetta
+06:15:22 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/13 (attempt 1)
+06:15:22 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Audi A4
+06:15:22 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/14 (attempt 1)
+06:15:22 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Lexus ES
+06:15:22 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/15 (attempt 1)
+06:15:22 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Acura TLX
+06:15:23 | INFO    | [PAGE         ] Page 4: 5 cars listed
+06:15:23 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/16 (attempt 1)
+06:15:23 | INFO    | [EXTRACT_OK   ] Extracted: 2021 Mazda Mazda6
+06:15:23 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/17 (attempt 1)
+06:15:23 | INFO    | [EXTRACT_OK   ] Extracted: 2018 Chrysler 300
+06:15:23 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/18 (attempt 1)
+06:15:24 | INFO    | [EXTRACT_OK   ] Extracted: 2019 Dodge Charger
+06:15:24 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/19 (attempt 1)
+06:15:24 | INFO    | [EXTRACT_OK   ] Extracted: 2017 Jeep Grand Cherokee
+06:15:24 | INFO    | [NAVIGATE     ] Opening http://127.0.0.1:5000/car/20 (attempt 1)
+06:15:24 | INFO    | [EXTRACT_OK   ] Extracted: 2020 Volvo S60
+06:15:24 | INFO    | [PAGE         ] No further pages — listing fully walked
+06:15:24 | INFO    | [RUN_END      ] status=PASS extracted=20/20 disruptions=0 duration=9.1s
+06:15:24 | INFO    | 
+==============================================================
+ RUN SUMMARY 20260810_061515  —  PASS
+==============================================================
+ Duration      : 9.1s
+ Pages visited : 4
+ Items         : 20/20 extracted
+ Disruptions   : none
+ Retries       : navigation=0, extraction=0
+ Screenshots   : 0
+==============================================================
+06:15:25 | INFO    | All artifacts saved to runs/20260810_061515

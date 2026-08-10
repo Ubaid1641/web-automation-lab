@@ -1,0 +1,47 @@
+{"ts": "2026-08-10T06:15:17", "event": "RUN_START", "message": "Workflow starting against http://127.0.0.1:5000"}
+{"ts": "2026-08-10T06:15:17", "event": "PAGE", "message": "Page 1: 5 cars listed"}
+{"ts": "2026-08-10T06:15:17", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/1 (attempt 1)"}
+{"ts": "2026-08-10T06:15:18", "event": "EXTRACT_OK", "message": "Extracted: 2020 Toyota Camry"}
+{"ts": "2026-08-10T06:15:18", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/2 (attempt 1)"}
+{"ts": "2026-08-10T06:15:18", "event": "EXTRACT_OK", "message": "Extracted: 2019 Honda Civic"}
+{"ts": "2026-08-10T06:15:18", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/3 (attempt 1)"}
+{"ts": "2026-08-10T06:15:18", "event": "EXTRACT_OK", "message": "Extracted: 2018 Ford F-150"}
+{"ts": "2026-08-10T06:15:18", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/4 (attempt 1)"}
+{"ts": "2026-08-10T06:15:19", "event": "EXTRACT_OK", "message": "Extracted: 2021 Chevrolet Malibu"}
+{"ts": "2026-08-10T06:15:19", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/5 (attempt 1)"}
+{"ts": "2026-08-10T06:15:19", "event": "EXTRACT_OK", "message": "Extracted: 2017 Nissan Altima"}
+{"ts": "2026-08-10T06:15:19", "event": "PAGE", "message": "Page 2: 5 cars listed"}
+{"ts": "2026-08-10T06:15:19", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/6 (attempt 1)"}
+{"ts": "2026-08-10T06:15:19", "event": "EXTRACT_OK", "message": "Extracted: 2016 BMW 3 Series"}
+{"ts": "2026-08-10T06:15:19", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/7 (attempt 1)"}
+{"ts": "2026-08-10T06:15:20", "event": "EXTRACT_OK", "message": "Extracted: 2019 Mercedes-Benz C-Class"}
+{"ts": "2026-08-10T06:15:20", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/8 (attempt 1)"}
+{"ts": "2026-08-10T06:15:20", "event": "EXTRACT_OK", "message": "Extracted: 2022 Tesla Model 3"}
+{"ts": "2026-08-10T06:15:20", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/9 (attempt 1)"}
+{"ts": "2026-08-10T06:15:20", "event": "EXTRACT_OK", "message": "Extracted: 2020 Hyundai Sonata"}
+{"ts": "2026-08-10T06:15:20", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/10 (attempt 1)"}
+{"ts": "2026-08-10T06:15:21", "event": "EXTRACT_OK", "message": "Extracted: 2018 Kia Optima"}
+{"ts": "2026-08-10T06:15:21", "event": "PAGE", "message": "Page 3: 5 cars listed"}
+{"ts": "2026-08-10T06:15:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/11 (attempt 1)"}
+{"ts": "2026-08-10T06:15:21", "event": "EXTRACT_OK", "message": "Extracted: 2017 Subaru Outback"}
+{"ts": "2026-08-10T06:15:21", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/12 (attempt 1)"}
+{"ts": "2026-08-10T06:15:21", "event": "EXTRACT_OK", "message": "Extracted: 2019 Volkswagen Jetta"}
+{"ts": "2026-08-10T06:15:22", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/13 (attempt 1)"}
+{"ts": "2026-08-10T06:15:22", "event": "EXTRACT_OK", "message": "Extracted: 2018 Audi A4"}
+{"ts": "2026-08-10T06:15:22", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/14 (attempt 1)"}
+{"ts": "2026-08-10T06:15:22", "event": "EXTRACT_OK", "message": "Extracted: 2020 Lexus ES"}
+{"ts": "2026-08-10T06:15:22", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/15 (attempt 1)"}
+{"ts": "2026-08-10T06:15:22", "event": "EXTRACT_OK", "message": "Extracted: 2017 Acura TLX"}
+{"ts": "2026-08-10T06:15:23", "event": "PAGE", "message": "Page 4: 5 cars listed"}
+{"ts": "2026-08-10T06:15:23", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/16 (attempt 1)"}
+{"ts": "2026-08-10T06:15:23", "event": "EXTRACT_OK", "message": "Extracted: 2021 Mazda Mazda6"}
+{"ts": "2026-08-10T06:15:23", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/17 (attempt 1)"}
+{"ts": "2026-08-10T06:15:23", "event": "EXTRACT_OK", "message": "Extracted: 2018 Chrysler 300"}
+{"ts": "2026-08-10T06:15:23", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/18 (attempt 1)"}
+{"ts": "2026-08-10T06:15:24", "event": "EXTRACT_OK", "message": "Extracted: 2019 Dodge Charger"}
+{"ts": "2026-08-10T06:15:24", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/19 (attempt 1)"}
+{"ts": "2026-08-10T06:15:24", "event": "EXTRACT_OK", "message": "Extracted: 2017 Jeep Grand Cherokee"}
+{"ts": "2026-08-10T06:15:24", "event": "NAVIGATE", "message": "Opening http://127.0.0.1:5000/car/20 (attempt 1)"}
+{"ts": "2026-08-10T06:15:24", "event": "EXTRACT_OK", "message": "Extracted: 2020 Volvo S60"}
+{"ts": "2026-08-10T06:15:24", "event": "PAGE", "message": "No further pages \u2014 listing fully walked"}
+{"ts": "2026-08-10T06:15:24", "event": "RUN_END", "message": "status=PASS extracted=20/20 disruptions=0 duration=9.1s"}
